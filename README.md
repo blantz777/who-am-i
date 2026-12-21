@@ -6,7 +6,7 @@ hardest first; guess after any of them. A wrong guess, or "Next clue", shows the
 fewer clues a right guess needs, the more points it gets (5 down to 1; none for a wrong guess on
 the last clue). Print a round with every clue and its answers in a line at the foot, or ask for
 the answers. Java app (Spring Boot, port 8101). New 2026-12-21 (cluster-build#77): in Forgejo, CI
-and cluster-build's composite build the same day; not deployed yet.
+and cluster-build's composite build, and a container on `mini1`, the same day.
 
 Playing asks no model and no other service: the clues were written ahead of time and come with
 the app, one file per world (`src/main/resources/riddles/<topic>.json`).
@@ -109,8 +109,8 @@ under a path of a reverse proxy.
 
 ## Settings
 
-`application.properties` imports `~/ai-env/cluster/cluster.properties` (`cluster.who-am-i.port`,
-not set there yet, so the port is 8101; for writing the riddles also `cluster.qdrant.rest-url`,
+`application.properties` imports `~/ai-env/cluster/cluster.properties` (`cluster.who-am-i.port`;
+for writing the riddles also `cluster.qdrant.rest-url`,
 `cluster.ollama.ultra128.gateway-url`, the models and their `num_ctx`) and `~/.config/ai-secrets/`
 (`qdrant.api-key`, for writing only). The rest is `whoami.*`, each explained in the file.
 
@@ -122,6 +122,8 @@ cd ~/git/ai/cluster-build
 ./gradlew :who-am-i:bootJar && java -jar ../who-am-i/build/libs/who-am-i-1.0.0.jar    # http://localhost:8101
 cd ../who-am-i/frontend && npm run dev                                                 # the page alone, on :5184
 ```
+
+A container on `mini1` (cluster-build#56): `cluster-build/ops/container-deploy.sh who-am-i` checks, builds the image if it isn't in the registry, starts it and smoke-tests it (`smoke.sh who-am-i`); `--rollback` goes back one image, `--list` shows them. The stack is `cluster-build/ops/containers/mini1/who-am-i/compose.yml`.
 
 ## Not done
 
