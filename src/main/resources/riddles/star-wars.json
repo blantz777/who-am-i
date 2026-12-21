@@ -1,0 +1,385 @@
+[ {
+  "name" : "Anakin Skywalker",
+  "clues" : [ "My midi‑chlorian count exceeded twenty‑thousand, outpacing even Grand Master Yoda.", "I secretly married Senator Padmé Amidala, defying Jedi doctrine.", "I commanded the elite 501st Legion of clone troopers during the Clone Wars.", "I fell to the dark side and became the Sith Lord known as Darth Vader.", "I am the prophesied Chosen One destined to bring balance to the Force." ],
+  "fact" : "Anakin Skywalker was a legendary Force-sensitive human male who was a Jedi Knight of the Galactic Republic and the prophesied Chosen One of the Jedi Order, destined to bring balance to the Force."
+}, {
+  "name" : "Qui-Gon Jinn",
+  "clues" : [ "I once trained a farmer's son named Feemor before becoming a Master.", "I confronted my former Padawan Xanatos on Telos, ending his life after he betrayed me.", "I defied the Jedi Council by insisting a slave boy from Tatooine was the Chosen One.", "I was slain by Darth Maul on Naboo while protecting Queen Amidala.", "I discovered Anakin Skywalker and brought him to the Jedi Order." ],
+  "fact" : "Qui-Gon Jinn was a Force-sensitive highly respected, yet maverick and unconventional Human male Jedi Master, who lived during the last decades of the Galactic Republic and was most notably responsible for discovering Anakin Skywalker, the Chosen One of the Jedi prophecy, and bringing him into the Jedi Order."
+}, {
+  "name" : "Mitth'raw'nuruodo",
+  "clues" : [ "I once led anti‑piracy operations that resulted in the tragic death of my close friend, who I considered a brother.", "I was adopted into a prominent family to advance my career, thanks to the guidance of two patriarchs and a fleet founder.", "I studied the art and culture of my enemies, believing that understanding them was the key to victory.", "I escaped exile by stowing away on a Star Destroyer and quickly rose to become a Grand Admiral in the Imperial Navy.", "I am best known as the brilliant, blue‑skinned strategist who served the Galactic Empire as Grand Admiral." ],
+  "fact" : "Mitth'raw'nuruodo, born as Kivu'raw'nuru with the core name Vurawn, recognized in his early military career as Mitth'raw'nuru, and better known by his core name Thrawn, was a Chiss male officer of the Chiss Ascendancy and Grand Admiral in the Imperial Navy during the age of the Galactic Empire."
+}, {
+  "name" : "Wedge Antilles",
+  "clues" : [ "I led a covert mission that disabled Coruscant's planetary shields, enabling the New Republic to capture the capital.", "I resigned from the New Republic after being denied permission to remove Imperial leader Ysanne Isard, then led a guerrilla war that toppled her.", "I was the only pilot to survive both Death Star assault runs, striking the second Death Star alongside Lando Calrissian.", "I founded Rogue Squadron with my friend Luke Skywalker after surviving the Battle of Yavin.", "I am best known as the Red Leader who helped destroy the second Death Star." ],
+  "fact" : "Wedge Antilles, a Human male, was a famed Corellian pilot and general, known as a hero of the Rebel Alliance and New Republic."
+}, {
+  "name" : "Luke Skywalker",
+  "clues" : [ "I once lost my right hand and replaced it with a prosthetic after a duel with a dark lord.", "I trained a Mandalorian child named Grogu on Ossus before letting him choose his own path.", "I confronted my father, the Sith Lord, on the second Death Star and helped him turn against the Emperor.", "I destroyed the Empire’s planet‑killing superweapon during the Battle of Yavin.", "I am a Jedi who became a living legend after the Galactic Civil War." ],
+  "fact" : "Luke Skywalker, a Force-sensitive human male, was a legendary Jedi Master who fought in the Galactic Civil War during the reign of the Galactic Empire."
+}, {
+  "name" : "Darth Caedus",
+  "clues" : [ "I became Lumiya's apprentice after a vision warned me I would kill Luke Skywalker.", "I killed Mara Jade Skywalker and tortured my former apprentice Ben Skywalker.", "I seized control of the Galactic Alliance and ruled it as its dark leader.", "I am the son of Han Solo and Leia Organa Solo.", "I am the former Jedi who fell to the dark side and became a Sith Lord." ],
+  "fact" : "Darth Caedus, born Jacen Solo, was a Human male who became a Sith Lord and turned against his family and friends, betraying his former principles and leading the Galactic Alliance he once championed into a reign of terror as he attempted to bring order and stability to a fractured galaxy."
+}, {
+  "name" : "Rex",
+  "clues" : [ "I was selected for special command training under Advanced Recon Commando Alpha before taking my name.", "I served as second‑in‑command to a Jedi General whose unorthodox tactics I came to share.", "I mentored a Padawan during the Battle of Christophsis, forging a strong bond that lasted through the war.", "I led the 501st Legion, earning a reputation as one of the Republic’s toughest clone troopers.", "I am best known as the captain of the 501st Legion who fought alongside Anakin Skywalker." ],
+  "fact" : "Rex was a veteran clone trooper captain who led the Grand Army of the Republic's acclaimed 501st Legion during the Clone Wars."
+}, {
+  "name" : "Ahsoka Tano",
+  "clues" : [ "I was discovered on Shili by Jedi Master Plo Koon and taken to the Jedi Temple.", "I served as Padawan to Anakin Skywalker, who nicknamed me \"Snips\" during the Battle of Christophsis.", "I later adopted the codename \"Fulcrum\" while managing Senator Bail Organa's intelligence network.", "I survived Order 66 by freeing Clone Captain Rex and faking my own death.", "I am best known as the former Jedi who became a key rebel intelligence operative." ],
+  "fact" : "Ahsoka Tano was a female Togruta who was a Force-sensitive outcast from the Jedi Order."
+}, {
+  "name" : "Lando Calrissian",
+  "clues" : [ "I once killed a Sorcerer of Tund named Rokur Gepta during a Falcon adventure with my droid Vuffi Raa.", "I won the Millennium Falcon in a high‑stakes sabacc game against Cix Trouvee.", "I served as Baron Administrator of Cloud City before losing the Falcon to a Corellian.", "I piloted my old ship into the second Death Star’s core to destroy its reactor during the Battle of Endor.", "I’m best known as a charismatic gambler, smuggler, and scoundrel." ],
+  "fact" : "Lando Calrissian was a Human male professional gambler, entrepreneur, smuggler, and general throughout various points in his life."
+}, {
+  "name" : "Corran Horn",
+  "clues" : [ "I was the first individual ever to directly escape the infamous Lusankya prison.", "I learned that my grandfather was the Jedi Master Nejaa Halcyon.", "I tapped my Jedi talents to rescue my wife Mirax from an Invid pirate gang.", "I served as a flight leader in Rogue Squadron, taking part in the captures of Borleias and Coruscant.", "I became a Jedi Master and temporarily led the Jedi Order during the Dark Nest Crisis." ],
+  "fact" : "Corran Horn was a Force-sensitive Human male Corellian pilot who served as a Corellian Security Force investigator, a Rogue Squadron ace and New Republic hero, and later a Jedi Master of the New Jedi Order."
+}, {
+  "name" : "Obi-Wan Kenobi",
+  "clues" : [ "I once defeated a Sith lord on Naboo, ending his reign decades before the Clone Wars.", "I led the Open Circle Fleet and the 7th Sky Corps against the Separatists, with Commander Cody at my side.", "I trained both the Chosen One and his son, guiding them in the ways of the Force.", "I adopted the alias “Ben” while watching over a farm boy on Tatooine.", "I sacrificed myself aboard the first Death Star so the young hero could escape." ],
+  "fact" : "Obi-Wan Kenobi was a legendary Force-sensitive human male Jedi Master who served on the Jedi High Council during the final years of the Republic Era."
+}, {
+  "name" : "Jaina Solo Fel",
+  "clues" : [ "I was once an avatar of the Trickster Goddess Yun‑Harla to the Yuuzhan Vong.", "I survived the Mission to Myrkr and later lived among the Killiks.", "I created the covert group Darkmeld to undermine Natasi Daala’s coup.", "I was named Sword of the Jedi by my uncle for my deeds in the Yuuzhan Vong War.", "I am best known for slaying my twin brother, now Darth Caedus, in a lightsaber duel." ],
+  "fact" : "Jaina Solo Fel was a Force-sensitive Human female who was a Jedi Master of the New Jedi Order."
+}, {
+  "name" : "Leia Skywalker Organa Solo",
+  "clues" : [ "I was kidnapped by mercenaries led by Vect Nokru under orders of the Third Sister in 9 BBY.", "I served as a representative of Alderaan in the Imperial Senate while secretly aiding the Rebellion.", "I married a Corellian smuggler and trained as a Jedi under my twin brother’s guidance.", "I led the Resistance against the First Order after the New Republic fell.", "I am the sister of a legendary Jedi who destroyed the Empire’s Death Star." ],
+  "fact" : "Leia Skywalker Organa Solo was a Force-sensitive human Alderaanian female politician, Jedi, and military leader who served in the Alliance to Restore the Republic during the Imperial Era and the New Republic and Resistance in the subsequent New Republic Era."
+}, {
+  "name" : "Darth Sidious",
+  "clues" : [ "I transferred my essence into an imperfect clone vessel modeled on my original body.", "I orchestrated the Clone Wars, manipulating both the Republic and the Separatists.", "I trained a Jedi Knight who became my most powerful apprentice and later betrayed me.", "I initiated Order 66, leading to the near‑extinction of the Jedi Order.", "I am the ruler known as the Emperor who commanded the Galactic Empire." ],
+  "fact" : "Darth Sidious, born Sheev Palpatine and also simply known as the Emperor, was a male human Dark Lord of the Sith and Emperor of the Galactic Empire, with his reign lasting from 19 BBY to 4 ABY."
+}, {
+  "name" : "Grievous",
+  "clues" : [ "I once led my people against the insectoid Yam'rii on Kalee before becoming a cybernetic commander.", "I accepted extensive cybernetic enhancements offered by the Sith, losing most of my organic body.", "I was trained in lightsaber combat by Count Dooku, becoming a skilled duelist.", "I led the most powerful droid army the galaxy has ever seen.", "I am famed as a Jedi hunter who collects the lightsabers of defeated Jedi." ],
+  "fact" : "Grievous, born Qymaen jai Sheelal, was a Kaleesh male warlord who served within the military forces of the Confederacy of Independent Systems as a commanding officer during the Clone Wars in the final years of the Republic Era."
+}, {
+  "name" : "Nom Anor",
+  "clues" : [ "I covertly founded the Peace Brigade, a group that later aided my species during the war.", "I manipulated the Imperial Ruling Council, contributing directly to its ultimate collapse.", "I brokered a deceitful alliance with the Hutts, convincing the New Republic of a fake Corellia attack.", "I rose to the rank of Executor, leading the initial strike force of the invasion that ultimately failed.", "I am most infamous as the disgraced agent who became the prophet Yu'shaa, leading heretical Shamed Ones." ],
+  "fact" : "Nom Anor was an ambitious male Yuuzhan Vong from the Intendant caste's Domain Anor who contributed greatly in shaping the events of the Yuuzhan Vong War, fought between his species and the inhabitants of the galaxy that the Yuuzhan Vong were invading."
+}, {
+  "name" : "Revan",
+  "clues" : [ "I once wore the mask of a fallen Mandalorian to lead my forces.", "I founded a movement that defied the Jedi Council during the Mandalorian Wars.", "I and my former apprentice forged an empire using the ancient Star Forge.", "I was captured by a Jedi and had my memories erased, becoming a Republic soldier.", "I am famed as the Prodigal Knight who returned to the light and defeated my former apprentice." ],
+  "fact" : "Revan—renowned as the Revanchist, honored as the Revan, reviled as Revan the Butcher, dreaded as the Dark Lord of the Sith Darth Revan, and praised as the Prodigal Knight—was a Human male who played pivotal roles as both Jedi and Sith in the Mandalorian Wars and the Jedi Civil War."
+}, {
+  "name" : "Ben Solo",
+  "clues" : [ "I was Luke Skywalker's Padawan from fifteen to twenty‑eight years after the Battle of Endor.", "I seized leadership of the Knights of Ren by killing their previous commander.", "I killed my own father on Starkiller Base, sealing my turn to the dark side.", "I am the son of a smuggler turned general and a princess‑turned general.", "I am best known as the Jedi Killer who led the First Order as Kylo Ren." ],
+  "fact" : "Ben Solo was a Force-sensitive human male who turned to the dark side of the Force and became known as Kylo Ren, the \"Jedi Killer\" who rose to power as master of the Knights of Ren and Supreme Leader of the First Order during the New Republic Era."
+}, {
+  "name" : "Han Solo",
+  "clues" : [ "I was assigned as Cadet 124‑329 in the Imperial Academy before deserting the Empire.", "I once bragged that I made the Kessel Run in twelve parsecs, winning the Falcon from Lando.", "I was frozen in carbonite and shipped to Jabba’s palace, only to be rescued months later.", "I started as a Corellian street thief, later becoming a smuggler for Jabba and a hero of the Rebellion.", "I’m the captain who says ‘Never tell me the odds!’ while flying the Millennium Falcon." ],
+  "fact" : "Han Solo, known only as Han until being given the surname Solo, was a human male smuggler and hero of the Alliance to Restore the Republic."
+}, {
+  "name" : "Ezra Bridger",
+  "clues" : [ "I once learned pickpocket tricks from a Xexto pawn‑shop owner before discovering the Force.", "I was guided by a white Loth‑wolf during my early years on Lothal.", "I vanished into hyperspace with a fleet of Purrgil, dragging my enemy Thrawn with me.", "I served aboard the Ghost and was trained as a Jedi by Kanan Jarrus.", "I am the Jedi who helped liberate Lothal from the Empire." ],
+  "fact" : "Ezra Bridger was a human male Jedi Padawan, a freedom fighter, and a revolutionary leader in the early rebellion against the Galactic Empire."
+}, {
+  "name" : "R2-D2",
+  "clues" : [ "I was serving the Royal Engineers of Naboo aboard the queen's starship when the Trade Federation blockaded the planet.", "I carried the Death Star plans across the galaxy to deliver them to a hermit on a desert world.", "I often roll on three legs, one of which can retract, and my dome is painted silver and blue.", "I work closely with a golden protocol droid, constantly finding myself in pivotal moments of galactic history.", "I am the spunky astromech droid famous for beeping and saving the heroes time and again." ],
+  "fact" : "R2-D2, sometimes spelled Artoo-Detoo and often referred to as Artoo, was an R2-series astromech droid manufactured by Industrial Automaton prior to 32 BBY, who would participate in major galactic events for nearly two centuries alongside the Skywalker family."
+}, {
+  "name" : "Hero of Tython",
+  "clues" : [ "I was rescued from a Sith space station by the ghost of my former master after months of dark side training.", "I piloted a Defender‑class light corvette under the call sign “Shield” while serving in the Republic’s elite Coruscant Aegis squadron.", "I convinced the Sith apprentice Praven to abandon his dark path and become a Jedi on Tatooine.", "I defeated the Sith Lord Angral in battle on the homeworld of the Jedi Order, earning Grand Master Satele Shan’s ceremonial title.", "I am best known for striking down the Sith Emperor and being awarded the Cross of Glory." ],
+  "fact" : "The Hero of Tython was a powerful Jedi Knight and later Jedi Master who battled the reconstituted Sith Empire during the Cold War and subsequent Galactic War, serving as the Battlemaster of the Jedi Order."
+}, {
+  "name" : "Sabine Wren",
+  "clues" : [ "I once inherited a distinctive Nite Owls helmet from an unknown predecessor.", "I built weapons at the Imperial Academy, believing they'd be used for peace, only to see them turned against my own family.", "I discovered the ancient Darksaber on Dathomir and wielded it to unite my people.", "I painted graffiti that became the symbol of the rebellion against the Empire.", "I fought alongside the Ghost crew as a Mandalorian artist and rebel, known for my colorful armor." ],
+  "fact" : "Sabine Wren was a Force-sensitive human female Mandalorian warrior and revolutionary leader during the Galactic Civil War against the Galactic Empire, and later a Jedi during the early years of the New Republic."
+}, {
+  "name" : "Bail Prestor Organa",
+  "clues" : [ "I negotiated the Alderaan Refugee Conference during the Clone Wars.", "I helped Yoda and Obi‑Wan escape the Empire to go into hiding.", "I recruited Ahsoka Tano after an encounter with the Jedi‑hunting Inquisitorius.", "I served in both the Republic and Imperial Senates while opposing Palpatine’s rule.", "I died when the Death Star destroyed my homeworld." ],
+  "fact" : "Bail Prestor Organa of the planet Alderaan was a human male Alderaanian politician, statesman, and revolutionary leader who championed democratic and progressively-minded causes during the decades he represented his homeworld in the Senates of the Galactic Republic and the Galactic Empire."
+}, {
+  "name" : "Hera Syndulla",
+  "clues" : [ "I lost my brother at a young age, a tragedy that shaped my resolve.", "I rescued a battered astromech droid named C1-10P, later called Chopper, from a crashed Y‑wing.", "I led the Spectres and became Phoenix Leader, coordinating rebel cells across the galaxy.", "I commanded the starship Ghost and piloted its fighters in countless battles against the Empire.", "I am best known as the Twi'lek pilot who helped found the Alliance to Restore the Republic." ],
+  "fact" : "Hera Syndulla was a Twi'lek female revolutionary leader who became a central figure in the early rebellion against the Galactic Empire and the formation of the Alliance to Restore the Republic."
+}, {
+  "name" : "Omega",
+  "clues" : [ "I served as a medical assistant to Kamino’s Chief Medical Scientist Nala Se.", "I befriended the Lawquane children on Saleucami during my first trip off Kamino.", "I was kidnapped by Cad Bane but escaped when he landed on Bora Vio.", "I joined Clone Force 99 and left Kamino with them after Order 66.", "I am the enhanced female clone sister of Boba Fett, created from Jango Fett’s DNA." ],
+  "fact" : "Omega was an enhanced human female clone, created from the genetic template of the Mandalorian bounty hunter Jango Fett, who lived in the years following the Clone Wars."
+}, {
+  "name" : "C-3PO",
+  "clues" : [ "My salvaged reconstruction gave me special qualities absent from other protocol droids.", "My early service was as a protocol droid to the emissary of the Manakron system.", "My body was gutted and later rebuilt by a young Anakin Skywalker on Tatooine.", "My long assignment was aboard the corvette Tantive IV, serving Bail Organa for nineteen years.", "My fame comes from being fluent in over six million forms of communication." ],
+  "fact" : "I am C-3PO, human-cyborg relations."
+}, {
+  "name" : "Mara Jade Skywalker",
+  "clues" : [ "I was the Emperor's Hand who received his final command to kill Luke.", "I later became second‑in‑command of the Smugglers' Alliance under Talon Karrde.", "I trained under both Palpatine and Luke, eventually becoming a Jedi Master on the High Council.", "I married the son of Anakin and fought beside him in the New Jedi Order against the Yuuzhan Vong.", "I am best known as the former Imperial assassin who became Luke’s wife and a Jedi Master." ],
+  "fact" : "Mara Jade Skywalker, born Mara Jade, was a Force-sensitive human female who was during different times in her life, an Emperor's Hand, a smuggler, and later a Jedi Master who sat upon the Jedi High Council."
+}, {
+  "name" : "Alema Rar",
+  "clues" : [ "I was subsumed by the Killik hive mind, becoming a Joiner whose thoughts were linked to countless insects.", "I witnessed my sister's death when corrosive acid struck her during the razing of New Plympto.", "I fought alongside the Myrkr strike team against the Yuuzhan Vong's voxyn creatures on the Mission to Myrkr.", "I took the title Night Herald of the Gorog, serving as Lomi Plo's right hand in the Swarm War.", "I am the dark‑side Twi'lek who returned to hunt the Skywalkers and Solos during the Second Galactic Civil War." ],
+  "fact" : "Alema Rar was a female Rutian Twi'lek Jedi Knight who served the New Jedi Order while her hardships in life and inner darkness eventually resulted in a turn to the dark side of the Force."
+}, {
+  "name" : "Ar'alani",
+  "clues" : [ "I once commanded the Nightdragon man‑of‑war Vigilant during and after the Clone Wars.", "I was promoted to commodore, severing ties to the Irizi family and receiving a new name.", "I aided Thrawn in clearing a cheating charge on a simulation at Taharim Academy.", "I led Picket Force Six and later commanded the heavy cruiser Steadfast.", "I am best known as the brilliant Chiss tactician who fought alongside Thrawn against the Grysk." ],
+  "fact" : "Ar'alani, born as Irizi'ar'alani and also known by her core name Ziara, was a Chiss female admiral who served in the Expansionary Defense Fleet of the Chiss Ascendancy nation during the Clone Wars and the reign of the Galactic Empire."
+}, {
+  "name" : "Wilhuff Tarkin",
+  "clues" : [ "I once abandoned my brother Gideon on the wilds of Eadu during a stormy survey expedition.", "I served as the Empire's first Grand Moff, overseeing the Outer Rim Territories and the secret construction of the Death Star.", "I was a favorite of Supreme Chancellor Palpatine and served on the Strategic Advisory Cell before becoming an admiral.", "I believed that the Death Star's planet‑killing superweapon would terrify the galaxy into total submission.", "I ordered the Death Star to destroy Alderaan, instantly killing billions of Alderaanians." ],
+  "fact" : "Wilhuff Tarkin was an Eriaduan bureaucrat, military officer, and politician whose career spanned the waning years of the Galactic Republic into the Imperial Era."
+}, {
+  "name" : "Tsavong Lah",
+  "clues" : [ "I was ambushed and slain on the forgotten moon Ebaq 9 after a trap set by the New Republic.", "I suffered a sabotaged implant that forced me to retreat from the forefront of the Coruscant invasion.", "I pursued a personal vendetta against the Jedi, demanding the surrender of all Force‑sensitives to my people.", "I led the costly but successful encirclement and capture of the New Republic capital, Coruscant.", "I am most infamous as the fanatical Warmaster of the Yuuzhan Vong during the Yuuzhan Vong War." ],
+  "fact" : "Tsavong Lah was the fanatical Warmaster of the Yuuzhan Vong during the Yuuzhan Vong War."
+}, {
+  "name" : "Lumiya",
+  "clues" : [ "I was originally a major in the Imperial Intelligence Academy before becoming disfigured and rebuilt with cybernetics.", "I crafted my own lightwhip during a pilgrimage to Ziost.", "I trained under Darth Vader and later assumed the title Mistress of the Sith after his death.", "I mentored an ex‑stormtrooper named Flint and later Carnor Jax as apprentices.", "I am best known as the Dark Lady of the Sith, sworn enemy of Luke Skywalker." ],
+  "fact" : "Lumiya, born Shira Elan Colla Brie, was a Force-sensitive Human female who went from being an agent of the Galactic Empire to Dark Lady of the Sith."
+}, {
+  "name" : "Maul",
+  "clues" : [ "I was restored by my mother’s magick after being bisected and left for dead on a wasteland.", "I commanded the Shadow Collective, uniting the Pyke Syndicate, Black Sun, and the Hutt Clan under my rule.", "I trained my brother Savage Opress in the ways of the Sith and seized control of Death Watch on Mandalore.", "I was a Sith apprentice of Darth Sidious who killed Qui‑Gon Jinn before being defeated by Obi‑Wan Kenobi.", "I am the double‑bladed lightsaber‑wielding Zabrak who announced the return of the Sith." ],
+  "fact" : "Maul was a Force-sensitive Dathomirian Zabrak male who was apprenticed to the Sith Lord Darth Sidious, and after his defeat by the Jedi Obi-Wan Kenobi, he established himself as a crime lord during the Clone Wars and the Imperial Era."
+}, {
+  "name" : "Tycho Celchu",
+  "clues" : [ "I was imprisoned in Lusankya by Ysanne Isard, who tried to brainwash me.", "I married Winter in 17 ABY after years of service.", "I served as an analyst for Supreme Commander Cha Niathal during the Second Galactic Civil War.", "I was second‑in‑command of Rogue Squadron, flying in the Battles of Hoth and Endor.", "I am best known as a Rogue Leader of the Rebel Alliance’s elite starfighter squadron." ],
+  "fact" : "Tycho Celchu 'taɪko 'sɛltʃu was a renowned starfighter pilot for the Rebel Alliance and New Republic, serving as Rogue Leader for approximately a decade, before becoming a general in the Galactic Alliance Defense Force."
+}, {
+  "name" : "Asajj Ventress",
+  "clues" : [ "I was rescued as a child on Rattatak by a Jedi who became my first master.", "I later served as an acolyte under the Sith Lord who led the Separatists.", "I fell in love with a Jedi Master while training him in the dark side.", "I became a feared bounty hunter after the Clone Wars ended.", "I am most remembered as the former Sith apprentice who battled Jedi during the Clone Wars." ],
+  "fact" : "Asajj Ventress was a Dathomirian Nightsister who lived through the fall of the Galactic Republic, becoming an accomplished warrior in the Clone Wars."
+}, {
+  "name" : "Ben Skywalker",
+  "clues" : [ "I was partially joined to a Gorog Killik nest, forming an owner‑pet bond with one of its members.", "My cousin Jacen Solo became my informal Jedi Master, guiding me back to the Force.", "I served in the Galactic Alliance Guard, the secret police fighting Corellian terrorism.", "I learned that Darth Caedus murdered my mother and attempted to kill him several times.", "I am the son of a former Emperor’s Hand and a Jedi Grand Master, grandson of the Chosen One." ],
+  "fact" : "Ben Skywalker was a Human male Jedi Knight from Coruscant, active mostly during the Second Galactic Civil War and the period afterward."
+}, {
+  "name" : "Kanan Jarrus",
+  "clues" : [ "I survived Order 66 thanks to my master’s sacrifice on Kaller.", "I was blinded by a former Sith Lord on Malachor and later learned to see through the Force.", "I taught Sabine Wren how to wield the Darksaber, guiding her to rally the Mandalorians.", "I served as Hera Syndulla’s second‑in‑command and became the father of her son, Jacen.", "I sacrificed myself on Lothal, pulling a fuel‑pod away to let my friends escape." ],
+  "fact" : "Kanan Jarrus, born Caleb Dume, was a Force-sensitive human male Jedi Knight who survived Order 66 during the Clone Wars."
+}, {
+  "name" : "Kazuda Xiono",
+  "clues" : [ "I worked undercover at Jarek Yeager's repair station, befriending Neeku Vozo and Tamara Ryvora while gathering intelligence.", "I struggled to keep my spy cover, often clashing with both the First Order and the station's citizens.", "I helped liberate the Colossus from First Order occupation and became a member of Ace Squadron.", "I piloted the Fireball during the Battle of Exegol as part of the Citizens' Fleet against the resurrected Sith.", "I am known as a Resistance pilot and spy who fought the First Order after the Galactic Civil War." ],
+  "fact" : "Kazuda Xiono, nicknamed \"Kaz,\" was a human male military pilot and later Resistance spy who served in the years following the conclusion of the Galactic Civil War."
+}, {
+  "name" : "Din Djarin",
+  "clues" : [ "I was raised as a foundling by the Children of the Watch on Concordia after being orphaned on Aq Vetina.", "I earned a reputation delivering bounties aboard the Razor Crest across the Outer Rim for the Bounty Hunters' Guild.", "I formed a paternal bond with a Force‑sensitive infant of Yoda’s species, refusing to surrender him to Imperial forces.", "I claimed the legendary Darksaber after defeating its former owner, unintentionally becoming a leader of my people.", "I am the helmeted bounty hunter known for never showing my face while protecting the child called Grogu." ],
+  "fact" : "Din Djarin, also known as \"the Mandalorian,\" or simply \"Mando,\" was a human male Mandalorian warrior during the era of the New Republic."
+}, {
+  "name" : "Kerra Holt",
+  "clues" : [ "I was briefly affiliated with the New Sith before returning to the Jedi Order.", "I infiltrated the Daimanate capital of Darkknell to sabotage the Black Fang research installation.", "I rescued around 1,700 students on Gazzari who were used as bait in a Sith assault.", "I helped evacuate the Chelloan population and escaped on the hastily assembled Freedom Fleet.", "I am known as a Jedi Knight who fought the Sith throughout the New Sith Wars." ],
+  "fact" : "Kerra Holt was a female Human Jedi Knight during the New Sith Wars."
+}, {
+  "name" : "Kyp Durron",
+  "clues" : [ "I was briefly guided by the spirit of a Sith Lord, Exar Kun, who taught me dark techniques.", "I stole the Sun Crusher, a planet‑destroying superweapon, and used it against Imperial targets.", "I unintentionally caused my own brother's death when the Sun Crusher destroyed the planet Carida.", "I became Luke Skywalker's most talented pupil and later one of the first Jedi Masters of the New Jedi Order.", "I am best known as a leading Jedi Master in the New Jedi Order, famed for my aggressive anti‑Imperial actions." ],
+  "fact" : "Kyp Durron was a Human male who was a polarizing figure in galactic history, both a leading Jedi Master in Luke Skywalker's New Jedi Order and a man responsible for many deaths during his anti-Imperial rampage in 11 ABY."
+}, {
+  "name" : "Satine Kryze",
+  "clues" : [ "I led the New Mandalorian movement in my youth before becoming Duchess.", "I kept my world neutral during the Clone Wars, refusing to choose a side.", "I appealed to the Republic Senate to halt an occupation of my planet.", "I was deposed and murdered by a rogue Sith in front of my Jedi friend.", "I am remembered as the pacifist ruler of Mandalore." ],
+  "fact" : "Satine Kryze, a human female Mandalorian, was the Duchess of Kalevala and the pacifistic ruler of the New Mandalorians and the planet Mandalore during the final decades of the Galactic Republic Era."
+}, {
+  "name" : "Gilad Pellaeon",
+  "clues" : [ "I altered my records with a slicer to gain entry to the Raithal Academy before I was old enough.", "I captained the assault ship Leveler for the Republic's Judicial Forces during the Clone Wars.", "I issued the retreat order when my Star Destroyer Chimaera was crippled at the Battle of Endor.", "I became Grand Admiral Thrawn's right‑hand man, serving as his trusted admiral aboard the Chimaera.", "I am best known as the effective leader of the Imperial Remnant after the fall of the Empire." ],
+  "fact" : "Gilad Pellaeon, nicknamed Gil, was a human male naval officer who was the effective leader of the Imperial Remnant in its early existence."
+}, {
+  "name" : "Rey Skywalker",
+  "clues" : [ "I am the child of a bioengineered Strand‑Cast cloned from the genetic template of the Emperor.", "I was born on Hyperkarn, a remote world far from the desert where I later survived.", "After my master sacrificed himself, I took up his mantle as the final Jedi of the Order.", "I discovered that my grandfather was the resurrected Sith Lord who once ruled the galaxy.", "I am best known for bearing the name of my adopted family while leading the Resistance as the last Jedi." ],
+  "fact" : "Rey Skywalker, also known simply as Rey, was a Jedi member of the Resistance during the war against the First Order."
+}, {
+  "name" : "Jagged Fel",
+  "clues" : [ "I was raised among the Chiss and entered their military academy in my early teens.", "I commanded three squadrons of Clawcraft by the age of eighteen.", "I fought alongside Jaina Solo throughout the Yuuzhan Vong War and later faced her in a Chiss‑Killik conflict.", "I was exiled from the Chiss after failing to pay damages caused by Lowbacca.", "I eventually became Emperor of the revived Galactic Empire as the first of my dynasty." ],
+  "fact" : "Jagged Fel, known as Jag to his friends, was a male Human ace pilot who, much like his father, General Baron Soontir Fel, was dedicated to a life of military service and later became the elected Head of State of the Imperial Remnant and therefore the leader of the Empire of the Hand."
+}, {
+  "name" : "Ki-Adi-Mundi",
+  "clues" : [ "I was discovered at age four by the Jedi An'ya Kuro, a rare exception to our Order’s infancy training rule.", "I was granted a unique permission to marry, resulting in a polygamous family of five wives and seven children.", "I led the Galactic Marines in the battle of Hypori, barely surviving a lightsaber duel against General Grievous.", "My entire family perished during the Battle of Cerea, yet I continued my duties on the Jedi High Council.", "I am the tall, long‑haired Jedi Master who served on the High Council during the Clone Wars." ],
+  "fact" : "Ki-Adi-Mundi was a Force-sensitive male Cerean Jedi Master of the Jedi Order who served on the High Council in the twilight years of the Galactic Republic and played a major role in several battles during the Clone Wars."
+}, {
+  "name" : "C1-10P",
+  "clues" : [ "I still refuse to ride in a Y‑wing because my crash on Ryloth left me with lingering issues.", "I rewired the Ghost’s systems so deeply that only I can communicate with its computer.", "I seized control of the laser cannons during a TIE‑fighter ambush and destroyed the last enemy ship myself.", "My age and lack of maintenance gave me an argumentative, cantankerous, and mischievous personality.", "I am the astromech droid who serves aboard the rebel freighter Ghost, famously called Chopper." ],
+  "fact" : "C1-10P, commonly known as \"Chopper,\" or simply \"Chop,\" was a masculine C1-series astromech droid manufactured by Industrial Automaton that was active during the Clone Wars and the early years of the Galactic Empire."
+}, {
+  "name" : "Garazeb Orrelios",
+  "clues" : [ "I once used my bo‑rifle to pilot the Ghost through a collapsed star cluster to the lost Lasat world of Lira San.", "I forged an unlikely friendship with Imperial Agent Kallus while stranded on the icy moon of Bahryn.", "I survived the Empire’s devastation of my homeworld Lasan, becoming one of the few surviving Lasat.", "I served as a captain in the Lasan Honor Guard, protecting the royal family before joining the Spectres.", "I am the tall, purple‑skinned Lasat known as Zeb, a core member of the Ghost’s crew." ],
+  "fact" : "Garazeb Orrelios, commonly known as Zeb, was a male Lasat rebel who helped man the starship the Ghost."
+}, {
+  "name" : "Cad Bane",
+  "clues" : [ "I grew up in New Tayana, a space city over Duro's polluted surface, and my best friend was Soopan.", "I rose to lead bounty hunters after Jango Fett fell in the opening battle of the Clone Wars.", "I stole a Jedi holocron from the Temple to unlock the Kyber memory crystal containing all Force‑sensitive infants.", "I captured ten Galactic Senate members as hostages to force Chancellor Palpatine to release a Hutt prisoner.", "I am famed as the galaxy’s best, deadliest and most fearsome mercenary during the Clone Wars." ],
+  "fact" : "Cad Bane was a Duros male bounty hunter from the planet Duro who earned a reputation as the galaxy's best, deadliest, and most fearsome mercenary during the Clone Wars."
+}, {
+  "name" : "Chelli Lona Aphra",
+  "clues" : [ "I was rescued from an airlock by Triple‑Zero, Beetee, and Black Krrsantan after Vader force‑choked me.", "I stole illegal mind‑controlling abersyn symbiote parasites and planted them in a vault to fake a breakthrough.", "I blackmailed my professor Sava Toob‑Nix to fraudulently obtain my archaeology doctorate.", "I built and customized assassin droids like 0‑0‑0 and BT‑1 for missions under Darth Vader.", "I am a human archaeologist famously known for working with Darth Vader." ],
+  "fact" : "Chelli Lona Aphra, also known as \"Smallfry,\" was a human female archaeologist."
+}, {
+  "name" : "Yoda",
+  "clues" : [ "I kept the living weapons called the Nameless in the Jedi Archives after the Night of Sorrow battle.", "I took a sabbatical to train Padawans aboard the Star Hopper while fighting the Nihil pirate organization.", "I led an army of clone troopers against the Separatist Droid Army in the first battle of the Clone Wars.", "I survived Order 66 and retreated into exile on Dagobah, later guiding Luke Skywalker.", "Judge me by my size, do you?" ],
+  "fact" : "Yoda was a legendary Jedi Grand Master who led the Jedi Order through the time of the High Republic, in the years leading up to its destruction by the Sith, and during the transformation of the Galactic Republic into the Galactic Empire."
+}, {
+  "name" : "Boba Fett",
+  "clues" : [ "I was originally code‑named unit A0050, an unaltered clone of my father.", "I once served as Jaster Mereel within the Journeyman Protectors, borrowing my father's mentor's name.", "I lost a leg in the sarlacc and later replaced it with a prosthetic on Kamino.", "I transported a smuggler from Bespin to a Hutt's palace on Tatooine.", "I am a feared bounty hunter who wears Mandalorian armor." ],
+  "fact" : "Boba Fett was a renowned human male Mandalorian bounty hunter of Clan Fett whose career spanned decades, from the fall of the Galactic Republic to the end of the rule of the Galactic Empire and the era that followed where he ascensed as ruler of Mandalore."
+}, {
+  "name" : "Echo",
+  "clues" : [ "I was part of Domino Squad with Fives, Hevy, Cutup, and Droidbait before graduating.", "I survived a massive explosion on Lola Sayu that everyone thought killed me.", "My cybernetic enhancements saved me from Order 66, making me immune to its effects.", "I joined the Bad Batch and later helped rescue Omega from Mount Tantiss.", "I am known as the Hero of Anaxes, the cyborg clone who turned the tide against the Separatists." ],
+  "fact" : "Echo, formerly designated CT-1409 and known as the Hero of Anaxes, was a genetically defective human male clone trooper, veteran Clone Corporal, and former Advanced Recon Commando of the elite 501st Legion."
+}, {
+  "name" : "Padmé Amidala Naberrie",
+  "clues" : [ "I was born to Ruwee and Jobal on a peaceful Mid Rim world.", "I adopted a regnal name when I became queen at thirty‑two BBY.", "I cast a Vote of No Confidence that paved the way for Palpatine’s rise.", "I served in the Galactic Senate while secretly married to a Jedi Knight.", "I am remembered for dying after giving birth to twins who would later restore balance." ],
+  "fact" : "Padmé Amidala Naberrie, also simply known as Padmé Amidala, was a human female politician who represented the people of Naboo during the final years of the Galactic Republic."
+}, {
+  "name" : "Galen Marek",
+  "clues" : [ "I was raised by a Sith Lord after my Jedi parents were killed on Kashyyyk.", "I was given a secret codename and used as a hidden assassin for the Empire.", "I was ordered to eliminate the remaining Jedi Masters, including Rahm Kota and Shaak Ti.", "I betrayed my master by rescuing senators and infiltrating the Death Star.", "I am best known as the apprentice whose actions helped form the Alliance to Restore the Republic." ],
+  "fact" : "Galen Marek (pronounced /ɡeɪlən ˈmæɹɛk/) was a Force-sensitive human male who became an accomplished warrior during the Imperial Era."
+}, {
+  "name" : "Gavin Darklighter",
+  "clues" : [ "I was the younger cousin of the Rebel pilot who fell at Yavin 4, yet his death barely registered for me.", "I grew up flying a T‑16 skyhopper over Beggar’s Canyon, honing piloting skills on Tatooine’s dunes.", "I joined the New Republic military and earned a place in the legendary squadron once led by my cousin’s unit.", "I later commanded the Galactic Alliance Fourth Fleet, forcing an enemy withdrawal at the Battle of Balmorra.", "I am best known as the former Rogue Squadron leader who rose from a Tatooine farm boy to admiral." ],
+  "fact" : "Gavin Darklighter was a Human male from Tatooine born during the Imperial Era."
+}, {
+  "name" : "Reath Silas",
+  "clues" : [ "I uncovered the ancient Nameless Control Rods and later unearthed the legendary Rod of Ages while researching the Tolemite civilization.", "I spent countless hours in the Jedi Archives, even having a dedicated carrel reserved exclusively for me.", "I was stranded on an Amaxine space station after the Byne Guild transport Vessel was knocked out of hyperspace.", "I helped battle the Drengir threat alongside my master Cohmac Vitus after being sent to the galactic frontier.", "I am a Jedi Knight who was knighted after the battle against the Nihil on Starlight Beacon." ],
+  "fact" : "Reath Silas was a human male Jedi Knight who lived during the High Republic Era."
+}, {
+  "name" : "Dash Rendar",
+  "clues" : [ "I witnessed my brother's death when a Black Sun sabotage caused his freighter to crash into the Imperial Museum.", "I once pretended to die when my ship appeared destroyed fleeing Coruscant to escape Imperial and Black Sun retaliation.", "I was hired to escort a famous swoop racer, protecting her while smuggling supplies for the Rebels.", "I helped Rogue Squadron hold off Imperial ground forces on Hoth, even destroying an All Terrain Armored Transport.", "I pilot a YT‑2400 light freighter known as the Outrider, a ship famed for its speed and my daring exploits." ],
+  "fact" : "Dash Rendar was a Human male smuggler and freelancer."
+}, {
+  "name" : "Mon Mothma",
+  "clues" : [ "I was betrothed to Perrin Fertha and later arranged my daughter’s marriage to Stekan Sculdun to conceal my rebel connections.", "I served in the Republic Senate, then the Imperial Senate, before resigning to join the underground resistance.", "I collaborated with Bail Organa and Luthen Rael to build a secret network opposing Emperor Palpatine.", "I became the Chancellor of the Rebel Alliance, leading it to overthrow the Empire.", "I am remembered as the founder and civilian leader of the Rebel Alliance who later headed the New Republic." ],
+  "fact" : "Mon Mothma, also known affectionately as Double-M, was a human female Chandrilan politician and revolutionary leader who was one of the Alliance to Restore the Republic's founding members and its civilian leader."
+}, {
+  "name" : "Alliance Commander",
+  "clues" : [ "I was once encased in carbonite by Arcann before a rescue team freed me.", "I intercepted Vitiate on Ziost, yet could not prevent the planet’s destruction.", "I led an incursion onto the Sith homeworld Korriban and later reclaimed the fallen Jedi world Tython.", "I defeated Arcann in the pivotal battle of Odessen, empowered by Valkorion’s spirit and teachings of Satele Shan.", "I am the legendary Force‑sensitive champion who destroyed the ancient dark‑side entity Tenebrae." ],
+  "fact" : "The Alliance Commander, also known as the Outlander, was a legendary Force-sensitive champion of the Galactic Republic responsible for leading the Eternal Alliance against the tyrannical Eternal Empire and destroying the ancient dark-side entity Tenebrae."
+}, {
+  "name" : "Darth Bane",
+  "clues" : [ "I studied the ancient Revan holocron on Lehon to devise the thought bomb that annihilated the Brotherhood of Darkness.", "I escaped a Republic arrest with the help of my friend Groshik after killing an ensign who tried to mug me.", "I was a foot soldier in the Gloom Walkers before being recognized as Force‑sensitive and taken to the Sith Academy on Korriban.", "I survived a lethal duel on Doan, only to be captured and later escape with my apprentice Zannah.", "I created the Rule of Two, ensuring only a master and an apprentice could exist at any time." ],
+  "fact" : "I am the Dark Lord who will restore the Sith to glory."
+}, {
+  "name" : "Nas Choka",
+  "clues" : [ "I manipulated an alliance with the Hutts to launch a major offensive against Fondor Shipyards.", "I was escalated to Supreme Commander of the flagship after the Jamaane coup.", "I led the defense of Yuuzhan'tar while threatened by the living planet Zonama Sekot.", "I became the final warmaster after Warmaster Tsavong Lah died at the Battle of Ebaq 9.", "I was the Yuuzhan Vong warmaster who negotiated the Sekot Accords ending the war." ],
+  "fact" : "Nas Choka was a distinguished Yuuzhan Vong warrior who rose through the ranks of his caste to become the final warmaster of his species."
+}, {
+  "name" : "Saw Gerrera",
+  "clues" : [ "I was trained by Anakin Skywalker and Captain Rex during the Clone Wars.", "I operate under the codename \"Stoneface\" and lead the extremist cell known as the Partisans.", "I lost my sister Steela in the final battle that liberated my homeworld.", "I rescued and adopted Jyn Erso after her family was killed on Lah'mu.", "I am remembered as the radical rebel whose tactics contrasted with the main Alliance leaders." ],
+  "fact" : "Saw Gerrera was a human male Onderonian resistance fighter who, as a leading member of the Onderon rebels, fought against the Confederacy of Independent Systems on Onderon during the Clone Wars."
+}, {
+  "name" : "0-0-0",
+  "clues" : [ "I once sabotaged an auction to force my creator to grant me freedom.", "I shot a hole in my own head to destroy circuitry after the Tarkin Initiative tried to hard‑code my ethics.", "I was appointed as an interrogation specialist aboard the Executor after the Empire wiped my memory.", "I frequently partner with BT‑1, another droid, on missions for Doctor Aphra.", "I am a protocol droid known for etiquette, customs, translation, and torture." ],
+  "fact" : "I’m 0-0-0 or Triple-Zero, if you prefer. I'm a protocol droid, specialized in etiquette, customs, translation and torture, ma'am."
+}, {
+  "name" : "Darth Plagueis",
+  "clues" : [ "I was handed to a Bith Sith lord as a child after my mother surrendered me.", "I led a financial corporation that secretly furthered Sith schemes across the Republic.", "I discovered a young politician on Naboo and guided him to murder his family.", "My apprentice eventually betrayed me, killing me while I slept on Coruscant.", "I am famed for mastering the power to prevent death and even create life through the Force." ],
+  "fact" : "Darth Plagueis was a Dark Lord of the Sith so powerful and so wise, he could use the Force to influence the midi-chlorians to create life."
+}, {
+  "name" : "Jaden Korr",
+  "clues" : [ "I discovered my consciousness living inside a clone body after my death.", "I killed over two dozen people aboard Centerpoint Station by spacing them, an act I deeply regret.", "I was the apprentice of Kyle Katarn and later took Marr Idi‑Shael as my Padawan.", "I helped defeat the Disciples of Ragnos by slaying their leader on Korriban.", "I was trained at Luke Skywalker's Jedi Praxeum on Yavin 4 and became a Jedi Knight." ],
+  "fact" : "Jaden Korr was a Human male Force-sensitive who was accepted to train as a Jedi at Jedi Master Luke Skywalker's Jedi Praxeum on the moon of Yavin 4 in 14 ABY."
+}, {
+  "name" : "Mace Windu",
+  "clues" : [ "I once infiltrated a mission on Metagos under the alias Solver.", "I earned the nickname \"The Hammer of Ryloth\" after liberating that world.", "I was trained in combat by T'ra Saa, a specialist instructor.", "I served as a Jedi General leading the Grand Army of the Republic during the Clone Wars.", "I am remembered for confronting the Chancellor in the Senate and being betrayed by Anakin." ],
+  "fact" : "Mace Windu was a revered Force-sensitive human male Jedi Master and member of the Jedi High Council during the last years of the Republic Era."
+}, {
+  "name" : "Talon Karrde",
+  "clues" : [ "I memorized the secret coordinates of the legendary lost Katana fleet and erased them from the ship’s computer.", "I rose from a lieutenant under Jorj Car'das to quietly assume control of his organization when he vanished.", "I rescued Luke Skywalker from deep space and forced Grand Admiral Thrawn to place a bounty on my head.", "I founded the Smugglers' Alliance to represent smugglers to the New Republic and fight Thrawn’s forces.", "I am best known as a smuggler and information broker who dominated the underworld market in information." ],
+  "fact" : "Talon Karrde was a smuggler and information broker who dominated the underworld market in information."
+}, {
+  "name" : "Vestara Khai",
+  "clues" : [ "I was initiated as a Tyro in my planet's local Sith Tribe at age ten.", "I was later apprenticed to Lady Olaris Rhea after the Sith Meditation Sphere Ship contacted our tribe.", "I killed High Lord Sarasu Taalon to stop his transformation into an Abeloth-like entity.", "I ultimately renounced the dark side, trained as a Jedi, and fell in love with Ben Skywalker.", "I was promoted to Sith Lady by the sentient ship that rescued me, becoming its most trusted lieutenant." ],
+  "fact" : "Vestara Khai was a Force-sensitive female Human born to Sith Saber Gavar Khai and his wife, Lahka, on the remote planet Kesh in 27.5 ABY."
+}, {
+  "name" : "Zayne Carrick",
+  "clues" : [ "I was the sole survivor of a Padawan massacre orchestrated by our own Masters.", "I captured the small-time hood Marn Hierogryph after repeatedly failing to do so.", "I turned down the Jedi High Council’s offer to become a Jedi Knight to work as a loner Jedi.", "I partnered with the Arkanian Offshoots Camper and Jarael to clear my name and fight the Covenant.", "I am best known for being a marginal‑sensitivity Padawan who saved lives without asking or payment." ],
+  "fact" : "Zayne Carrick was a male Human who was a Jedi Padawan during the Mandalorian Wars."
+}, {
+  "name" : "Ulic Qel-Droma",
+  "clues" : [ "I trained alongside the Twi'lek Tott Doneeta under Master Arca Jeth on Arkania.", "I infiltrated the Krath cult, pretending to be a fallen Jedi before succumbing to its dark influence.", "I was betrayed by my lover Aleema Keto during my assault on Coruscant and captured by Jedi knights.", "I slew my own brother Cay in front of my former comrades on the fortress-world of Ossus.", "I am best known for becoming a Dark Lord of the Sith after turning against the Jedi Order." ],
+  "fact" : "Ulic Qel-Droma was, during different parts of his life, a Jedi Knight of the Old Republic, a warlord in the Empress Teta star system, and a Dark Lord of the Sith."
+}, {
+  "name" : "Satele Shan",
+  "clues" : [ "I studied under the Zabrak Battlemaster on the Sith homeworld of Korriban, witnessing its recapture in 3681 BBY.", "I secretly gave birth to my son with a Republic trooper, raising him with the help of my first master before returning him to the Order.", "I rediscovered the Jedi Order's ancient homeworld in the Deep Core, which led to my appointment as Grand Master.", "I turned the tide of the Battle of Alderaan by rescuing a special forces unit during the Empire's invasion in 3667 BBY.", "I am best known as the Jedi Grand Master who guided the Order through the Cold War and the Galactic War." ],
+  "fact" : "Satele Shan was a Force-sensitive Human female who served as the Jedi Order's Grand Master during the Cold War and the Galactic War between the Galactic Republic and the Sith Empire."
+}, {
+  "name" : "Quarra Thayn",
+  "clues" : [ "I served as wardmaster and chief military administrator of the city of Uhrar.", "I guided High Lord Edell Vrai on a reconnaissance mission to Sus'mintri while secretly planning to scare the Sith away.", "I fought alongside Edell against Korsin Bentado inside the world watch of Vaal Hall.", "I was a Force‑sensitive Keshiri who helped stop the Lost Tribe's invasion of Alanciar.", "I am best known for betraying the Sith and aiding the Alanciari military to defend my homeland." ],
+  "fact" : "Quarra Thayn was a Force-sensitive Keshiri female from Uhrar on the continent of Alanciar on the planet Kesh."
+}, {
+  "name" : "Chewbacca",
+  "clues" : [ "I escaped Trandoshan slavers on Wasskah with Jedi Commander Ahsoka Tano.", "I commanded the Kachirho Wookiee Militia alongside General Tarfful during the Battle of Kashyyyk.", "I was enslaved by the Empire until rescued by Corporal Han Solo, becoming his co‑pilot.", "I helped destroy the shield generator on Endor, allowing the Alliance to destroy the second Death Star.", "I am best known as the towering, vocal co‑pilot of the Millennium Falcon." ],
+  "fact" : "Chewbacca, known affectionately to his friends as Chewie, was a Wookiee male warrior, smuggler, mechanic, pilot, and resistance fighter who fought in the Clone Wars, the Galactic Civil War, the Cold War, and the subsequent First Order-Resistance War."
+}, {
+  "name" : "Edell Vrai",
+  "clues" : [ "I was regarded by Caretaker Varner Hilts as one of the most forward‑looking members of Golden Destiny.", "I used my mathematical skills to become the Tribe’s chief engineer and designed hydrogen‑based airships pulled by uvaks.", "I led the first reconnaissance party of three airships—Candra, Lillia, and Dann Itra—across the eastern ocean in 2975 BBY.", "I teamed with the Keshiri warrior Quarra Thayn to defeat High Lord Bentado and his coup in Alanciar.", "I later became the de‑facto governor of Alanciar after its conquest." ],
+  "fact" : "Edell Vrai was a Human male who was a member of the Golden Destiny faction in 3000 BBY."
+}, {
+  "name" : "Kyle Katarn",
+  "clues" : [ "I built and maintained my father's custom labor droid, WeeGee, mastering its binary communication.", "I once sabotaged the Empire's Dark Trooper Project during covert Rebel missions.", "I taught myself Jedi ways after discovering my Force sensitivity while searching for the Valley of the Jedi.", "I fell temporarily to the dark side on Dromund Kaas, only to be redeemed by my padawan, Mara Jade.", "I am a former Imperial officer turned Rebel operative who wields a lightsaber and fights for the New Republic." ],
+  "fact" : "Kyle Katarn was a famous Force-sensitive Human male Rebel operative from Sulon and later a Jedi of the New Jedi Order."
+}, {
+  "name" : "Indara",
+  "clues" : [ "I was trapped in the mines of Seswenna during the Farlingan Collapse.", "I later served as a Jedi archivist within the Coruscant Temple.", "I escorted Senator Jakob Garn on a mission to uncover lightsaber nullifier weapons.", "I became a Jedi Master and trained Padawan Torbin on Brendok.", "I was slain by the Sith assassin Mae‑ho in a noodle shop on Ueda." ],
+  "fact" : "Indara was a human female who joined the Jedi Order as a youngling during the High Republic Era."
+}, {
+  "name" : "Darth Krayt",
+  "clues" : [ "I once served as a Jedi Padawan to Ki‑Adi‑Mundi and An'ya Kuro.", "I survived both the Clone Wars and the Great Jedi Purge.", "I founded the hidden Sith order called the One Sith on Korriban.", "I ruled the galaxy for seven years after deposing Emperor Roan Fel.", "I am the Dark Lord who fought Luke Skywalker against Abeloth and later battled Cade Skywalker." ],
+  "fact" : "Darth Krayt, born A'Sharad Hett, revered as the Dragon of the Sith, and known to some members of the Skywalker family as the Dark Man, was a long-lived Force-sensitive Human male who served as both a Jedi Master and general in the waning days of the Galactic Republic and as Dark Lord of the Sith following the fall of Emperor Palpatine."
+}, {
+  "name" : "Jarael",
+  "clues" : [ "I bear the Flames of the Crucible tattoos, a symbol only true fans recognize.", "I was once a slave who escaped with the help of a scientist named Camper.", "I fought alongside a fugitive named Zayne Carrick after rescuing him from a Jedi sentence.", "I discovered a dormant Force sensitivity during the Mandalorian Wars.", "I am best known as the fierce protector who constantly shields Zayne Carrick." ],
+  "fact" : "Jarael, born Edessa, was a female Arkanian Offshoot."
+}, {
+  "name" : "Lana Beniko",
+  "clues" : [ "I was appointed head of the reformed Sith Intelligence after the battle against Revan.", "I forged a temporary coalition between the Republic and the Sith Empire on Yavin 4.", "I teamed up with Republic SIS agent Theron Shan and a Wookiee smuggler to expose a traitorous Dark Council member.", "I helped locate and repair the legendary vessel Gravestone to oppose the Eternal Fleet.", "I am known as a Sith Lord who fought alongside Darth Marr against Revan." ],
+  "fact" : "Lana Beniko was a Human female Sith Lord of the reconstituted Sith Empire."
+}, {
+  "name" : "Porter Engle",
+  "clues" : [ "I spent a year scavenging parts to construct an EX droid capable of slipping through the Nihil Stormwall.", "I repeatedly clashed with the mercenary General Viess, whose obsession with defeating me spanned decades.", "I earned the title \"Blade of Bardotta\" after fighting five days to break that planet's siege.", "After retiring from combat, I became the Jedi Outpost’s chef, famous for my Nine‑Egg Stew.", "I am best remembered as the legendary Blade of Bardotta, a Jedi Master and cook." ],
+  "fact" : "Porter Engle, known as the Blade of Bardotta, was a male Ikkrukkian Jedi Master and cook who lived during the High Republic Era."
+}, {
+  "name" : "Pre Vizsla",
+  "clues" : [ "I forged an alliance with the Confederacy of Independent Systems to gain aid for conquering Mandalore.", "I publicly served as governor of Concordia while secretly organizing the Death Watch.", "I rescued the rogue Sith Lords Maul and Savage Opress, joining their Shadow Collective.", "I deposed Duchess Satine and installed myself as Mandalore's prime minister.", "I am famed for wielding the Darksaber and leading the Death Watch." ],
+  "fact" : "Pre Vizsla was a human male Mandalorian warrior who, during the final years of the Galactic Republic Era, led the terrorist organization known as the Death Watch and briefly ruled as the Mand'alor before his death."
+}, {
+  "name" : "Zare Leonis",
+  "clues" : [ "I captained the grav‑ball team, the AppSci SaberCats, leading them to a winning season at the Junior Academy.", "I secretly collaborated with my girlfriend, Merei Spanjaf, to funnel rebel intelligence while pretending to serve the Empire.", "I infiltrated the secret Commandant's Cadets society at the Imperial Academy on Arkanis to uncover my sister’s whereabouts.", "I was sentenced to death after a sham tribunal, but escaped thanks to a final meal provided by my mentor Lieutenant Chiron.", "I am best known as the Imperial cadet who acted as a spy for the rebels while searching for his missing sister." ],
+  "fact" : "Zare Leonis was a male human Imperial cadet at the Academy for Young Imperials on the planet Lothal who worked as a spy for the rebels."
+}, {
+  "name" : "Lourna Dee",
+  "clues" : [ "I was identified by the code Unit 4978/7179 and used the aliases Inun and Sal Krost.", "I replaced my left hand with a cybernetic prosthetic after many battles.", "I commandeered the prison ship Restitution, renamed it after myself, and recruited the inmates as new crew.", "I rose to become a Tempest Runner, one of three leaders of the Nihil’s feared Tempest.", "I am most infamous for leading the Nihil’s assault on the Republic Fair." ],
+  "fact" : "Lourna Dee, born Lourna'dee and known by the code Unit 4978/7179 and the pseudonyms Inun and Sal Krost, was a Twi'lek female from the planet Aaloth who held the rank of Tempest Runner in the marauder organization known as the Nihil."
+}, {
+  "name" : "Cal Kestis",
+  "clues" : [ "I worked as a rigger for the Scrapper Guild on Bracca before being rescued by the Stinger Mantis crew.", "I was the Padawan of Jedi Master Jaro Tapal and fought alongside him during the Clone Wars.", "I was hunted by the Inquisitors after the Empire’s purge and later joined a crew that included a droid named BD‑1.", "I chose to destroy a Jedi holocron to keep Force‑sensitive children safe from the Sith.", "I am the surviving Jedi who reignites the Order after surviving Order 66." ],
+  "fact" : "Cal Kestis was a Force-sensitive human male who became a Jedi Knight during the reign of the Galactic Empire."
+}, {
+  "name" : "Cassian Jeron Andor",
+  "clues" : [ "I was born on Kenari and originally called Kassa before being rescued by Clem and Maarva.", "I once used the alias Keef Girgo while vacationing on Niamos after the Aldhani heist.", "I led numerous Alliance Intelligence missions, trusted by High Command to oversee critical operations.", "I assembled a volunteer team to steal the Death Star plans on Scarif, knowing it could cost my life.", "I am the rebel operative whose sacrifice secured the Death Star schematics, becoming a hero of the Rebellion." ],
+  "fact" : "Cassian Jeron Andor was a human male operative of the Alliance to Restore the Republic who was remembered as a hero after his sacrifice to secure the Galactic Empire's Death Star plans at the Battle of Scarif."
+}, {
+  "name" : "Tech",
+  "clues" : [ "I was the squad's computer and weapons specialist, renowned for unparalleled intellect among the Bad Batch.", "My genetic mutations made me the brains of the team, granting me exceptional scientific and engineering abilities.", "I deserted the Empire alongside Omega and the other Batch members, rejecting Imperial loyalty.", "During the Imperial summit on Eriadu, I sacrificed myself so my comrades could escape the overwhelming forces.", "I am best known as the Bad Batch’s brilliant hacker and science whiz, always fixing gadgets for the team." ],
+  "fact" : "Tech, formerly designated CT-9902, was a clone commando who served in the Grand Army of the Republic during the Clone Wars as a member of Clone Force 99, also known as the \"Bad Batch,\" and who later deserted the Galactic Empire."
+}, {
+  "name" : "Viqi Shesh",
+  "clues" : [ "I channeled millions of refugees to worlds I knew the Yuuzhan Vong would soon target.", "I served as the administrative senator for the Senate Select Committee for Refugees while feeding the invaders information.", "I attempted to arrange the assassination of Bothan Chief of State Borsk Fey'lya at the warmaster's behest.", "I was exposed as a Yuuzhan Vong spy after a botched attack on the Solo residence.", "I ended my life by leaping from the ruined towers of Coruscant." ],
+  "fact" : "Viqi Shesh was a female Human politician from the Kuat system who attained galactic infamy due to her collaboration with the invading Yuuzhan Vong species during the Yuuzhan Vong War."
+}, {
+  "name" : "Marchion Ro",
+  "clues" : [ "I mentored Nan and Krix Kamerat as my protégés within the Nihil.", "I unleashed the Great Leveler on Jedi Master Loden Greatstorm, turning him to dust on Grizal.", "I revealed myself on a galaxy‑wide broadcast after the Starlight Beacon disaster, demanding the Republic stay away.", "I served as the Eye of the Nihil, leading the marauder fleet after my father's murder.", "I caused the Great Disaster by crashing the Legacy Run into a cargo freighter, igniting a hyperspace cataclysm." ],
+  "fact" : "Marchion Ro was a male Evereni who held the title of Eye of the Nihil in the days of the High Republic."
+}, {
+  "name" : "Vernestra Rwoh",
+  "clues" : [ "I once threw my master across the room with the Force during a sparring session.", "I wield a purple lightsaber that can elasticize its blade into a lightwhip.", "I was promoted to Jedi Knight at fifteen, the youngest in many years.", "I later became a Jedi Master who trained the apprentice known as \"the Stranger\".", "I am a Mirialan Jedi Master famous for my unique purple lightwhip." ],
+  "fact" : "Vernestra Rwoh was a Mirialan female Jedi Master who lived during the High Republic Era."
+}, {
+  "name" : "Theron Shan",
+  "clues" : [ "I was raised by my former Jedi master after being given away at birth.", "I discovered my true father was the Republic’s Supreme Commander while sabotaging a superweapon.", "I killed both Darth Mekhis and his successor Darth Karrid in separate battles.", "I served as a top field agent for the Republic’s Strategic Information Service.", "I am best known for fighting alongside my mother against Revan and the Sith Emperor." ],
+  "fact" : "Theron Shan was a Human male of the Shan family, the secret son of Jedi Grand Master Satele Shan and Supreme Commander Jace Malcom of the Republic Military."
+}, {
+  "name" : "Bossk'wassak'Cradossk",
+  "clues" : [ "I claimed I was the only survivor of my clutch after devouring my siblings' eggs, though my sister actually lived.", "I piloted a modified YV-666 light freighter called the Hound's Tooth as my primary transport.", "I mentored the orphaned Boba Fett alongside Aurra Sing during the Clone Wars.", "I was summoned by Darth Vader to capture Han Solo, Chewbacca, and their ship, the Millennium Falcon.", "I am infamous throughout the galaxy for being a relentless hunter of Wookiees." ],
+  "fact" : "Bossk'wassak'Cradossk, known more commonly as Bossk, was a male Trandoshan bounty hunter and the son of Cradossk who was known for hunting Wookiees."
+}, {
+  "name" : "Rahm Kota",
+  "clues" : [ "I refused to command clone troopers, leading a volunteer militia instead during the Clone Wars.", "I was blinded in a duel with the secret apprentice of Darth Vader on Nar Shaddaa.", "I helped the apprentice who fought Vader to contact Bail Organa and other senators to form the Alliance to Restore the Republic.", "I was captured on the Death Star and rescued by the apprentice who defeated Vader there.", "I am a Jedi Master who became a key general in the Rebellion against the Empire." ],
+  "fact" : "Rahm Kota was a Human male who served as a Jedi Master and General during the Clone Wars."
+}, {
+  "name" : "Ysanne Isard",
+  "clues" : [ "I once survived a failed mission to Darkknell, only to blame my own father for the disaster.", "I commanded the second Executor‑class Star Dreadnought, the Lusankya, turning it into a hidden prison beneath Coruscant.", "I engineered the assassination of Grand Vizier Sate Pestage and the Imperial Ruling Council, seizing power as Empress in all but name.", "I released the Krytos virus to cripple Coruscant after its inevitable fall to the New Republic.", "I am remembered as the ruthless Director of Imperial Intelligence nicknamed \"Iceheart\" who ruled the Empire after the Emperor’s death." ],
+  "fact" : "Ysanne Isard was a female Human who served as the Director of Imperial Intelligence for several years during the Galactic Civil War, and ruled the Galactic Empire herself for a time after the Emperor's death in 4 ABY."
+}, {
+  "name" : "Adi Gallia",
+  "clues" : [ "I once lost my first lightsaber on a mission before 32 BBY and had to replace it for the rest of my life.", "I ran a covert intelligence network on Coruscant that rivaled the official security services.", "I led the 91st Mobile Reconnaissance Corps and fought alongside pirate groups like the Lok Revenants.", "I was captured briefly by General Grievous during the Battle of Patitite Pattuna before being rescued.", "I am remembered as the Jedi Master and High Council member who fell to Savage Opress on Florrum." ],
+  "fact" : "Adi Gallia was a Force-sensitive Tholothian female Jedi Master of the Jedi Order and member of the Jedi High Council during the final decades of the Galactic Republic Era."
+} ]

@@ -1,0 +1,401 @@
+[ {
+  "name" : "James T. Kirk",
+  "clues" : [ "I once contracted Vegan choriomeningitis, and the pathogen lingered in my bloodstream for life.", "I was one of only nine survivors who witnessed the Tarsus IV colony massacre as a teenager.", "I earned the Palm Leaf of Axanar Peace Mission during my cadet years.", "I commanded the Constitution‑class starship USS Enterprise (NCC‑1701) and later its successor.", "I am the legendary Starfleet captain known for boldly going where no one has gone before." ],
+  "fact" : "James Tiberius \"Jim\" Kirk was a male Human Starfleet officer who lived during the 23rd century."
+}, {
+  "name" : "Jean-Luc Picard",
+  "clues" : [ "I carry remnants of Borg DNA in my cells.", "I taught my dog Number One to obey French commands.", "I presided over the Klingon Empire's succession as Arbiter.", "I commanded the flagship Enterprise-D during its historic missions.", "I am the captain who famously says, “Make it so.”" ],
+  "fact" : "Jean-Luc Picard was a celebrated Starfleet officer, archaeologist, writer, historian, diplomat, and philanthropist, who served throughout much of the 24th century."
+}, {
+  "name" : "Chakotay",
+  "clues" : [ "I was born on the colony Trebus near the Cardassian Demilitarized Zone in 2329.", "I am a descendant of Ce Acatl, whose mixed heritage began when a white conqueror fathered him.", "I served as a Maquis member before being rescued and becoming first officer on a stranded starship.", "I spent seven years traveling the Delta Quadrant as the second‑in‑command of that ship.", "I am best known as the first officer serving under Captain Janeway on Voyager." ],
+  "fact" : "Captain Chakotay was a 24th century Human male of Nicarao descent who served as a Starfleet officer before joining the Maquis."
+}, {
+  "name" : "Kathryn Janeway",
+  "clues" : [ "I once spilled my sister's paints and blamed our dog.", "I grew up on my grandfather's Indiana farm, loving Welsh rarebit there.", "I lost my father to drowning under a polar icecap on Tau Ceti Prime, which plunged me into deep depression.", "I led the USS Voyager on its unprecedented journey across the Delta Quadrant.", "I am best known as the first Federation captain to successfully traverse the Delta Quadrant." ],
+  "fact" : "Admiral Kathryn M. Janeway was a 24th and early 25th century Starfleet officer."
+}, {
+  "name" : "Spock",
+  "clues" : [ "I bear serial number S 179-276 SP.", "I am a descendant of Arthur Conan Doyle through my mother.", "I was betrothed to T'Pring as a child according to Vulcan marriage procedure.", "I served as science officer and later captain of the USS Enterprise.", "I am famed for my logical mind and Vulcan heritage." ],
+  "fact" : "Spock – whose full name was generally considered unpronounceable by Humans – was a male Human/Vulcan hybrid who lived during the 23rd and 24th centuries, and who became one of the most distinguished and respected figures in the United Federation of Planets."
+}, {
+  "name" : "Worf",
+  "clues" : [ "I bear a scar on my arm from a beast that mauled me during a childhood ritual hunt on the Khitomer colony.", "I once kept a pet targ while growing up on the farming colony of Gault.", "I was the first Klingon ever to join Starfleet, serving aboard the USS Enterprise and Deep Space 9.", "I courted and married the brilliant scientist Jadzia Dax, becoming her husband.", "I am best known as the Klingon officer who served on the USS Enterprise (NCC‑1701‑D)." ],
+  "fact" : "I am a Klingon warrior and a Starfleet officer."
+}, {
+  "name" : "Carol Freeman",
+  "clues" : [ "I was close friends with William T. Riker during my early officer days.", "I once escorted an Enterprise out of Spacedock, though it’s unclear which incarnation.", "I created the ship‑wide “Boimler Effect” mandate encouraging flexibility over blind rule‑following.", "I imposed strict deadlines on my crew during the Gelraki incident, then quickly reversed them after a crew member’s advice.", "I am the captain of the USS Cerritos, known for handling second contact missions." ],
+  "fact" : "Captain Carol Freeman was a female Human Starfleet officer who lived during the 2380s, and served as the commanding officer of the USS Cerritos, which specialized in second contact missions."
+}, {
+  "name" : "Christopher Pike",
+  "clues" : [ "I once drew my phaser and chased a pants‑less Nausicaan, ending tangled in the alien’s trousers.", "I earned an \"F\" in Astrophysics at Starfleet Academy while receiving top marks in all other classes.", "I rode two horses named Tango and Mary Lou through the parkland surrounding my hometown.", "I was given command of the Enterprise in 2250 and became one of Starfleet’s most decorated captains.", "I am best known as the original captain of the USS Enterprise before Kirk." ],
+  "fact" : "Christopher \"Chris\" Pike was a 23rd century male Human Federation Starfleet officer who was perhaps best known for serving as the commanding officer of the USS Enterprise (NCC-1701)."
+}, {
+  "name" : "William T. Riker",
+  "clues" : [ "My ancestor Thaddius served as a Union Army colonel during the mid‑19th‑century American Civil War.", "I served as first officer to Captain Jean‑Luc Picard for fifteen years aboard both the NCC‑1701‑D and NCC‑1701‑E.", "Later I accepted command of the starship Titan, leading its crew on numerous missions.", "My wife is the empathic counselor Deanna Troi, and our children are named Thaddeus and Kestra.", "I am best known as the charismatic first officer of the USS Enterprise." ],
+  "fact" : "William Thomas \"Will\" Riker was a 24th century male Human Starfleet officer."
+}, {
+  "name" : "Dukat",
+  "clues" : [ "I once cleaned a compartment after an explosive decompression, keeping me awake for a week.", "I rejected the legate title because I preferred being a Gul, which I found more hands‑on.", "I was imprisoned in the Fire Caves with the Pah‑wraiths after a fateful confrontation with the Emissary.", "I became ruler of the Cardassian Union overnight after negotiating Cardassia's entry into the Dominion.", "I was the Prefect of Bajor, the last to hold that position, and the main Cardassian antagonist on Deep Space 9." ],
+  "fact" : "Dukat, S.G. was a Cardassian military officer who served as Prefect of Bajor in the final years of the Bajoran Occupation."
+}, {
+  "name" : "Data",
+  "clues" : [ "I once leapt into a deep underground cave and fell 11.75 meters without damage.", "My construction includes teeth, an artificial tongue, and tear ducts.", "My storage capacity is eight hundred quadrillion bits and I can perform sixty trillion operations per second.", "I was resurrected as the Daystrom Android M-5-10, containing fragments of Lore, Lal, and B‑4.", "I am an android who serves as an operations officer on the USS Enterprise." ],
+  "fact" : "Lieutenant Commander Data was a Soong-type android, the first and only such being ever to enter Starfleet."
+}, {
+  "name" : "Seven of Nine",
+  "clues" : [ "I once spent three years aboard the USS Raven searching for the Borg with my exobiologist parents.", "I was assimilated at six, spent twenty‑four years as a Borg drone, and remembered the taste of nanoprobes.", "I served as first officer on the USS Titan before being promoted to captain of the Enterprise‑G.", "I have legal wards such as Icheb and Mezoti, whom I consider my children.", "I am the former Borg drone who reclaimed her humanity and now commands a Starfleet starship." ],
+  "fact" : "Seven, formal designation Seven of Nine, was a human female Starfleet captain active in the late 24th and early 25th centuries."
+}, {
+  "name" : "The Doctor",
+  "clues" : [ "I was created on Jupiter Station by Dr. Lewis Zimmerman, modeled after his own appearance.", "I was originally limited to 1,500 hours of emergency use before Voyager stranded us.", "I once shrank when Voyager entered a quantum singularity, damaging my imaging processor.", "I engineered holographic lungs to keep Neelix alive after Vidiians harvested his.", "I serve as the chief medical officer aboard Voyager throughout its seven‑year Delta Quadrant voyage." ],
+  "fact" : "\"The Doctor\" (also known as just \"Doctor\" or \"Doc\") was USS Voyager's Emergency Medical Holographic program (or \"EMH\") and chief medical officer during the ship's seven-year journey through the Delta Quadrant."
+}, {
+  "name" : "Deanna Troi",
+  "clues" : [ "I was genetically bonded to a human named Wyatt Miller as a child, a Betazoid custom.", "I discovered my older sister Kestra only after her memories resurfaced decades later.", "I transferred to the USS Titan in 2379 after serving on both Enterprise‑D and Enterprise‑E.", "I have a well‑known fondness for chocolate that the crew often jokes about.", "I serve as the ship's counselor, using my empathic abilities to guide the crew." ],
+  "fact" : "Deanna Troi was a female Betazoid–Human hybrid Starfleet officer."
+}, {
+  "name" : "Jonathan Archer",
+  "clues" : [ "I earned twenty‑six merit badges as an Eagle Scout, including a Wilderness badge in a New Zealand rainforest.", "I once saved Lieutenant Tucker on Titan by stopping him from removing his helmet during a suit malfunction.", "I was the flight director for the NX‑Alpha’s warp‑two test, which ended in the ship’s destruction.", "I led the NX‑Beta on an unauthorized field test, setting a new speed record of warp 2.5.", "I captained Earth’s first full‑scale starship and later became one of the Federation’s earliest presidents." ],
+  "fact" : "Jonathan Archer was a 22nd century Human Starfleet officer and captain of, United Earth's first full-fledged starship."
+}, {
+  "name" : "Tom Paris",
+  "clues" : [ "I was resurrected after dying in Voyager's sickbay in 2372.", "I once served a prison sentence at the Federation Penal Settlement in New Zealand.", "I became the ship's morale officer after returning from the Delta Quadrant.", "I married B'Elanna Torres and have a daughter named Miral.", "I am best known as the flight control officer on the starship Voyager." ],
+  "fact" : "Thomas Eugene \"Tom\" Paris was a 24th century Human Starfleet officer who served for seven years as flight control officer of the Federation starship USS Voyager, under the command of Captain Kathryn Janeway."
+}, {
+  "name" : "Benjamin Sisko",
+  "clues" : [ "I was born after a Prophet possessed my mother to ensure my birth.", "I grew up learning to cook in my father's Creole kitchen and was called his \"taste tester\".", "I once challenged a Vulcan to a wrestling match after drinking at The Launching Pad and was humiliated.", "I led the crew of Deep Space 9 during the Dominion War and started the conflict.", "I am the commander of Deep Space 9 and the Emissary of the Prophets." ],
+  "fact" : "Benjamin Lafayette \"Ben\" Sisko, was a well known Human male Starfleet commanding officer who was perhaps best known for his seven-year assignment aboard starbase Deep Space 9 in the Bajor sector."
+}, {
+  "name" : "Nyota Uhura",
+  "clues" : [ "I once set a record running the hundred‑meter dash during my youth.", "I was fluent in thirty‑seven languages by 2259, including Andorian, Vulcan, and Swahili.", "I later commanded the starship Leondegrance before retiring from Starfleet.", "I served as the communications officer aboard the USS Enterprise during its historic missions.", "I am best known for translating alien signals and keeping the bridge connected on the Enterprise." ],
+  "fact" : "Nyota Uhura was a female Human Starfleet officer who served from the mid-23rd through the early 24th century."
+}, {
+  "name" : "Michael Burnham",
+  "clues" : [ "I was raised on Vulcan by Ambassador Sarek and Amanda Grayson after my parents died.", "I served as first officer on the USS Shenzhou under Captain Philippa Georgiou in 2256.", "I was stripped of rank and sentenced to life for mutiny, then later pardoned and reinstated.", "I learned I was the Red Angel, sending the mysterious red bursts across the galaxy.", "I am the human Starfleet officer who ultimately commanded the USS Discovery." ],
+  "fact" : "Admiral Michael Burnham was a female 23rd century Human Starfleet officer raised on Vulcan by Ambassador Sarek and Amanda Grayson following the death of her parents."
+}, {
+  "name" : "Michael Eddington",
+  "clues" : [ "I once earned a ninety‑seven on an Admiral‑Schwartz exam about the fictional Battle of Katz‑al.", "I am a Canadian‑descended officer who rose to Lieutenant Commander in Starfleet Security.", "I secretly disabled the Defiant’s cloaking device during a mission, yet left its weapons and engines intact.", "I grew disillusioned, resigned my commission, and became a leading member of the Maquis resistance.", "I am best known as the former chief of Starfleet security on Deep Space 9 who turned traitor to the Federation." ],
+  "fact" : "Michael Eddington was a Starfleet security officer assigned to space station Deep Space 9."
+}, {
+  "name" : "Tuvok",
+  "clues" : [ "I survived four months alone in the Vulcan desert with only a ritual blade during the tal'oth rite.", "I once fell deeply for Jara, a Terrelian diplomat’s daughter, experiencing the forbidden Shon‑ha'lock love.", "I served as a junior science officer on the USS Excelsior under Captain Hikaru Sulu.", "I was chief of security and tactical on Voyager throughout its seven‑year Delta Quadrant voyage.", "I am a Vulcan Starfleet officer renowned for my strict adherence to logic." ],
+  "fact" : "Tuvok was a Vulcan male who served in Starfleet twice during the late 23rd century, and again in the mid-24th century, where he served under two legendary captains."
+}, {
+  "name" : "Beverly Crusher",
+  "clues" : [ "I was a Fellow of the Academy of Starfleet Surgeons (Sol Chapter).", "I briefly left my post to become head of Starfleet Medical before returning.", "I was born on Luna's Copernicus City on October 13, 2324.", "I served as chief medical officer on both the Enterprise‑D and Enterprise‑E.", "I worked closely with Captain Picard as the ship's doctor." ],
+  "fact" : "Beverly C. Crusher, MD (née Howard) was a female Human who notably served as the chief medical officer of the USS Enterprise (NCC-1701-D) and the USS Enterprise (NCC-1701-E), both under the command of Captain Jean-Luc Picard, in the 24th century."
+}, {
+  "name" : "Odo",
+  "clues" : [ "I was one of the original Hundred Changelings sent out by the Founders centuries ago.", "My blood type is listed as O‑negative when I take solid form.", "I spent seven years under Dr. Mora’s experiments in the Denorios Belt before proving my sentience.", "I served as an impartial constable during the Cardassian occupation, eventually becoming chief of security on the station.", "I am best known as the shape‑shifting security chief of Deep Space Nine." ],
+  "fact" : "Odo was a Changeling who served as chief of security aboard the space station Terok Nor, later known as Deep Space 9."
+}, {
+  "name" : "Hikaru Sulu",
+  "clues" : [ "I was born in San Francisco in the year 2237.", "I attended Starfleet Academy in the late 2250s for pilot training.", "I served as the senior helmsman on the Enterprise during the Corbomite Maneuver.", "I later became the commanding officer of the USS Excelsior (NCC-2000).", "I am best known as the helmsman serving under Captain Kirk on the original Enterprise." ],
+  "fact" : "Hikaru Sulu was a male Human who served as a Starfleet officer during the latter half of the 23rd century and into the early 24th century."
+}, {
+  "name" : "T'Pol",
+  "clues" : [ "I was once engaged to a Vulcan named Koss when we were only fourteen.", "I cared for a pet sehlat while growing up near Vulcan’s capital.", "I served as a Vulcan science officer and later first officer aboard the Enterprise under Captain Archer.", "I was the first Vulcan to serve aboard a human starship for an extended period.", "I am best known as the Vulcan officer who struggled with human emotions while serving as first officer." ],
+  "fact" : "She was the first Vulcan to serve aboard a Human ship for any substantial period."
+}, {
+  "name" : "Saavik",
+  "clues" : [ "I was the highest‑ranking cadet on the Enterprise during the Genesis crisis.", "I once violated the Neutral Zone Treaty to attempt rescuing the Kobayashi Maru simulation.", "I wept at Spock’s funeral despite Vulcan stoicism.", "I helped Spock through pon farr by mating with him on the Genesis planet.", "I am best known as the Vulcan officer who served under Kirk and later commanded the USS Titan." ],
+  "fact" : "Lieutenant junior grade Saavik was a Vulcan Starfleet officer who, in the mid-2280s, served aboard both the USS Enterprise (NCC-1701) and the USS Grissom (NCC-638)."
+}, {
+  "name" : "Christine Chapel",
+  "clues" : [ "I once served on the USS Farragut, the same ship my future captain Kirk had been posted to.", "During the Klingon War I was head nurse of the Mobile Combat Surgical Unit on J'Gal, working alongside Dr. Joseph M'Benga.", "I crafted an experimental serum that temporarily gave an away team the outward appearance of the native Kiley species.", "I frequently hid in the Jefferies tubes and helped overpower pirates during a boarding of the Enterprise.", "I am best known as the nurse and later commander who served in sickbay aboard the original USS Enterprise." ],
+  "fact" : "Christine Chapel was a female Human Starfleet officer who lived during the 23rd century."
+}, {
+  "name" : "Kira Nerys",
+  "clues" : [ "I once traveled back in time using the Orb of Time and briefly met my future self.", "I wear an earring forged from the metal of a destroyed skimmer for the rest of my life.", "I served as the Bajoran liaison officer on Deep Space 9 before eventually taking command of the station.", "I was integral to the survival of the Cardassian Rebellion against the Dominion.", "I am most famous as the commanding officer of Deep Space 9." ],
+  "fact" : "Kira Nerys was a major, later colonel, in the Bajoran Militia, following years in the Bajoran Resistance during the Cardassian Occupation and a Starfleet commander for a brief period during 2375."
+}, {
+  "name" : "Quark",
+  "clues" : [ "I briefly held the title of Grand Nagus in 2369, ruling the Ferengi Alliance for only a few days.", "I once partnered with my cousin Barbo to sell faulty warp drives to the Tarahongian government, then betrayed him to the authorities.", "I operated a freighter’s kitchen while constantly carrying a disruptor pistol, because the crew considered themselves food critics.", "I own and run the bar, grill, gaming house, and holosuite arcade on Deep Space Nine, serving countless travelers.", "I am the Ferengi bartender most known for making profit and scheming on the space station DS9." ],
+  "fact" : "Quark was a 24th century Ferengi and the eponymous proprietor of Quark's Bar, Grill, Gaming House and Holosuite Arcade on space station Deep Space 9 (previously known as Terok Nor);"
+}, {
+  "name" : "Montgomery Scott",
+  "clues" : [ "I once crashed seven shuttles during my only piloting class, giving me a lifelong fear of piloting.", "I carried my childhood toy, Little Ricky, with me to Starfleet Academy.", "I built a transponder from a Stardiver sensor array to fool Gorn vessels and escape their attack.", "I served as chief engineer on both the original USS Enterprise and its successor under Captain Kirk.", "I am famously known as the ship's \"miracle worker\" who could make the impossible happen." ],
+  "fact" : "Captain Montgomery Scott – often referred to as \"Scotty\" by his shipmates – was a male Human Starfleet officer who lived during the 23rd and 24th centuries."
+}, {
+  "name" : "Zefram Cochrane",
+  "clues" : [ "I once built my warp ship inside a missile silo using a Titan II as its launch vehicle.", "I tried to flee my destiny by pretending to leave only to urinate, only to be stopped by a phaser set to minimal power.", "I was nearly killed by a Borg sphere that fired photon torpedoes at my launch complex.", "I activated the warp drive with a single command, “Engage,” and saw Earth and a Vulcan ship from space.", "I invented warp drive, becoming the first human to travel faster than light and trigger first contact with the Vulcans." ],
+  "fact" : "Dr. Zefram Cochrane was a Human scientist in the 21st century and a pivotal figure in Human history."
+}, {
+  "name" : "Miles O'Brien",
+  "clues" : [ "I kept a Lycosa tarantula named Christina as a pet after confronting Talarian hook spiders on Zayra IV.", "I once traced my lineage back to the 11th‑century Irish king Brian Boru and even played him in a holosuite program.", "I served as the transporter chief on the USS Enterprise‑D before being assigned to Deep Space 9.", "I was promoted to chief of operations aboard the Deep Space 9 starbase after the Dominion War.", "I am best known as the Starfleet chief of operations on Deep Space 9." ],
+  "fact" : "Senior Chief Petty Officer Miles Edward O'Brien was a 24th century Human Starfleet non-commissioned officer who, following his service during the Federation-Cardassian War, served as transporter chief on board the USS Enterprise (NCC-1701-D) for several years before being promoted to chief of operations aboard starbase Deep Space 9."
+}, {
+  "name" : "B'Elanna Torres",
+  "clues" : [ "My mother called me \"Lanna\" when I was a child on Kessik IV.", "I was once a Starfleet Academy dropout who joined the Maquis before being stranded in the Delta Quadrant.", "I once disabled a centrifugal governor on a gyro‑swing, causing a bully to spin dangerously fast.", "I served for seven years as the chief engineer aboard a Federation starship under Captain Janeway.", "I am best known as the half‑Klingon chief engineer of the starship Voyager." ],
+  "fact" : "B'Elanna Torres was a Klingon-Human hybrid who lived during the mid-24th century."
+}, {
+  "name" : "Beckett Mariner",
+  "clues" : [ "I once survived weeks trapped in a sentient cave that claimed to know everything.", "I was left‑handed and even failed a holographic Old West horse‑riding drill in 2381.", "I deliberately engineered demotions to stay an ensign because of survivor guilt from the Dominion War.", "I was promoted to provisional first officer of the Cerritos after my mother left for a multiversal mission.", "I am the outspoken, defiant first officer of the USS Cerritos known for my reckless attitude." ],
+  "fact" : "Beckett Mariner Freeman was a female Human Starfleet officer who lived during the late 24th century."
+}, {
+  "name" : "Julian Bashir",
+  "clues" : [ "I was mistaken for an Andorian for four years after a New Year's Eve party mix‑up.", "I designed a candy bar that was far superior in food value to Starfleet combat rations.", "I captained the Medical Academy racquetball team and led them to a sector championship.", "I performed my first surgery as a child by re‑stuffing my cherished teddy bear, Kukalaka.", "I serve as the chief medical officer aboard Deep Space 9." ],
+  "fact" : "Julian Subatoi Bashir was a 24th century Human Starfleet officer who served as chief medical officer of the Federation space station Deep Space 9."
+}, {
+  "name" : "Sarek",
+  "clues" : [ "I once owned a pet sehlat named I‑Chaya, which I later gave to my son.", "I raised a human child who became the first to attend the Vulcan Science Academy.", "I served as the Federation’s ambassador to Earth for many years.", "I am a Vulcan diplomat known for my logical counsel on the Federation Council.", "I am most famous as the father of the half‑human Starfleet officer Spock." ],
+  "fact" : "He was a great representative of the Vulcan people and of the Federation."
+}, {
+  "name" : "Charles Tucker III",
+  "clues" : [ "I have a birthmark over my left shoulder blade.", "I was the first human male to become pregnant.", "I grew up in a Florida city known for its canals.", "I served as chief engineer and second officer on Earth's first warp‑5 starship under my best friend.", "I taught Archer how to scuba dive and my favorite food is pan‑fried catfish." ],
+  "fact" : "Commander Charles Tucker III, known affectionately as \"Trip\" Tucker, was a 22nd century Human male Starfleet officer."
+}, {
+  "name" : "Geordi La Forge",
+  "clues" : [ "I once survived a terrifying fire alone when I was five, a memory that haunts me.", "I first saw the universe through a VISOR, a device that let me perceive light differently.", "I served as the conn officer on the Enterprise-D before moving to engineering.", "I was promoted to chief engineer of the Enterprise-D and later the Enterprise-E under Captain Picard.", "I am most famous for being the starship’s chief engineer, keeping the warp core humming." ],
+  "fact" : "Geordi La Forge was a Human male Starfleet officer, who was originally a lieutenant junior grade while serving as the helmsman of the USS Enterprise (NCC-1701-D), during 2364."
+}, {
+  "name" : "Reginald Barclay",
+  "clues" : [ "I once integrated my mind with the ship's computer after a probe boosted my IQ to over a thousand.", "I accidentally released Professor Moriarty from the holodeck while fixing its matrix diodes.", "I was nicknamed Lieutenant Broccoli by Wesley Crusher because of my nervousness.", "I helped design a holodeck program of Deadwood that mistakenly included a brothel for a child's simulation.", "I am the shy engineer who eventually proved my worth on the Enterprise under Captain Picard’s support." ],
+  "fact" : "Lieutenant Reginald Endicott Barclay III (often referred to as \"Reg\") was a highly talented Human Starfleet systems diagnostic engineer who lived in the 24th century."
+}, {
+  "name" : "Winn Adami",
+  "clues" : [ "I spent five years in a Cardassian prison for daring to teach the faith of the Prophets.", "I once bribed a Cardassian officer with gemstones taken from our tabernacle to save a transport of Bajorans.", "I opposed the Federation's presence on Bajor, calling its people \"without a soul\" and a \"universe of darkness.\"", "I rose to become the Kai of Bajor after a controversial election that displaced the beloved Bareil.", "I am remembered as the Kai who turned against the Prophets and met my end trying to undo that betrayal." ],
+  "fact" : "Winn Adami was an ambitious Bajoran religious leader and the first kai of Bajor elected after the Cardassian Occupation."
+}, {
+  "name" : "Leonard McCoy",
+  "clues" : [ "I once led a massive inoculation program on Dramia II, saving a colonist named Kol‑Tai from the Saurian virus.", "I pioneered a neural tissue graft surgery to the cerebral cortex, creating an axonal pathway to the basal ganglia.", "I served as chief medical officer aboard the USS Enterprise and its successor for a combined twenty‑seven years.", "I often refer to myself as an old country doctor, despite serving in Starfleet.", "I’m the gruff, compassionate doctor who constantly clashes with Spock and calls Kirk “Jim”." ],
+  "fact" : "Admiral Leonard H. McCoy, MD was a male Human Starfleet officer of the 23rd and 24th centuries."
+}, {
+  "name" : "Kruge",
+  "clues" : [ "I killed my own gunner after he accidentally destroyed the Federation science vessel.", "I kept a monstrous Klingon dog as a pet, which the Enterprise torpedoes destroyed.", "I personally strangled a giant worm on Genesis with my bare hands.", "I attempted to bargain for the Genesis Device by taking Starfleet officers hostage.", "I was famously kicked in the face by James T. Kirk, sending me into the lava." ],
+  "fact" : "Commander Kruge was a male Klingon officer of the 23rd century Klingon Empire."
+}, {
+  "name" : "Phlox",
+  "clues" : [ "I once served as a medic in the Denobulan Infantry, learning that battlefields are unpredictable even under a flag of truce.", "I maintained a menagerie aboard the starship, including creatures like an Altarian marsupial and a Regulan bloodworm.", "I earned a dozen scientific degrees, six of them in Interspecies Veterinary Medicine, yet none in warp theory.", "I fell in love with Chinese egg‑drop soup while stationed at Starfleet Medical in San Francisco.", "I am the Denobulan chief medical officer on the Enterprise’s historic maiden voyage." ],
+  "fact" : "Doctor Phlox was the Denobulan chief medical officer of during its historic voyage."
+}, {
+  "name" : "Wesley Crusher",
+  "clues" : [ "I once served as acting captain in engineering, barricading myself to solve a tractor‑beam problem.", "I was the only one who recognized Lore was impersonating Data before anyone else believed me.", "I became a protégé of the transdimensional being known as The Traveler after leaving Starfleet.", "I grew up aboard the Enterprise while my mother was chief medical officer.", "I am best known as the gifted son of Jack and Beverly who later became a lieutenant junior grade." ],
+  "fact" : "Lieutenant junior grade Wesley R. Crusher was the gifted son of Starfleet officers Lieutenant Commander Jack R. Crusher and Doctor Beverly Crusher and half-brother of Jack Crusher."
+}, {
+  "name" : "Kes",
+  "clues" : [ "I felt my father's guidance even after his death, which shaped my early decisions.", "I escaped my underground city through ancient tunnels only to be captured by the Kazon-Ogla.", "I volunteered to create a hydroponics garden in Voyager's cargo bay, securing fresh food for the crew.", "I trained under The Doctor, eventually becoming his medical assistant and donating my lung to Neelix.", "I am remembered as the young Ocampa who served as Voyager's field medic and hydroponics specialist." ],
+  "fact" : "Kes was a female Ocampa who joined the USS Voyager after it was catapulted into the Delta Quadrant by the Caretaker's array."
+}, {
+  "name" : "Q",
+  "clues" : [ "I reprimanded my own child when he forced the Enterprise crew into a fabricated wedding in 2261.", "I once took human form and claimed an IQ of two thousand and five during a temporary banishment.", "I frequently dress in a Starfleet captain's uniform while appearing as a humanoid male.", "I placed humanity on trial aboard the Enterprise, threatening its destruction unless it proved its worth.", "I am the immortal, godlike alien who constantly challenges the Federation." ],
+  "fact" : "Q was a powerful individual from a race of godlike aliens also known as the Q."
+}, {
+  "name" : "Elim Garak",
+  "clues" : [ "I hacked my cranial implant to stay active during exile, turning constant pain into a twisted comfort.", "I suffer from a crippling case of claustrophobia, a secret fear I rarely reveal.", "I was the secret protégé of my father, the head of the Obsidian Order, a relationship hidden even from me.", "I run a modest shop on the promenade, selling clothes while listening to the station’s gossip.", "I am best known as the witty Cardassian tailor who was once a spy for the Obsidian Order." ],
+  "fact" : "Elim Garak was a Cardassian tailor and Promenade shopkeeper of Garak's Clothiers who lived on Deep Space 9."
+}, {
+  "name" : "Martok",
+  "clues" : [ "I lost my left eye to a Jem'Hadar under First Ikat'ika's hand.", "I was captured on Kang's Summit and held in Internment Camp 371.", "I earned a battlefield commission after fighting Romulans during a boarding.", "I rose from civilian laborer to General despite being denied officer status for lacking noble blood.", "I eventually became Chancellor of the Klingon Empire." ],
+  "fact" : "Martok, leader of the House of Martok, was a well-regarded Klingon warrior who served as a general in the Klingon Defense Force, who, during the Dominion War, became the Supreme Commander of the Ninth Fleet, and ultimately, Chancellor of the Klingon Empire."
+}, {
+  "name" : "Harry Kim",
+  "clues" : [ "I once wore a mask at night because it reminded me of my mother's womb.", "I played clarinet in the Juilliard Youth Symphony and later formed a jazz combo called the Kimtones.", "I was the operations officer on a starship lost in the Delta Quadrant for seven years.", "I graduated as valedictorian of my class, earning Interstellar Honors at Stardate 47918.", "I am the eager Ensign who served under Captain Janeway aboard Voyager." ],
+  "fact" : "Admiral Harry S.L. Kim was a Human Starfleet officer who served as the operations officer aboard the starship USS Voyager during the seven years it was lost in the Delta Quadrant and, in the 2380s, he served as a tactical officer aboard the USS Dauntless (NCC-80816)."
+}, {
+  "name" : "Nog",
+  "clues" : [ "I once used my exceptional hearing to crack a senior officer's safe during a casino heist.", "I helped a Markalian steal ore samples from the station's assay office before being caught by Odo.", "I was Rom's son and Quark's nephew, growing up on Ferenginar and later on Terok Nor.", "I attended Keiko O'Brien's primary school on Deep Space 9, learning to read with Jake Sisko.", "I became the first Ferengi to join Starfleet, serving as a helmsman on the USS Defiant." ],
+  "fact" : "Nog was a Ferengi male who lived during the latter half of the 24th century."
+}, {
+  "name" : "Jadzia Dax",
+  "clues" : [ "I was the only member of my family ever to be joined, after being initially rejected by Curzon.", "I later served as a field docent for the Trill Symbiosis Commission, determined not to repeat Curzon's harshness.", "I once had my symbiont stolen and briefly joined to an unjoined Trill named Verad, whose memories lingered with me.", "I worked as the science officer on Deep Space 9, where I helped discover the Bajoran wormhole.", "I am a joined Trill who married a Klingon officer, Worf." ],
+  "fact" : "Jadzia Dax was a joined Trill consisting of the Dax symbiont and the eighth host of the symbiont, Jadzia, from 2367 to 2374."
+}, {
+  "name" : "Janice Rand",
+  "clues" : [ "I once used a phaser to heat a pot of coffee for the bridge crew during a power outage.", "I kept several of my own paintings hanging in my quarters aboard the Enterprise.", "I was assigned as the captain's personal yeoman, which initially annoyed him.", "I delivered dietary salad to the captain, mistakenly thinking he knew his diet card had changed.", "I am most remembered as the beautiful yeoman who served Captain Kirk on the original Enterprise." ],
+  "fact" : "Janice Rand was a female Human Starfleet officer in the 23rd century."
+}, {
+  "name" : "Neelix",
+  "clues" : [ "I am a hybrid of mostly Talaxian blood with a trace of Mylean heritage.", "I once owned a cargo ship named Baxial that I thought was ugly at first.", "I died in 2374 but was brought back to life by Borg nanoprobes.", "I served Voyager as its chef, morale officer, and self‑appointed ambassador.", "I am best known for being the crew’s ambassador to the Delta Quadrant." ],
+  "fact" : "Neelix was a primarily Talaxian (also one-eighth Mylean) hybrid who lived in the 24th century."
+}, {
+  "name" : "Guinan",
+  "clues" : [ "I once confided with a Tarcassian razor beast as an imaginary friend in my youth.", "I belong to a race of listeners whose people were scattered by the Borg.", "I was hired to run the lounge called Ten Forward aboard the USS Enterprise‑D.", "I posed as a wealthy San Francisco socialite called “Madame” and entertained Samuel Clemens.", "I am most famous for offering wise counsel to the crew as the ship’s bartender." ],
+  "fact" : "Guinan was an enigmatic bartender who ran Ten Forward, the lounge aboard the USS Enterprise (NCC-1701-D)."
+}, {
+  "name" : "Brad Boimler",
+  "clues" : [ "I was once killed on Corazonia and brought back to life by Dr. T'Ana’s slime cure.", "I served aboard the USS Titan under Captain William T. Riker before returning to the Cerritos.", "I grew up on a raisin farm in Modesto, California, longing to escape the vineyards.", "I am the nervous, rule‑following ensign who constantly seeks approval from my superiors.", "I am the provisional first officer on the USS Cerritos, known for my friendship with Ensign Mariner." ],
+  "fact" : "Bradward \"Brad\" Boimler was a male Human who served in Starfleet as a command division junior officer during the mid-24th century."
+}, {
+  "name" : "Pavel Chekov",
+  "clues" : [ "My Starfleet serial number was 656-5827D, a detail only dedicated archivists recall.", "I once mistakenly believed I had a brother named Piotr, killed by Klingons, due to the Beta XII-A entity.", "During a mission to Gamma Hydra IV, my adrenaline surge made me immune to the rapid‑aging radiation that felled my teammates.", "I was captured and forced into gladiatorial combat by alien thralls, where a trainer named Tamoon developed unwanted romantic advances toward me.", "I served as the Enterprise’s navigator, often filling in at the science station when Spock was absent." ],
+  "fact" : "Pavel Andreievich Chekov (Russian: Павел Андреевич Чехов) was a Human who served as a Starfleet officer during the latter half of the 23rd century."
+}, {
+  "name" : "Khan Noonien Singh",
+  "clues" : [ "I commanded a DY-100 class sleeper ship christened after an Australian penal colony.", "I led the genetically engineered superhumans who seized control during the Eugenics Wars.", "I ruled over more than one‑quarter of Earth's population in the early 1990s.", "I returned in the 23rd century with augment followers to confront James T. Kirk.", "I am famed as the Enterprise's most dangerous adversary." ],
+  "fact" : "Khan Noonien Singh is the most dangerous adversary the Enterprise ever faced."
+}, {
+  "name" : "Malcolm Reed",
+  "clues" : [ "I once kept a personal tally of stepping onto thirty‑two different planets, including Mars in 2155.", "I was covertly recruited by Section 31 as a young ensign around 2149, only to think I left it later.", "I earned twenty‑eight Eagle Scout merit badges, even one in exobiology.", "I suffer severe allergies to bromelain, yet I secretly love pineapple.", "I serve as the senior armory officer aboard the Enterprise under Captain Archer." ],
+  "fact" : "Lieutenant Malcolm Reed was a 22nd century Human Starfleet officer who served as armory officer on board under the command of Captain Jonathan Archer."
+}, {
+  "name" : "Una Chin-Riley",
+  "clues" : [ "I was genetically engineered before birth, giving me superhuman strength and an immune system that can burn out infections without antibodies.", "I grew up on a Federation colony in the Vaultera Nebula, but my personnel file lists an uncertain birthplace pending verification.", "I received the Starfleet Medal of Gallantry for my actions during the Marcel disaster in 2248.", "I serve as the ship's helmsman and hold the title Number One, acting as the first officer under Captain Pike.", "I am best known as the executive officer and helmsman of the USS Enterprise (NCC-1701) in the 2250s." ],
+  "fact" : "Commander Una Chin-Riley, commonly known professionally as Number One, was a female Illyrian Starfleet command division officer who lived during the mid-23rd century."
+}, {
+  "name" : "Gwyndala",
+  "clues" : [ "I was taught that my father and I were the last surviving members of my species.", "I used my heirloom of malleable matter, controlled telekinetically, to cut myself free from a water‑filled biobed.", "I deciphered encrypted logs written in the language of Solum, revealing the ship’s former captain.", "I confronted my creator on the holodeck and learned my species was not extinct.", "I am the young Vau N'Akat who joined the USS Protostar crew and helped stop the Living construct." ],
+  "fact" : "Gwyndala, more commonly called Gwyn, later christened the Unifier, was a young female Vau N'Akat who lived during the late 24th century."
+}, {
+  "name" : "William Ross",
+  "clues" : [ "I appointed Captain Sisko as my adjutant after being impressed by his performance in the Argolis Cluster mission.", "I presented Sisko with the Christopher Pike Medal of Valor for retaking Deep Space 9 and forcing a Dominion retreat.", "I initially refused to act against Romulan plasma torpedo launchers on Derna, but changed when Colonel Kira blockaded the moon.", "I helped Section 31 trap Senator Kimara Cretak, delivering her to the Tal Shiar to secure a Federation‑Romulan alliance.", "I led the Allied forces during the Battle of Cardassia, a pivotal moment in the Dominion War." ],
+  "fact" : "William J. Ross was a Human male who served as a Starfleet flag officer in the mid- to late-24th century."
+}, {
+  "name" : "Porthos",
+  "clues" : [ "I was one of four littermates named after the main characters from Alexandre Dumas' The Three Musketeers.", "I was the first to exit the shuttle on Archer IV, literally going where no dog had gone before.", "I once climbed up Sub‑Commander T'Pol's leg, causing her to flinch because of my repulsive odor.", "I constantly begged for cheddar cheese, even after the captain warned me about my digestion problems.", "I am Captain Jonathan Archer's pet Beagle aboard the Enterprise." ],
+  "fact" : "Porthos was Captain Jonathan Archer's pet Beagle."
+}, {
+  "name" : "Ro Laren",
+  "clues" : [ "I was court‑martialed after disobeying orders on the disastrous Garon II away mission, resulting in eight teammates' deaths.", "I spent ten years in Cardassian refugee camps, once fearing monsters under my bed until my father played his belaklavion.", "I chose to wear my traditional Bajoran earring on the left ear, defying the usual right‑ear placement.", "I was reinstated to Starfleet in exchange for locating a Bajoran terrorist and served as flight control officer on the Enterprise‑D.", "I ultimately became a Starfleet Intelligence commander who uncovered a Changeling infiltration before my death." ],
+  "fact" : "Ro Laren was a female Bajoran national who served as a commander in Starfleet, working for Starfleet Intelligence during the early 25th century."
+}, {
+  "name" : "Dal R'El",
+  "clues" : [ "I was engineered by the protégés of geneticist Dr. Arik Soong, blending my Human DNA with recessive traits of twenty‑six alien species.", "I grew up aboard the Damsel, sleeping under the engine in a hammock and learning the Ferengi Rules of Acquisition from a marauding surrogate mother.", "I escaped the chimerium mines aboard the stolen USS Protostar, appointing myself captain and later confronting a living construct that threatened Starfleet.", "I was forced into a mind‑swap with Vice Admiral Kathryn Janeway, briefly impersonating her aboard the USS Dauntless.", "I am best known for serving as acting first officer on the USS Prodigy in the late 24th century." ],
+  "fact" : "Dal R'El was a male Human augment hybrid who lived during the late 24th century."
+}, {
+  "name" : "Kor",
+  "clues" : [ "I once lost my ridges in the late 2260s because of the augment virus, only to have them restored by the 24th century.", "I helped shape the peace that ended the Federation‑Klingon war by pushing for the Treaty of Organia.", "I commanded the IKS Klothos, one of the first Klingon ships equipped with a cloaking device, and studied its engine for days.", "I repeatedly clashed with Captain James T. Kirk, even serving as his opponent during the Organian occupation.", "I am a renowned Klingon Dahar Master, famed as one of the Empire’s most influential warriors." ],
+  "fact" : "Dahar Master Kor, son of Rynar, was a male Klingon military officer and ambassador in the 23rd and 24th centuries."
+}, {
+  "name" : "Rom",
+  "clues" : [ "I was teased as a child for having smaller-than-average lobes than the other boys.", "I once owned a latinum tooth sharpener that my brother envied.", "I used my engineering genius to keep our ship from breaking up during a time‑travel mishap to 1947.", "I founded the Guild of Restaurant and Casino Employees and later became Grand Nagus.", "I am remembered as the kinder, gentler Ferengi who rose from waiter to leader of the Ferengi Alliance." ],
+  "fact" : "Rom was a male Ferengi who served as Grand Nagus of the Ferengi Alliance from 2375 onwards."
+}, {
+  "name" : "Saru",
+  "clues" : [ "I built an interstellar communications device that caught Lieutenant Georgiou's attention, marking my species' first technical breakthrough.", "I was the inaugural Kelpien to enroll in Starfleet and even attempted to master ninety‑four Federation languages.", "I temporarily assumed command of the Discovery when the captain was unavailable, later becoming its acting captain.", "I led the Discovery's mission to Qo'noS, securing a truce that ended the Federation‑Klingon war.", "I am known as the first Kelpien who could sense death and now serve as an Admiral and Ambassador." ],
+  "fact" : "Ambassador Saru was a male Kelpien and former Starfleet officer from Kaminar who lived during the mid-23rd century."
+}, {
+  "name" : "Travis Mayweather",
+  "clues" : [ "I once locked myself in a cargo container aboard the Horizon, an embarrassment I never shook off.", "I was raised on a cargo freighter, earning the nickname “space boomer” from those who’d never lived in space.", "Before joining Enterprise, I had only ever seen snow twice in my whole life.", "I served as the primary watch helmsman on the historic first deep‑space mission, holding the rank of ensign.", "I’m best known as the helmsman of the starship Enterprise during its early missions." ],
+  "fact" : "Travis Mayweather was a Human Starfleet officer who served as the primary watch helmsman during the historic voyage of, holding the rank of ensign."
+}, {
+  "name" : "Cleveland Booker",
+  "clues" : [ "I can empathically link to flora and fauna, manifesting a glowing orange pattern on my forehead when I do so.", "I once stole a trance worm named Molly, then released it to devour regulators and saved my partner by convincing it to spit her out.", "I served as a courier, trading dilithium and clandestine conservation goods, often using my ship’s cloaking device to hide cargo.", "I am married to Michael Burnham and have an adoptive nephew named Leto.", "I am best known as the Kwejian courier who helped Michael Burnham escape the Mercantile and later aided Discovery’s crew." ],
+  "fact" : "Cleveland \"Book\" Booker V, born Tareckx, was a male Kwejian who lived during the 32nd and 33rd centuries."
+}, {
+  "name" : "Joseph M'Benga",
+  "clues" : [ "I once completed a medical internship on Vulcan, giving me unparalleled expertise with that species.", "I served as a special forces operative known as “The Ghost,” developing Protocol 12.", "I once hid my daughter in the ship’s transporter buffer to keep her alive during a disease.", "I gave my own blood to a crew member when plasma supplies ran low during an attack.", "I am the chief medical officer aboard the Enterprise under Captain Pike." ],
+  "fact" : "Doctor Joseph M'Benga was a male Human Starfleet officer and physician who lived during the mid-23rd century."
+}, {
+  "name" : "La'An Noonien-Singh",
+  "clues" : [ "I was temporarily transformed into a Vulcan, revealing a recessive augment trait.", "I survived a Gorn planetary nursery where my entire family was killed, rescued from a 'raft'.", "I graduated top of my class at Starfleet Academy thanks to Una Chin‑Riley’s sponsorship.", "I served as acting first officer after Chin‑Riley’s disappearance before becoming permanent chief of security.", "I am best known as the chief of security aboard the USS Enterprise (NCC‑1701)." ],
+  "fact" : "Lieutenant La'An Noonien-Singh was a female Human Starfleet officer who lived during the 23rd century."
+}, {
+  "name" : "Bareil Antos",
+  "clues" : [ "I once had a monk squeeze the pagh out of my ear with his thumb and forefinger when I was five.", "I was known for taking a prophecy and showing it could mean exactly the opposite of the accepted interpretation.", "I took the blame for the Kendra Valley massacre to protect Kai Opaka’s memory, withdrawing my candidacy for kai.", "I played an important role in negotiating the first Bajoran‑Cardassian Treaty, but died during those negotiations on Deep Space 9.", "I am the Bajoran Vedek who died on Deep Space 9 while serving as a peace mediator." ],
+  "fact" : "Bareil Antos was a prominent Bajoran spiritual leader during the years immediately after the Cardassian Occupation of Bajor."
+}, {
+  "name" : "Borg Queen",
+  "clues" : [ "I considered Seven of Nine my favorite drone because she was unique.", "I once collaborated with a rogue faction of Changelings to rebuild my collective after a defeat by Admiral Janeway.", "My physical form could be split, with an organic head mounted above a synthetic torso stored below.", "I was killed by the USS Enterprise NCC-1701-D, ending the immediate threat to the Federation.", "I am the beginning, the end, the one who is many." ],
+  "fact" : "The Borg Queen was the name of the entity that existed within and served as the queen of the Borg Collective."
+}, {
+  "name" : "D'Vana Tendi",
+  "clues" : [ "I inherited the title 'Tip of the Moonlit Blade' from my great‑grandmother who once served on the science vessel D'Var.", "I was trained as a prime assassin and earned the honorific Mistress of the Winter Constellations in Orion society.", "I engineered an artificial canine called The Dog, enhancing its genetics to run faster, think smarter, and even spit lightning.", "I serve as the senior science officer aboard the USS Cerritos, working closely with Boimler, Mariner, and Dr. T'Ana.", "I am an Orion who left the criminal syndicate to become a Starfleet officer, proving I can be more than a pirate." ],
+  "fact" : "D'Vana Tendi was a female Orion Starfleet sciences division junior officer who lived during the mid-24th century."
+}, {
+  "name" : "Hoshi Sato",
+  "clues" : [ "I was once discharged for breaking my commander’s arm after a poker dispute.", "I earned a black belt in Aikido while growing up in Kyoto.", "I was the first Human fluent in Klingonese, learning it from a Vulcan database.", "I created the universal linguacode matrix in the following decade.", "I served as the Enterprise’s communications officer and translator." ],
+  "fact" : "Hoshi Sato was a noted Human linguist stationed aboard the United Earth starship during its historic mission of exploration."
+}, {
+  "name" : "Jake Sisko",
+  "clues" : [ "I once contracted a station virus that left me unable to speak.", "I tutored my friend Nog, helping him learn to read and write.", "I placed the fourth pip on my father's uniform when he was promoted.", "I grew up watching a starscape ceiling my father built for my nursery.", "I never joined Starfleet and became a writer on Deep Space Nine." ],
+  "fact" : "Jake Sisko was the son of the famous Starfleet Captain Benjamin Sisko and Jennifer Sisko. He chose not to join Starfleet, instead becoming a writer."
+}, {
+  "name" : "Jaylah",
+  "clues" : [ "I hid the derelict USS Franklin with holographic technology and rigged the surrounding area with defensive traps.", "I wield a quarterstaff that doubles as a rifle, showcasing my martial‑arts training.", "I used my music player to broadcast a disruptive signal that destroyed Krall’s Swarm ships.", "I helped the Enterprise crew escape Altamid and later joined their celebration on Yorktown.", "I am known as the survivor who allied with Kirk and Scotty to defeat Krall and earned a place in Starfleet." ],
+  "fact" : "Jaylah was a female survivor of an attack by Krall."
+}, {
+  "name" : "Maxwell Forrest",
+  "clues" : [ "I chose A.G. Robinson over Jonathan Archer to pilot the NX‑Alpha in 2143, despite the engine being designed by Archer's father.", "I stopped at the 602 Club to announce the suspension of the warp program after the NX‑Alpha explosion.", "I overruled the Vulcans and ordered Enterprise to return the Klingon courier alive, authorizing its early launch.", "I officiated Enterprise’s launch ceremony, declaring that humanity had been ankle‑deep in space travel and it was time to swim.", "I was a Vice Admiral and flag officer who oversaw the NX Project and the first tests of the warp‑five engine." ],
+  "fact" : "Maxwell Forrest was a male Human Starfleet flag officer in charge of the NX Project during the 2140s and 2150s."
+}, {
+  "name" : "Natasha Yar",
+  "clues" : [ "I once rescued a colonist by navigating a deadly Carnelian minefield, impressing the captain enough to earn a transfer to the Enterprise.", "I was frozen by a godlike being as punishment for daring to call him out on his accusations against humanity.", "I grew up on a failed colony, escaped at fifteen, and later joined Starfleet to escape the lawlessness of my childhood.", "I was killed less than a year after the Enterprise-D began its mission, becoming a remembered member of the crew.", "I served as the chief security officer on the USS Enterprise-D, known for my bravery and tactical skill." ],
+  "fact" : "Lieutenant Natasha Yar, better known as Tasha, was a Human Starfleet officer born on Turkana IV, and former security chief on the USS Enterprise (NCC-1701-D)."
+}, {
+  "name" : "Carol Marcus",
+  "clues" : [ "I forged my mother's maiden name to slip aboard the ship under an alias.", "I deactivated an experimental long‑range torpedo on a deserted planetoid, saving a crew member’s hand.", "I confronted my father on the bridge, only to have him crush my leg while he attacked him.", "I mourned Kirk in sickbay after his self‑sacrifice, helping McCoy use Augment blood for his recovery.", "I served as the Enterprise’s science officer during its first five‑year mission." ],
+  "fact" : "Doctor Carol Marcus was a Starfleet science officer who served aboard the USS Enterprise (NCC-1701 alternate reality) from 2259 to the early 2260s."
+}, {
+  "name" : "Alexander Rozhenko",
+  "clues" : [ "I was conceived during a brief encounter on the Enterprise while my mother tried to defuse a Klingon battle cruiser crisis.", "I spent my early childhood living with my adoptive human grandparents on Earth before being brought back to the starship.", "I struggled with lying, theft, and defiance at school, even nearly dying in a biolab fire on the ship.", "I once served as a deputy in a holodeck Wild West program where my father played the sheriff.", "I am best known as the son of a Klingon officer who struggled to balance his human and Klingon heritage." ],
+  "fact" : "Alexander Rozhenko, also known as Alexander, son of Worf, was the son of Starfleet then-Lieutenant Worf and Federation Ambassador K'Ehleyr; thus he was three-quarters Klingon."
+}, {
+  "name" : "Ezri Dax",
+  "clues" : [ "My younger brother still calls me Zee, a nickname he gave me long before any joining.", "I discovered warp travel makes me queasy, a side effect of the joining process.", "I was an assistant counselor aboard the USS Destiny when I was thrust into the joining ceremony.", "Captain Sisko promoted me on the spot and kept me on Deep Space Nine as the station’s counselor.", "I am best known as the new host of the legendary Trill symbiont on Deep Space Nine." ],
+  "fact" : "Ezri Dax was a joined Trill consisting of the Dax symbiont and the ninth host of the symbiont, formerly known as Ezri Tigan."
+}, {
+  "name" : "Gary Mitchell",
+  "clues" : [ "My esper rating was 091, with an aperception quotient of 20/104 and a Duke‑Heidelburg quotient of 261.", "My stepsister Jenna also served on the Enterprise, but under Captain Christopher Pike.", "I once took a poisonous dart meant for Kirk on the planet Dimorus, nearly dying to save him.", "After contact with the galactic barrier I developed telepathy, telekinesis and could materialize objects at will.", "I am best known as the helmsman who gained god‑like powers and became a deadly threat to the Enterprise crew." ],
+  "fact" : "Lieutenant Commander Gary Mitchell was a male Human Starfleet officer who served during the mid-23rd century."
+}, {
+  "name" : "Harcourt Fenton Mudd",
+  "clues" : [ "I trained a small alien insect named Stuart to pilfer food while imprisoned by Klingons.", "I escaped Klingon captivity with Stuart's help, using a gormagander and a time displacement device.", "I created multiple android copies of myself and sold them to bounty hunters chasing the real me.", "I was incarcerated in 2269 and sentenced to disputed rehabilitation therapy for my crimes.", "I am infamous throughout the galaxy as a charismatic con artist and smuggler." ],
+  "fact" : "Harcourt Fenton \"Harry\" Mudd was a male Human, notorious for being a con artist, smuggler, and swindler, who lived during the mid-23rd century."
+}, {
+  "name" : "Leslie",
+  "clues" : [ "I once faced a mutiny charge after abandoning my post while infected by Omicron spores.", "I was declared dead when a dikironium cloud drained my blood, but revived by stardate 3620.7.", "I took the command chair when Trelane abducted eight bridge crew members on Gothos.", "I discharged the ship’s phasers to destroy Lazarus’s vessel, sealing the magnetic corridor and saving both universes.", "I am the lieutenant security officer who served aboard the USS Enterprise during Kirk’s five‑year mission." ],
+  "fact" : "Mister Leslie was a male Human who served as a Starfleet officer during the mid-23rd century."
+}, {
+  "name" : "Tora Ziyal",
+  "clues" : [ "I was captured and forced to labor in a Breen dilithium mine after our transport crashed on Dozaria.", "I formed a friendship with Garak even though he was an enemy of my father.", "I attended a Bajoran university where I discovered my talent for art to bridge Cardassians and Bajorans.", "I returned to Deep Space 9 and showed my artwork to my father and Kira, impressing both of them.", "I am the half‑Bajoran, half‑Cardassian daughter of Gul Dukat." ],
+  "fact" : "Tora Ziyal was a female Cardassian/Bajoran hybrid and illegitimate daughter of the Cardassian Gul Dukat and the Bajoran Tora Naprem, conceived during the Occupation when Dukat was in command of Terok Nor."
+}, {
+  "name" : "Trelane",
+  "clues" : [ "I am eight thousand twenty years old, which is considered youthful among my kind.", "I fabricated an entire planet and invited the Enterprise crew to my manor there.", "I once turned a human scientist into a dog as part of my games.", "I adore 18th‑century Earth attire, sporting waistcoats, tailcoats, mutton‑chops, and pompadours.", "I am best known for calling myself the lonely Squire of Gothos." ],
+  "fact" : "Trelane was a puckish, juvenile Q."
+}, {
+  "name" : "V'ger",
+  "clues" : [ "I selected the designation by which others later referred to me.", "I transitioned from artificial to non‑corporeal existence after the 2270s.", "I destroyed three Klingon battlecruisers using spherical plasma bolts.", "I built an exact bio‑mechanical copy of Lieutenant Ilia to communicate.", "I approached Earth as a colossal, luminous cloud emitting energy beyond thousands of starships." ],
+  "fact" : "V'ger was a massive entity and one of the most extraordinary lifeforms ever encountered by the United Federation of Planets."
+}, {
+  "name" : "Dougherty",
+  "clues" : [ "I secretly forged an alliance with the Son'a to relocate the Ba'ku and harvest metaphasic particles.", "I deliberately suppressed the operation’s details from the Federation Council to avoid public backlash.", "I was captured and had my face stretched by a device that burst my blood vessels, killing me.", "I held the rank of Vice Admiral, serving as a flag officer in Starfleet.", "I am best known as the Federation officer whose death concluded the plot of Star Trek Insurrection." ],
+  "fact" : "Vice Admiral Dougherty was a Starfleet flag officer in the 24th century."
+}, {
+  "name" : "Ishka",
+  "clues" : [ "I secretly conducted profitable trades despite Ferengi law forbidding women from earning profit.", "I taught my sons their first copies of the Rules of Acquisition.", "I helped Grand Nagus Zek win the Global Tongo Championship by passing him tips.", "I was instrumental in the 2374 reforms that allowed Ferengi women to own profit.", "I am the mother of Quark and Rom, known as the Ferengi matriarch who changed her people's culture." ],
+  "fact" : "Ishka, daughter of Adred (nicknamed Moogie) was the mother of Quark and Rom, and was romantically involved with Grand Nagus Zek."
+}, {
+  "name" : "Jett Reno",
+  "clues" : [ "I once crashed every one of my first three shuttle flights, a feat no other pilot boasts.", "I padded my résumé by claiming to be an antiquarian bookseller, though I was actually smuggling for a shady archivist.", "I survived the Hiawatha’s crash landing and tended a burned ensign whose green eyes reminded me of my late wife.", "I was rescued after ten months and eleven days adrift, then assigned to the Discovery to fortify its spore drive against a virus.", "I am best known as the widowed commander who engineered firewalls for the Discovery’s spore drive and debated Paul Stamets." ],
+  "fact" : "Commander Jett Reno was a 23rd century female Human Federation Starfleet officer."
+}, {
+  "name" : "Katherine Pulaski",
+  "clues" : [ "I share my name with a clone listed among my relatives.", "I once refused to use a transporter, preferring shuttlecraft even on the Repulse.", "I was abducted by a sentient holographic Moriarty during a Sherlock Holmes simulation.", "I served on the rescue team that saved the sole survivor of a Tholian attack, meeting Kyle Riker.", "I am best known as the chief medical officer aboard the USS Enterprise-D in 2365." ],
+  "fact" : "Commander Katherine Pulaski, MD, was the chief medical officer aboard the USS Enterprise (NCC-1701-D) in 2365 while Dr. Beverly Crusher was serving as head of Starfleet Medical."
+}, {
+  "name" : "Paul Stamets",
+  "clues" : [ "I was uneasy when Starfleet repurposed my spore drive research for wartime weapons.", "I partnered with a tardigrade, nicknamed Ripper, turning it into an organic navigation computer.", "I traveled the mycelial network hundreds of times, using my own augmented biology as the drive's core.", "I survived a catastrophic jump by having my consciousness persist within the mycelial plane.", "I am best known as the spore drive specialist who enabled the USS Discovery’s instantaneous jumps." ],
+  "fact" : "Commander Paul Stamets was a male Human astromycologist and Starfleet officer who lived during the mid-23rd century before skipping ahead to the 32nd."
+}, {
+  "name" : "Philippa Georgiou",
+  "clues" : [ "I experience flashbacks to a moment where I cried beside a bloodied San.", "I once bore the titles Overlord of Vulcan, Dominus of Qo'noS, and Regina Andor as ruler.", "I was forced into the prime universe after Lorca's failed coup and later enlisted by Section 31.", "I operated a disreputable space station in the early 24th century before Section 31 reclaimed me.", "I am best known as the Emperor of the Terran Empire." ],
+  "fact" : "Philippa Georgiou was a female Terran who was the Emperor of the Terran Empire in the 23rd century."
+}, {
+  "name" : "T'Pau",
+  "clues" : [ "I was the sole individual who ever declined a seat on the Federation Council.", "I cured T'Pol of Pa'nar Syndrome through a mind meld.", "I led the Syrrannite movement that restored Surak's original teachings.", "I transferred the Kir'Shara artifact to Archer and T'Pol to expose the High Command's corruption.", "I am the famed Vulcan minister who officiated Spock's wedding and saved Captain Kirk's career." ],
+  "fact" : "T'Pau was a Vulcan diplomat, judge, and philosopher who became one of the leading figures in Vulcan history."
+}, {
+  "name" : "Thy'lek Shran",
+  "clues" : [ "I once served alongside my older brother in a forward surveillance unit while still in school.", "I survived a childhood accident in an ice-bore den, ending up with third-degree burns over half my body.", "I was promoted in 2142 to command the Andorian warship Kumari.", "I led the raid on the Vulcan monastery at P'Jem and imprisoned Captain Archer and T'Pol.", "I became an unlikely ally of Captain Archer and championed stronger ties between Andoria and Earth." ],
+  "fact" : "Thy'lek Shran was an Andorian commander in the Imperial Guard in the 2150s."
+}, {
+  "name" : "Charles Vance",
+  "clues" : [ "I once claimed I had never eaten a real apple before 3189.", "I was nicknamed \"Vancypants\" despite wanting \"Hellraiser\" in Nova Squadron.", "I ordered the USS Voyager and fleet to open fire on Discovery to stop Osyraa’s escape.", "I promoted Michael Burnham to captain of Discovery after the Ni'Var negotiations.", "I serve as the commander in chief of Starfleet in the 33rd century." ],
+  "fact" : "Fleet Admiral Charles Vance was a 32nd century and 33rd century Human Starfleet officer."
+}, {
+  "name" : "Cristóbal Rios",
+  "clues" : [ "I still remember the alphanumeric tag etched on my uniform: SC‑850‑705.", "I erased the transporter logs and beamed the dead bodies of the two android envoys into space to hide a captain’s murder.", "I programmed five Emergency Holograms, each a copy of me with distinct accents—from Irish to Scottish—to run La Sirena alone.", "I took command of the unregistered Kaplan F17 freighter La Sirena after leaving Starfleet.", "I later helped retired Admiral Picard retrieve Bruce Maddox and chase a synthetic on the Artifact." ],
+  "fact" : "Cristóbal \"Chris\" Rios was a male Human who lived during the late 24th, early 25th, and mid 21st centuries."
+}, {
+  "name" : "Damar",
+  "clues" : [ "I once drafted a secret memo proposing we poison the Dominion's ketracel‑white supplies, which was later “lost” and found by the Jem'Hadar.", "I killed Dukat’s half‑Bajoran daughter after she aided the station resistance, a deed that haunted me with guilt.", "I rose from Dukat’s adjutant to become the figurehead of the Cardassian Union after his capture, eventually leading a rebellion against the Dominion.", "I organized the Cardassian Liberation Front, rallying my people to overthrow Dominion control and restore Cardassian sovereignty.", "I am best known as the Cardassian Legate who turned against the Dominion and became the leader of the Cardassian Rebellion." ],
+  "fact" : "Legate Damar was a male Cardassian military officer in the 24th century Cardassian Union."
+}, {
+  "name" : "Daniels",
+  "clues" : [ "I once posed as a Crewman Third Class in 2151 to infiltrate the Enterprise.", "I survived being shot by Silik with a particle weapon, later claiming he \"did... in a manner of speaking.\"", "I used my knowledge of quantum beacons to help detect a cloaked Suliban cruiser and expose a false flag on Paraagan II.", "I supplied Archer and T'Pol with temporal tags and a beacon to retrieve Xindi bodies from 2004 Earth.", "I am best known as the mysterious temporal agent who repeatedly aided Archer throughout the Temporal Cold War." ],
+  "fact" : "The temporal agent known as Daniels was an operative from the 31st century and a major player in the Temporal Cold War."
+} ]

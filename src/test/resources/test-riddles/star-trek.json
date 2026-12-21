@@ -1,0 +1,17 @@
+[ {
+  "name" : "Spock",
+  "clues" : [ "I bear serial number S 179-276 SP.", "I am famed for my logic." ],
+  "fact" : "Spock was a male Human/Vulcan hybrid."
+}, {
+  "name" : "Worf",
+  "clues" : [ "I kept a pet targ.", "I was the first Klingon in Starfleet." ],
+  "fact" : "Worf was the first Klingon in Starfleet."
+}, {
+  "name" : "SPOCK",
+  "clues" : [ "I am the same one again." ],
+  "fact" : "Spock again."
+}, {
+  "name" : "Data",
+  "clues" : [ "I have a cat named Spot.", "I am an android." ],
+  "fact" : "Data was a Soong-type android."
+} ]

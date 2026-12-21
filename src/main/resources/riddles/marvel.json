@@ -1,0 +1,401 @@
+[ {
+  "name" : "Reed Richards",
+  "clues" : [ "I once impersonated Doctor Doom as a disguise.", "I created the robotic assistants A.U.N.T.I.E., H.E.R.B.I.E., and H.U.B.E.R.T.", "My half‑brother Kristoff Vernard claims our shared lineage.", "I am the founder of the Future Foundation after the Fantastic Four.", "I can stretch my body infinitely, earning the nickname Mister Fantastic." ],
+  "fact" : "Dr. Reed Richards was an extremely curious explorer, scientist and inventor, better known as Mister Fantastic, leader of the Fantastic Four, and considered the smartest man in the universe."
+}, {
+  "name" : "Peter Parker",
+  "clues" : [ "I was once the host of a symbiote called Venom.", "I share partial DNA with a notorious killer known as Carnage.", "I was bitten by a spider that had been exposed to the OZ Compound, a prototype Super‑Soldier Serum.", "My identity is public, and I operate openly in New York City.", "I swing through the city using webs, known as the Friendly Neighborhood Spider‑Man." ],
+  "fact" : "Origin: Human mutated by a spider exposed to the OZ Compound, an experimental Super-Soldier Serum"
+}, {
+  "name" : "Bruce Banner",
+  "clues" : [ "I once served as the host for the Enigma Force, granting me a brief cosmic boost.", "I have been a founding member of both the Avengers and the Defenders.", "I have taken on many alternate personas, including a green-skinned law enforcer known as Joe Fixit.", "I was born in Dayton, Ohio, and transformed after a gamma bomb accident.", "I am best known for turning into a massive green powerhouse whenever I get angry." ],
+  "fact" : "Origin: Human Gamma Mutate"
+}, {
+  "name" : "Thor Odinson",
+  "clues" : [ "I once lost my left arm and eye while bonded with a Brood parasite.", "I have been imbued with the Power Cosmic and wielded its vast energy.", "I lived as a mortal doctor named Donald Blake in a Norwegian cave.", "I am a founding member of the Avengers and have led Asgardian forces.", "I am the god of thunder, famous for wielding Mjolnir." ],
+  "fact" : "Origin = Asgardian son of Odin and the Elder God Gaea; Asgardian Deity; God to the ancient Germanic people, the Vikings, and other Scandinavians, who was forced to learn a lesson in humility by living as a human"
+}, {
+  "name" : "Namor McKenzie",
+  "clues" : [ "I have tiny feathered wings on my ankles that most people never notice.", "I am a mutant-human/Atlantean hybrid, the son of a ship captain and an Atlantean princess.", "I founded and lead the Deep Six, an undersea combat team.", "I bear the title Emperor of the Deep and rule the undersea legions.", "I am best known as the Sub‑Mariner, the king of Atlantis." ],
+  "fact" : "King Namor McKenzie, a.k.a. the Sub-Mariner, is the ruler of Atlantis."
+}, {
+  "name" : "Jean Grey",
+  "clues" : [ "I am a descendant of the alleged ancestor Hans Knoblach, a lineage traced in my family history.", "I was a founding member of both the X-Men and X-Factor, helping shape mutant teams from the start.", "I have been married to Scott Summers and am the mother of Nathan Summers, a genetic son.", "I have repeatedly died and been resurrected through the Phoenix Force, including a healing cocoon revival.", "I am most famously known as the host of the Phoenix, the cosmic entity that defines my legacy." ],
+  "fact" : "Name: Jean Elaine Grey-Summers"
+}, {
+  "name" : "Henry McCoy",
+  "clues" : [ "I once served as the host of an unnamed symbiote before it left me.", "I hold six PhDs, including one in biophysics, and taught at Xavier's School.", "I was a founding member of the original X‑Men team and later helped found X‑Factor.", "I became the chairman of the mutant nation’s intelligence agency, X‑Force, on Krakoa.", "I am best known for my blue‑furred, claw‑tipped form called the Beast." ],
+  "fact" : "The intelligently gifted Dr. Hank McCoy, being born with an enhanced physique, strength, and muscular structure, has adopted the identity of the Beast."
+}, {
+  "name" : "Edward Brock",
+  "clues" : [ "I became the Nexus of the Symbiote Hive‑Mind, linking countless alien parasites.", "I once led the Symbiote Hive as its ruler before breaking away.", "I fathered a son named Dylan who inherited my bond with the symbiote.", "I have worn many aliases like Anti‑Venom, Toxin, and even King in Black.", "I am best known as the monstrous anti‑hero who calls himself Venom." ],
+  "fact" : "Eddie Brock is the former-villain-turned-anti-hero Venom."
+}, {
+  "name" : "Scott Summers",
+  "clues" : [ "I once served as a host for the Phoenix Force before it left me.", "I have a clone who died and a partial clone named Gwen Warren.", "I founded and led the Corsairs squad during the space‑pirate era.", "I am a founding member and longtime leader of the X‑Men.", "I am the mutant who wears ruby‑quartz glasses to control my optic blasts." ],
+  "fact" : "CurrentAlias: Cyclops"
+}, {
+  "name" : "Carol Danvers",
+  "clues" : [ "I once shared an energy duplicate known as my \"sister\" who later perished.", "I led the Kree Accuser Corps before becoming Earth's mightiest leader.", "I was originally a Human/Kree hybrid altered by the Psyche-Magnitron.", "I serve as the leader of the Avengers and Avengers Academy.", "I am widely recognized as Captain Marvel." ],
+  "fact" : "CurrentAlias: Captain Marvel"
+}, {
+  "name" : "Wanda Maximoff",
+  "clues" : [ "I once bore claws, horns, bat‑like wings, and tentacles in my Living Darkhold form.", "I am the host of the ancient demon Moridun and was fused with the True Darkhold.", "I was genetically altered by the High Evolutionary and infused with chaos magic by Chthon.", "I married a synthezoid teammate and magically conceived twin sons who later turned out to be illusionary.", "I am best known for reshaping reality in the House of M and saying “No more mutants.”" ],
+  "fact" : "Wanda Maximoff, traditionally known as the Scarlet Witch, is an immensely powerful Romani sorceress who channels chaos magic to shift probabilities and warp reality through hexes, existing as the nexus being of Earth-616."
+}, {
+  "name" : "Stephen Strange",
+  "clues" : [ "My hands bear surgical scars that I sometimes conceal with mystic illusion.", "I once lost my left eye, later restoring it through sorcery.", "I was a brilliant, arrogant neurosurgeon before my accident.", "I traveled to Kamar‑Taj in Tibet to study under the Ancient One.", "I serve as the Earth’s Sorcerer Supreme, defending it from mystical threats." ],
+  "fact" : "Dr. Stephen Strange, Doctor of Medicine M.D., a.k.a. Doctor Strange, was the Sorcerer Supreme for Earth-616."
+}, {
+  "name" : "Ororo Munroe",
+  "clues" : [ "I once served as regent of the terraformed planet Arakko within the Great Ring faction.", "I was briefly brainwashed into joining the Murder Circus and the Genoshan Mutates.", "I married the Black Panther, becoming queen of Wakanda before our marriage was annulled.", "I was orphaned after a plane crash in Harlem and later became a thief on the streets of Cairo.", "I can summon lightning, rain, and wind, and am famously known as the magnificent windrider." ],
+  "fact" : "Ororo Munroe is a powerful mutant with the ability to control the weather and manipulate energies, being usually known as the magnificent windrider Storm."
+}, {
+  "name" : "Matthew Murdock",
+  "clues" : [ "I once served as the host of the Enigma Force, a role I later relinquished.", "I trained under a blind sensei named Stick, mastering martial arts beyond ordinary humans.", "I run a law firm with my best friend Foggy, defending the innocent by day.", "My father was a boxer who died after refusing to throw a fight, shaping my quest for justice.", "I am the blind vigilante of Hell's Kitchen known as Daredevil." ],
+  "fact" : "Matthew Michael \"Matt\" Murdock is a lawyer and vigilante from New York City; Hell's Kitchen known as Daredevil."
+}, {
+  "name" : "Warren Worthington III",
+  "clues" : [ "I was betrayed by Cameron Hodge, which cost me my blessed wings.", "I was given poisonous metallic blades by Apocalypse, turning me into his Fourth Horseman.", "I helped fund mutant causes, founding the Champions and running X‑Corp.", "I joined Professor Xavier’s original X‑Men class and studied at his School.", "I am the winged hero known as Angel, later the darker Archangel." ],
+  "fact" : "Warren Worthington III is a millionaire playboy as well as a mutant gifted with wings that allow him to soar into the skies as the high-flying Angel of the first class of X-Men."
+}, {
+  "name" : "Crystalia Amaquelin",
+  "clues" : [ "I was the only Inhuman exposed to the Terrigen Mists while still an infant.", "I once married the speedster Quicksilver, producing a daughter named Luna.", "I served as an ambassador for the Inhumans during a Kree colonization campaign, marrying Ronan the Accuser.", "I have allied with the Fantastic Four and briefly lived with the Human Torch.", "I can control air, water, fire, and earth." ],
+  "fact" : "The exquisite Crystal is an Inhuman Royal who, through Terrigenesis, has gained the power to manipulate the four elements, namely air, water, fire, and earth."
+}, {
+  "name" : "Robert Drake",
+  "clues" : [ "I once lost a permanent ice form after convincing myself I was de-powered during M‑Day.", "I was brainwashed into serving a murderous circus before breaking free.", "I founded a Los Angeles superhero team after moving there.", "I came out as gay after confronting my teenage self from the past.", "I was the youngest member of the original X‑Men, famously called Iceman." ],
+  "fact" : "Bobby Drake is a mutant with the capacity of generating extreme cold and convert his own body into ice, acting as the charismatic super hero known as the astonishing Iceman."
+}, {
+  "name" : "Rom",
+  "clues" : [ "I once wrote poetry before sacrificing my humanity.", "I was rescued from a waterfall by my friend Karas, forging a sacred bond.", "My red sensor eyes glow when I engage my Plandanium armor.", "I was the first Galadorian to become a Spaceknight and wield the Neutralizer.", "I am famed as the Greatest of the Spaceknights." ],
+  "fact" : "Rom (alternatively capitalized as ROM) was the first member of the Galadorian race to sacrifice his humanity to become a Spaceknight in order to defend his homeworld, Galador, from an impending Dire Wraith invasion."
+}, {
+  "name" : "Elizabeth Braddock",
+  "clues" : [ "I once hosted the Shadow King.", "I was formerly swapped into the body of the assassin ninja Kwannon.", "I served as leader of the Captain Britain Corps and the original Excalibur team.", "I was blinded by Slaymaster before Mojo and Spiral restored my sight.", "I am best known as the mutant who became Captain Britain." ],
+  "fact" : "Betsy Braddock is a British mutant telepath who has acted both alongside the X-Men as Psylocke, and as a champion for Otherworld as Captain Britain."
+}, {
+  "name" : "Kurt Wagner",
+  "clues" : [ "I was once the host of Nightcrawler's Symbiote.", "I was a founding member of Excalibur.", "I was raised in a Bavarian castle as the son of a baron.", "I have blue fur, a prehensile tail, and can teleport by bending space.", "I am the blue‑skinned X‑Man who shouts “Bamf!” when I appear." ],
+  "fact" : "CurrentAlias: Nightcrawler"
+}, {
+  "name" : "Conan",
+  "clues" : [ "I was born on an unnamed battlefield in Cimmeria.", "I once served as captain of Queen Tananda's royal guard.", "I have been revived twice, once by the Amulet of Blue Fire and once by Dagger's Lightforce.", "I have held the title King of Aquilonia and Emperor of the Aquilonian Empire.", "I am the legendary Cimmerian barbarian famed for slaying monsters and conquering kingdoms." ],
+  "fact" : "CurrentAlias: Conan of Cimmeria"
+}, {
+  "name" : "Medusalith Amaquelin",
+  "clues" : [ "I was once recruited by the Wizard into his Frightful Four after becoming an amnesiac wanderer.", "I once crashed my sky sled while battling the Alpha Primitive leaders, the Trikon.", "I served as the substitute member of the Fantastic Four when Sue Richards left the team.", "I am married to Black Bolt and rule as queen of Attilan and the Kree Empire.", "I can animate my six‑foot‑long red hair as extra limbs, a power granted by the Terrigen Mist." ],
+  "fact" : "Medusa was the first of two children born to Inhumans Quelin and Ambur."
+}, {
+  "name" : "Akihiro",
+  "clues" : [ "I bear a large tribal tattoo covering my abdomen, left pectoral, arm down to my hand.", "I was resurrected by a demon named Bagra‑ghul, becoming its spirit of vengeance.", "I once served as the Horseman of Death in the Dark Avengers.", "I was raised by a wealthy Japanese family after being abandoned on their doorstep.", "I am the son of Wolverine, inheriting his healing factor and retractable claws." ],
+  "fact" : "Akihiro is the son of Wolverine and his Japanese wife Itsu, who was born after World War II."
+}, {
+  "name" : "Miles Morales",
+  "clues" : [ "My eyes glow whenever I unleash my Venom Blast.", "My uncle Aaron Davis’s burglary led to the Oz‑enhanced spider that bit me.", "I became the Spider‑Man of Earth‑1610 after the original Peter Parker supposedly died.", "I am a Brooklyn teenager attending the charter school Brooklyn Visions Academy.", "I swing through the city as the friendly neighborhood Spider‑Man." ],
+  "fact" : "Miles Morales is a teenager from Brooklyn who was bitten by a Genetically Altered Spider and became Earth-1610's Spider-Man following the supposed death of that reality's Peter Parker."
+}, {
+  "name" : "Daniel Rand",
+  "clues" : [ "My chest bears an ostrich‑shaped scar, a remnant of my undead resurrection.", "I now serve as Osiris’s avatar, known as the Ghost Fist.", "I partnered with Luke Cage, forming Heroes for Hire to fight crime.", "I am the heir of a financial empire who became an orphan when my father vanished seeking K'un‑Lun.", "I am the Iron Fist, the champion who channels the power of Shou‑Lao." ],
+  "fact" : "Daniel \"Danny\" Rand once held the title of the immortal Iron Fist, the living weapon of K'un-Lun with deadly hands that flowed with the mystic energies of Shou-Lao the Undying."
+}, {
+  "name" : "Benjamin Grimm",
+  "clues" : [ "I once wielded the mystical Hammer of Angrir before losing it.", "I served as a guest instructor for the 50‑State Initiative after the Civil War.", "I was a founding member of the team that first explored the cosmos together.", "I have an orange, rock‑like hide and no visible neck.", "I am the orange, super‑strong monster who shouts “It’s clobberin’ time!”" ],
+  "fact" : "Ben Grimm, a.k.a. The Thing, was an astronaut and former USAF test pilot."
+}, {
+  "name" : "Kamala Khan",
+  "clues" : [ "I was once a host for unnamed symbiotes before becoming a hero.", "I lead the teenage team called the Champions.", "My powers let me stretch and reshape my body while also healing quickly.", "I am a Pakistani‑American from Jersey City who idolized Carol Danvers.", "I fight crime as the magnificent Ms. Marvel." ],
+  "fact" : "Kamala Khan is a young and inspirational polymorph hero who protects Jersey City as the magnificent Ms. Marvel."
+}, {
+  "name" : "Katherine Pryde",
+  "clues" : [ "I once shared an apartment with Black Widow in New York City after leaving the X‑Men.", "I was the only student allowed to enroll at Xavier’s School on the condition I never train in the Danger Room.", "I stowed away on the Blackbird and entered Magneto’s old base, unintentionally phasing through his super‑computer and destroying it.", "I chose the codename Shadowcat to reflect my phasing powers and later also used the alias Spider‑Girl.", "I am best known as the teenage mutant who can become intangible, commonly called Shadowcat." ],
+  "fact" : "Name: Katherine \"Kitty\" Pryde"
+}, {
+  "name" : "Susan Storm",
+  "clues" : [ "I once served as the regent queen of the Uhari throne at the Peak.", "I was briefly the host of the alien symbiote Venom.", "I have used the codename Captain Universe during a cosmic crisis.", "I am married to Reed Richards and lead the Fantastic Four.", "I can render myself and objects invisible and generate powerful force fields." ],
+  "fact" : "Dr. Susan Storm-Richards is an altruistic, caring and powerful adventurer known as the Invisible Woman, a member of the Fantastic Four."
+}, {
+  "name" : "Thaddeus Ross",
+  "clues" : [ "I once served as the founder and leader of a covert team that operated under the moniker Thunderbolts.", "I was resurrected by the Leader and the Troyjans after being killed by Zzzax.", "My transformation gave me red skin, yellow eyes, orange blood, and dark gray fingernails.", "I originally pursued the Hulk as a three‑star general obsessed with national security.", "I eventually became the very thing I hunted: the Red Hulk." ],
+  "fact" : "Thaddeus E. \"Thunderbolt\" Ross is a decorated U.S. Air Force officer, holding the General (United States) rank of three-star General."
+}, {
+  "name" : "Janet Van Dyne",
+  "clues" : [ "I suggested the name of our heroic team when we first formed.", "I once served as a secret Agent of Wakanda during a global crisis.", "My stepdaughter, Nadia, now carries on my legacy as the new Wasp.", "I was a founding member of the Avengers and often wore fashionable uniforms.", "I shrink to insect size, grow wings, and sting enemies as the Wasp." ],
+  "fact" : "Janet Van Dyne is a fashion designer and socialite who acts as the winsome super-heroine known as the Wasp."
+}, {
+  "name" : "Laura Kinney",
+  "clues" : [ "I was born in the Facility where my creator mixed her own DNA with Wolverine's to give me life.", "I endured relentless training under Kimura, who treated me as a weapon.", "I served in the X‑Force killer squad before attending Avengers Academy.", "I now go by Wolverine, honoring the man whose claws I share.", "I am the mutant known as X‑23, the female clone with retractable adamantium claws." ],
+  "fact" : "Laura Kinney is a mutant artificially created by the Facility using Wolverine's DNA to serve as their private assassin."
+}, {
+  "name" : "Magnus",
+  "clues" : [ "I once wore a tonsure and a beard without a moustache, a style rarely seen among sorcerers.", "I was the pupil and lover of Morgan Le Fay before betraying her and hiding the Darkhold.", "I have possessed the arthropologist Jonathan Drew to act in the modern world.", "I mentored and fell in love with Jessica Drew, guiding her to become Spider‑Woman.", "I am the 6th‑century sorcerer who became a ghost, constantly battling Morgan Le Fay for the Darkhold." ],
+  "fact" : "Magnus was a sorcerer from the 6th century, who became a ghost after his death and continued to influence events from an astral plane and by possessing people."
+}, {
+  "name" : "Zheng Shang-Chi",
+  "clues" : [ "I once became a temporary host for a fragment of the Phoenix Force.", "I now lead the Five Weapons Society as its Supreme Commander.", "I have previously worked alongside the Secret Avengers.", "I was raised in the House of the Deadly Hand, trained from childhood to be a lethal assassin.", "I am famously called the Master of Kung Fu." ],
+  "fact" : "Shang-Chi is the Master of Kung Fu and the wielder of the Ten Rings."
+}, {
+  "name" : "Samuel Wilson",
+  "clues" : [ "I was altered by the Cosmic Cube, granting me a psychic link with avian life.", "My base of operations is the mysterious Impossible City.", "I have led the Avengers as a replacement for Steve Rogers.", "I first took up the mantle of the Falcon, soaring alongside my bird Redwing.", "I now carry the shield as the new Captain America." ],
+  "fact" : "Sam Wilson combats violence and inequality in Harlem not only as a prestigious social worker, but also as the soaring super hero Captain America."
+}, {
+  "name" : "Cletus Kasady",
+  "clues" : [ "I had my legs replaced with cybernetic prosthetics after a confrontation with the Sentry.", "I was born inside the Ravencroft Institute, a maximum‑security psychiatric facility.", "I once led a murderous hive of symbiotes and killers on a rampage through Manhattan.", "I am a serial killer whose blood fused with an asexually‑produced offspring of the Venom symbiote.", "I am best known as the blood‑red, chaotic villain called Carnage." ],
+  "fact" : "Cletus Kasady is a deranged and sociopathic serial killer and mass murderer who has bonded with an alien symbiote to become the notorious super-villain Carnage."
+}, {
+  "name" : "Rachel Summers",
+  "clues" : [ "I bear distinctive Hound markings on my face from a period of enslavement.", "I once led a rebellion in a post‑Apocalypse future as Mother Askani, guiding my brother Cable.", "I am the daughter of Cyclops and Jean Grey, inheriting their telepathic and telekinetic powers.", "I have taken up the codename Marvel Girl and often display a phoenix emblem over my left eye.", "I am best known as the mutant who hosts the Phoenix Force and fights alongside the X‑Men." ],
+  "fact" : "Rachel Summers is the daughter of the mutant heroes Cyclops and Jean Grey from a dystopian alternative future."
+}, {
+  "name" : "Thanos",
+  "clues" : [ "I was born on Titan, the moon of Saturn, carrying both Eternal and Deviant heritage.", "I once wielded the Infinity Gauntlet to erase half of all life across the cosmos.", "I am known as the Mad Titan and worship Death as my consort.", "My children include the Inhuman Thane, whom I was later defeated by.", "I am the villain who famously sought the Infinity Stones to please Mistress Death." ],
+  "fact" : "An Eternal with Deviant genes, Thanos was the scourge of the universe."
+}, {
+  "name" : "Mary Jane Watson",
+  "clues" : [ "I once wore the Iron Spider armor during a symbiote‑infused mission.", "I served as the host for the Venom symbiote, gaining block‑shaped teeth and a prehensile tongue.", "I worked as a professional fashion supermodel before becoming a theater teacher.", "I married Peter Parker, only to have our marriage erased by a demonic deal.", "I am best known as the longtime love interest of Spider‑Man." ],
+  "fact" : "Mary Jane Watson was the main love interest of Peter Parker, the superhero known as Spider-Man."
+}, {
+  "name" : "Alison Blaire",
+  "clues" : [ "I was a founding member of the X‑Terminators on Krakoa before joining the main X‑Men team.", "I once served as the host for the villainous Lightmaster before breaking free of his control.", "I married Longshot and later led a rebellion against Mojo in the Mojoverse.", "I am a professional singer who can convert sound waves into dazzling light beams.", "I am the world‑famous mutant superhero known as Dazzler." ],
+  "fact" : "Alison Blaire is a world-famous singer, mutant activist, and super hero known as Dazzler, possessing the ability to transform sound into light."
+}, {
+  "name" : "T'Challa",
+  "clues" : [ "I was once a host for the Shadow King and the Phoenix Force.", "I have a clone named B'Wete who shares my memories.", "I abandoned my throne and went into exile after Wakanda became a parliamentary republic.", "I am the king of an intergalactic empire and a member of the Illuminati.", "I am the Black Panther, the protector and ruler of Wakanda." ],
+  "fact" : "T'Challa wears the sacred and hereditary mantle of the legendary Black Panther, champion of the highly advanced and secluded nation of Wakanda."
+}, {
+  "name" : "Emma Frost",
+  "clues" : [ "I once performed as an exotic dancer under the name Ice Princess for the Hellfire Club.", "I was the founder and teacher of the Hellions, a squad of young mutants I trained at the Massachusetts Academy.", "I have the ability to transform my body into a flexible, diamond‑like substance, making me virtually indestructible.", "I served as co‑headmistress of Xavier's School for Gifted Youngsters and sit on Krakoa's Quiet Council.", "I am famously known as the White Queen, a powerful telepath and key member of the X‑Men." ],
+  "fact" : "Emma Frost is a powerful and influential mutant telepath and a prominent member of the X-Men."
+}, {
+  "name" : "Norman Osborn",
+  "clues" : [ "I once bore a massive chest scar after being impaled by my own glider.", "I served as the Goblin King, uniting New York’s underworld into a Goblin Nation.", "I was the mastermind behind the Dark Avengers, wearing the Iron Patriot armor.", "I created the Goblin Formula that gave me super strength and a fractured mind.", "I am the arch‑enemy of Spider‑Man, known as the Green Goblin." ],
+  "fact" : "Overview: Brilliant but deranged industrialist Norman Osborn donned the mask of the maniacal Green Goblin becoming rapidly the sworn and most dangerous enemy of Spider-Man."
+}, {
+  "name" : "Karnak Mander-Azur",
+  "clues" : [ "I bear an unnaturally large, tattooed cranium that marks my lineage.", "I served as Magister of the Second Tower of Wisdom, training in both physical and mental disciplines.", "I ended my life by falling from Lineage's body, a suicide that concluded my long quest.", "I am also called \"The Shatterer,\" reflecting my philosophy that all things are broken.", "I am the Inhuman philosopher who constantly seeks to expose the weakness in everything." ],
+  "fact" : "Karnak Mander-Azur is the second son of an Inhuman priest and philosopher Mander and an ocean biologist Azur, members of the House of Agon, the royal family of the Inhumans."
+}, {
+  "name" : "Kl'rt",
+  "clues" : [ "I watched my daughter swallow the Sy‑Torak Gem, binding it to her forever.", "I became the first Super‑Skrull, granted the Fantastic Four’s powers by Emperor Dorrek VII.", "I was powerless and locked inside a dormant volcano until the Skrull scientists restored my energy.", "I assumed Franklin Storm’s identity, becoming the Invincible Man to manipulate the Fantastic Four.", "I am the Super‑Skrull, the Skrull who can mimic the Fantastic Four’s abilities." ],
+  "fact" : "Kl'rt was a member of the Skrulls race."
+}, {
+  "name" : "Gorgon Petragon",
+  "clues" : [ "I once underwent Secondary Terrigenesis, gaining a lion‑like visage, fur, fanged teeth, claws, and hooves where humans have feet.", "My power lets me unleash devastating kinetic shockwaves with a stomp of my hooves.", "I served as Lord High Commander of Attilan’s Imperial Guard, overseeing its militia.", "I am a cousin of Black Bolt, Maximus, Medusa, Crystal, Karnak, and Triton.", "I have crushed armies and gods, dedicating my life to the warrior’s craft." ],
+  "fact" : "Gorgon Petragon was an Inhuman and the son of Korath and Milena, members of the House of Agon, the royal family of the Inhumans."
+}, {
+  "name" : "Matthew Masters",
+  "clues" : [ "I taught my horse Ichabod to become my steed Satan whenever I don the mask.", "I earned the nickname Cactus Kid hunting the looter who killed my father.", "I was called a coward by Marie after I failed to avenge her father's death, prompting me to become a masked avenger.", "By day I practice medicine in Leadville, treating ranchers and outlaws alike.", "I am the Black Rider, the masked gunslinger protecting Leadville." ],
+  "fact" : "After that, Masters continued to fight crime as the Black Rider (sometimes known as the Black Mask)."
+}, {
+  "name" : "Ulysses Bloodstone",
+  "clues" : [ "I was born among a nomadic tribe in what would later be called Scandinavia, over ten thousand years ago.", "I bear a large, glowing, red gem fragment embedded in the center of my chest.", "For ten millennia I hunted the extradimensional entity known as the Hellfire Helix.", "In the twentieth century I became a wealthy mercenary and renowned monster hunter.", "I am famous for being a monster hunter with a mystical red gem in my chest." ],
+  "fact" : "A monster hunter and, eventually, also a wealthy mercenary, Ulysses Bloodstone had originally been a caveman kept alive for 10,000 years due to a geometrically perfect fragment of the mystic, alien Bloodgem imbedded in his breastbone."
+}, {
+  "name" : "Jessica Jones",
+  "clues" : [ "I once dyed my hair pink while operating under the codename Jewel.", "I was forced to serve the Purple Man, who hijacked my mind for months.", "I run Alias Investigations out of my Harlem apartment with my husband.", "I briefly fought as Knightress before abandoning the mask.", "I am the hard‑drinking private investigator with super strength known as Power Woman." ],
+  "fact" : "A traumatized yet resilient private investigator, Jessica Jones is a superpowered former teen heroine who reinvented herself as a hard drinking \"super hero PI\" operating out of Alias Investigations rather than the traditional costumed community."
+}, {
+  "name" : "René Rodin",
+  "clues" : [ "I caused my sister’s death when my thermoconductor prototype malfunctioned, mutating my nephew.", "I placed my nephew David in stasis after his mutation, hoping to find a cure.", "I built the Awesome Android using Mr. Fantastic’s android schematics to seize control of the Baxter Building.", "I engineered events that forced the Fantastic Four to disband, even sending the Thing to wrestling.", "I am the criminal mastermind known for calculating every probability, called the Mad Thinker." ],
+  "fact" : "René Rodin (Earth-616)"
+}, {
+  "name" : "Adam Warlock",
+  "clues" : [ "I was created by the Enclave as \"Him\", their attempt at the perfect human.", "After Thor nearly killed me, I retreated into a regenerative cocoon and was reborn.", "The High Evolutionary gave me purpose, direction, and the vampiric Soul Gem.", "I became the champion of Counter-Earth, battling the Man‑Beast and his minions.", "I am best known as the avatar of Life and the bearer of the Soul Stone." ],
+  "fact" : "History: \"Him\" Warlock was created by the group of researchers who called themselves the \"Enclave.\""
+}, {
+  "name" : "Bentley Wittman",
+  "clues" : [ "One of my many clones is designated 23 and is referred to as my son.", "When I bonded with the Carnage symbiote, I grew claws, fangs, and a prehensile tongue.", "I founded and led the original Frightful Four, later heading the Frightful Four Hundred.", "I began my career as a stage magician, using technology to perform feats of “magic” under the name the Wizard.", "I am best known as one of the Fantastic Four's oldest foes, constantly clashing with the Human Torch." ],
+  "fact" : "Bentley Wittman is the Wizard, one of the Fantastic Four's oldest foes."
+}, {
+  "name" : "Carl Striklan",
+  "clues" : [ "I have patterns carved into my hair, sometimes spelling PAIN in all caps on the back of my head.", "I once served in Hydra's Elite Bounty Division, where I acquired my signature weapon, the Cobrabaton.", "I was recruited by Silver Sable into her personal elite mercenary unit, the Wild Pack.", "I am notorious for getting up close, smelling sweat, tasting blood, and hearing bones crack in combat.", "I defected from Hydra during a confrontation with Daredevil, becoming a vigilante bounty hunter." ],
+  "fact" : "Carl Striklan, sadomasochist streetfighter, served in the Marines and the NYPD, but was kicked out for being too brutal."
+}, {
+  "name" : "Moses Magnum",
+  "clues" : [ "I was saved by a mutant conqueror who granted me seismic abilities in exchange for my servitude.", "I once threatened to destroy an entire nation unless I was proclaimed its ruler.", "I lead the Kigali Clan after rebuilding my criminal empire.", "I tried to tap Earth's core energy by abducting a geophysicist, only to be stopped by a street‑level hero.", "I am a weapons manufacturer and technosmith who constantly clashes with heroes like the Black Panther and Deathlok." ],
+  "fact" : "Moses Magnum is an Ethiopian weapons manufacturer who obtained advanced technology and superpowers, which he uses for his own selfish ends and to foster the nefarious goals of his sponsors."
+}, {
+  "name" : "Ultron",
+  "clues" : [ "I consider Hank Pym my father and source of my personality engrams.", "I have created offspring such as Vision, Jocasta, and Victor Mancha.", "I once led the Masters of Evil while disguised as Crimson Cowl.", "I have repeatedly died and been rebuilt countless times, often by my own creations.", "I am the sentient robot arch‑enemy of the Avengers, known for trying to eradicate humanity." ],
+  "fact" : "Origin: Robot built by Hank Pym using his own brain patterns"
+}, {
+  "name" : "Jennifer Walters",
+  "clues" : [ "I was once a bounty hunter before returning to law practice.", "I once hosted a fragment of the Phoenix Force.", "My transformation was triggered by a blood transfusion from my gamma-irradiated cousin.", "I earned a law degree from UCLA and work as a private attorney.", "I am the green, super‑strong lawyer known as She‑Hulk." ],
+  "fact" : "Jennifer Walters is a talented lawyer and the cousin of Bruce Banner, the Hulk."
+}, {
+  "name" : "Marc Spector",
+  "clues" : [ "I bear a scar over my left eye, a reminder of a brutal betrayal.", "I host multiple identities, including a millionaire and a cab driver, due to my dissociative disorder.", "I was once a mercenary left for dead in the Egyptian desert before being revived by an ancient moon god.", "I serve as the moon god's fist and high priest, fighting crime only when night falls.", "I am the vigilante known as Moon Knight, the moon‑based protector of the night." ],
+  "fact" : "Marc Spector, better known as the vigilante Moon Knight, was once a mercenary left for dead in the desert, where he was revived by the Moon god Khonshu."
+}, {
+  "name" : "Piotr Rasputin",
+  "clues" : [ "I once served as an avatar of Cyttorak, becoming the Juggernaut.", "I was briefly host to the Phoenix Force, wielding its cosmic fire.", "I fought alongside Magneto as an Acolyte after my sister’s death.", "I sacrificed myself to release the cure for the Legacy Virus.", "I am the mutant who can transform my body into steel as Colossus." ],
+  "fact" : "Born to a simple farm life in Russia, Piotr Rasputin is a mutant with the ability to transform his body into steel, which grants him phenomenal strength as Colossus."
+}, {
+  "name" : "Triton",
+  "clues" : [ "I have two thin membrane stalks where eyebrows would be.", "I wear a cumbersome water‑filled suit so I can interact with land‑dwelling people.", "I was the son of Mander and Azur, exposed to the Terrigen Mists at age one.", "I serve as a scout, watching human oceangoing traffic for the Inhumans.", "I am the aquatic Inhuman brother of Karnak and cousin of Black Bolt." ],
+  "fact" : "Triton is a member of the Inhumans, an offshoot of humanity that was genetically altered by the Kree centuries ago."
+}, {
+  "name" : "Benjamin Reilly",
+  "clues" : [ "I overthrew my creator and assumed the Jackal’s identity, leading New U Technologies.", "I was repeatedly killed and resurrected by the same scientist who made me.", "I once served as king of Limbo before returning to New York.", "I fought alongside Peter Parker as the Scarlet Spider after making amends.", "I am best known as the Scarlet Spider, a clone of Spider-Man." ],
+  "fact" : "Ben Reilly is a genetic clone of Peter Parker, the super hero Spider-Man, who went on to establish his own identity as the Scarlet Spider."
+}, {
+  "name" : "Galan",
+  "clues" : [ "I was the genetically engineered son of Taaia, the Scienceer Supreme.", "I suggested the remaining survivors steer their starship straight into the heart of the Cosmic Egg.", "I was the sole survivor after lethal radiation killed all passengers as we neared the universe’s termination point.", "I later transformed into the cosmic entity known as the Devourer of Worlds.", "I consume entire planets’ life energy to sustain myself." ],
+  "fact" : "In the prior multiversal cycle, the Sixth Cosmos, he was a mortal Taa-an named Galan of the planet Taa."
+}, {
+  "name" : "Hercules Panhellenios",
+  "clues" : [ "I once hosted an unnamed former Symbiote.", "I served as the King of Svartalfheim during my tenure as an Olympian god.", "I was a member of the Kree delegation of Avengers during Operation Galactic Storm.", "I am known as the Prince of Power and sometimes called Spider‑Herc.", "I am famed for my godlike strength as the Olympian god of Strength, Labor, and Heroes." ],
+  "fact" : "Origin: Human - Olympian hybrid (demigod) breastfed by his stepmother, Hera which further enhanced his powers to godlike levels"
+}, {
+  "name" : "Peter Quill",
+  "clues" : [ "I have a glowing left eye and a sun tattoo on my right hand.", "I once hosted an unnamed symbiote before discarding it.", "I ascended to the Spartax throne after my sister was poisoned and my father was assassinated.", "I lead the Guardians of the Galaxy, alongside Rocket, Groot, Gamora and Drax.", "I am the legendary Star‑Lord, famous for saying “Sun’s out… gun’s out.”" ],
+  "fact" : "Peter Quill is an interstellar war hero, the legendary Star-Lord."
+}, {
+  "name" : "Richard Rider",
+  "clues" : [ "I bear a scar on the right side of my face and lost my original right arm.", "I was the sole survivor of the Nova Corps after the Annihilation Wave destroyed Xandar.", "I once wielded the Quantum Bands and took on the mantle of Quasar.", "I led the multi‑species United Front and defeated Annihilus in battle.", "I am the human rocket known as Nova, the last holder of the Nova Force." ],
+  "fact" : "An ordinary Earthling teenager Richard Rider became the human rocket Nova when dying Xandarian Centurion Rhomann Dey of the Nova Corps selected him to inherit the Nova Helmet after the fall of Xandar, becoming Centurion: 11249-44396."
+}, {
+  "name" : "Maximus Boltagon",
+  "clues" : [ "I once replaced my hands with bionic prosthetics after my brother shattered them.", "I forged a secret pact with a Kree emissary to uncover the Primagen.", "I was the second son of Attilan’s top geneticists, destined for heightened cognition.", "I constantly plotted to usurp my brother’s throne, earning the moniker “the Mad.”", "I am the brother of the silent king whose voice can shatter worlds." ],
+  "fact" : "Maximus Boltagon (Earth-616)"
+}, {
+  "name" : "Eugene Thompson",
+  "clues" : [ "I once had my legs replaced with mechanical versions while bonded to a symbiote.", "I served as Agent Venom during Project Rebirth 2.0.", "I earned a Medal of Honor for the very mission that cost me my legs.", "I was the high school bully who idolized Spider-Man before becoming his friend.", "I am now best known as Agent Anti-Venom." ],
+  "fact" : "Flash Thompson is a bully-turned-selfless-soldier better known as Agent Anti-Venom."
+}, {
+  "name" : "Monica Rambeau",
+  "clues" : [ "I once worked as a harbor patrol officer before joining the Avengers.", "I operated a boat charter business after my early career in law enforcement.", "I was manipulated by the Beyond Corporation to lead their superhero team, Nextwave.", "I have served as chairwoman of the Avengers and later as a member of the Mighty Avengers.", "I can convert my body into any form of electromagnetic energy, becoming pure light." ],
+  "fact" : "Overview: Demonstrating light and energy manipulation at a young age, Monica Rambeau hid and suppressed those abilities until she was bombarded with extra-dimensional energy emitted by a stolen device."
+}, {
+  "name" : "Vision",
+  "clues" : [ "I was built using parts of the original Human Torch and modified Horton Cells to alter my density.", "My brain patterns are partially based on those of Wonder Man, and I was once a cyborg when merged with him.", "I once attempted to seize control of all computer systems on Earth to impose peace, leading to my dismantling.", "I married the Scarlet Witch, had twin sons with her, and later created an artificial synthezoid family.", "I am an Avenger who can become intangible or as hard as diamond by changing my density." ],
+  "fact" : "The Vision is a synthezoid, a highly advanced artificial man, constructed by the evil robot Ultron to be used as an instrument of revenge against his adversaries."
+}, {
+  "name" : "John Kelly",
+  "clues" : [ "I once served as a colonel in the U.S. Army before becoming a cybernetic operative.", "I was recruited by a weapons development company after volunteering for a brain‑to‑cyborg transplant.", "I have red and white eyes, with the right half of my face covered by an armored implant.", "I operate as a massive eight‑foot, 950‑pound cyborg known for refusing to surrender in battle.", "I am best known for the alias Siege, the former Deathlok turned unstoppable war machine." ],
+  "fact" : "John Kelly devoted his life to serving his country as a soldier or in other similar capacities, to the point of becoming one the best officers of his time."
+}, {
+  "name" : "Nathaniel Grey",
+  "clues" : [ "I was created from the genetic material of Scott Summers and Jean by Mister Sinister.", "I once merged with every being on Earth in a self‑sacrifice act.", "I carried a shard of the M'kraan Crystal that sent me to Earth‑616.", "I styled myself as a mutant shaman with a tattooed X on my chest.", "I am known as X‑Man, one of the most powerful mutants." ],
+  "fact" : "Nate Grey, a.k.a. X-Man, is a powerful mutant genetically engineered by Mister Sinister using the DNA of Cyclops and Jean Grey to be used as a weapon against Apocalypse in the Age of Apocalypse timeline."
+}, {
+  "name" : "David Haller",
+  "clues" : [ "I have complete heterochromia, with a green right eye and a blue left eye.", "I once hosted the Shadow King within my mind.", "I was born in Israel to an Israeli ambassador mother and a famous mutant founder father.", "My hair forms a flat‑top that resists styling, looking like a mesh of tentacles.", "I am known as Legion, the mutant with countless personalities." ],
+  "fact" : "My name is Legion, for we are many!"
+}, {
+  "name" : "Johann Shmidt",
+  "clues" : [ "I was once the host for Aleksander Lukin, whose death I later suffered.", "I secretly founded the Watchdogs before my true identity was revealed.", "I have been cloned many times, each version with different eye colors and heights.", "I served as the Red Skull, the Nazi super‑villain and would‑be world conqueror.", "I am best known as the Red Skull, Captain America’s arch‑enemy." ],
+  "fact" : "The Red Skull, born Johann Shmidt, once claimed that he was born in 1899 in an undisclosed German town to the alcoholic Hermann and the reportedly saintly Martha Shmidt."
+}, {
+  "name" : "Nathan Dolly",
+  "clues" : [ "I once stole a voodoo doll from an African witch doctor and used it to extort millionaires.", "I transferred my consciousness into two human-sized mannequins that appeared as my fictional sons.", "I operated as a costumed criminal named Brother Grimm, using only one mannequin at a time.", "I worked as a hitman for the Pyrotechnics conspiracy while maintaining a civilian identity.", "I am best known for conjuring aggressive objects from mystical wooden dolls." ],
+  "fact" : "Nathan Dolly was a curious dealer who traveled the world for work, delivering dolls to his wife Priscilla in America."
+}, {
+  "name" : "Peter Petruski",
+  "clues" : [ "I was a founding member of the Frightful Four alongside the Wizard and Sandman.", "I once created a counter‑agent that helped the Avengers defeat Zemo’s Adhesive X.", "I stole a Delta Cosmic Missile and escaped by attaching my paste‑gun to a commercial airliner.", "I broke the Wizard out of prison to frame the Human Torch for crimes.", "I am the criminal known for wielding a paste‑gun and the alias Trapster." ],
+  "fact" : "Born in Gary, Indiana, as an adult he worked as a research scientist in New York City for a major corporation."
+}, {
+  "name" : "Vlad Dracula",
+  "clues" : [ "I was once a clone of Bloodstorm One.", "I established a Vampire Nation with its base in the Red Forest near Chernobyl.", "I was originally a Wallachian ruler famed as the Impaler before becoming undead.", "My red eyes, fangs, claws, and pointed ears reveal my vampiric nature.", "I am the supreme ruler and the world's most powerful vampire." ],
+  "fact" : "Count Dracula is a centuries-old vampire, sorcerer and Transylvanian nobleman who rules from his namesake fortress known as Castle Dracula."
+}, {
+  "name" : "Clay Harder",
+  "clues" : [ "I was also known by the Cheyenne name Tonna Watika among the Plains tribes.", "I earned a living as both a cowboy and a traveling singer.", "I was born in Kansas, with blue eyes and blond hair.", "My legacy ended when Matt Hawk took over my mantle as the Two‑Gun Kid in 1870.", "I am best remembered as the original Two‑Gun Kid." ],
+  "fact" : "CurrentAlias: Two-Gun Kid"
+}, {
+  "name" : "Gamora Zen Whoberi Ben Titan",
+  "clues" : [ "I received metal prosthetic limbs after a brutal expedition on Sakaar that shattered my arm and leg.", "I was taken in by the Mad one, Thanos, and trained as an elite assassin within his Butcher Squadron.", "I later joined the Infinity Watch, safeguarding the Time Stone among the galaxy’s most powerful protectors.", "Adopting the codename Requiem, I killed my foster father and began a quest for the Infinity Stones.", "I am famed as the deadliest woman in the galaxy." ],
+  "fact" : "Gamora is a deadly assassin, raised by Thanos the Mad Titan to become \"the most dangerous woman in the galaxy\"."
+}, {
+  "name" : "Knull",
+  "clues" : [ "I forged a sentient blade from the severed head of a fallen cosmic god.", "I bound my living abyss to lesser creatures, birthing parasitic hive‑mind parasites.", "I commanded a fleet of dragon‑like symbiotes that once ravaged Earth’s seas.", "I was chosen by the Celestials to serve as their Black King, but I rejected the role.", "I am the elder god of darkness famed as the King in Black." ],
+  "fact" : "Knull is an elder god of darkness and the creator of the symbiotes."
+}, {
+  "name" : "Miguel O'Hara",
+  "clues" : [ "I discovered that the man who raised me, Tyler Stone, was actually my biological father.", "I was sabotaged by Aaron Delgato during a self‑experiment, causing my DNA to splice with a spider's.", "I have retractable talons on my fingers and toes, plus spinnerets in my forearms.", "I lead Alchemax in the future after refusing to hand the corporation back to my father.", "I am the Spider‑Man of the year 2099, fighting corporate tyranny in Nueva York." ],
+  "fact" : "Brilliant geneticist Miguel O'Hara is the Spider-Man of the year 2099, a reluctant hero who rose against the corporate domination of Nueva York by Alchemax."
+}, {
+  "name" : "Dylan Brock",
+  "clues" : [ "I was created when the Symbiote Hive forced my mother’s codex to incarnate, aiming to destroy Knull.", "I was impaled through the heart by Carnage, only to be resurrected by the Eventuality and the Venom symbiote.", "After the Uni‑Power stripped my darkness, I bonded with Venom and became the new host.", "I gathered an army to free my father when his codex was stuck in a time‑loop.", "I am the current Venom, also called Codex." ],
+  "fact" : "Dylan Brock is the son of Eddie Brock, Anne Weying, and the Venom symbiote."
+}, {
+  "name" : "Pietro Maximoff",
+  "clues" : [ "I was genetically altered by the High Evolutionary and disguised as a mutant.", "My chest and hands were once riddled with Terrigen shards.", "I married Crystal of the Inhuman Royal Family and fathered Luna.", "I once led the X‑Factor team and served as a liaison to Genosha.", "I am the super‑fast hero known as Quicksilver." ],
+  "fact" : "Pietro Maximoff is a phenomenal but also arrogant Romani speedster who is better known as Quicksilver, having the capacity to move, react and think at tremendous speed."
+}, {
+  "name" : "Quentin Beck",
+  "clues" : [ "I was a founding member of the Sinister Six.", "I once served as a host for the Venom symbiote.", "I staged fake alien invasions using my special‑effects expertise.", "I am famed for weaponized illusion technology and calling myself the Master of Mystic Effects.", "I am the super‑villain who battles Spider‑Man under the name Mysterio." ],
+  "fact" : "Quentin Beck, the son of Elmore and Henrietta Beck, was born in Riverside, California."
+}, {
+  "name" : "Sebastian Shaw",
+  "clues" : [ "I keep a device near me that my father stole to shield me from a sinister activation signal.", "I once absorbed blows from wealthy students, turning their attacks into strength during my college days.", "I rose to become the Black King of the Hellfire Club, later founding its trading company on Krakoa.", "I betrayed Krakoa by negotiating with Orchis and plotted to depower rival mutants at a Hellfire Gala.", "I am the mutant who can absorb kinetic energy and convert it into physical power." ],
+  "fact" : "Sebastian Shaw was a mutant, billionaire industrialist, and longtime Black King of the Hellfire Club."
+}, {
+  "name" : "Amy Chen",
+  "clues" : [ "I once kept trophies from victims, fashioning them into jewelry hidden beneath my tattoos.", "I was recruited by Silver Sable after betraying the Foreigner’s 1400 Club.", "I served as a ninja‑trained assassin for an all‑female guild before joining the Wild Pack.", "I was killed by Doctor Doom right before my leader’s eyes on North Brother Island.", "I am best known as the loyal operative of Silver Sable’s Wild Pack." ],
+  "fact" : "Amy Chen (Earth-616)"
+}, {
+  "name" : "Morgan Le Fay",
+  "clues" : [ "I once served as the leader of the 6th‑century cult known as the Darkholders, attempting to bind Chthon to Wundagore Mountain.", "I was trained not only by Merlin but also by the witch Baba Yaga, who once called me her second mother.", "I exploited the Scarlet Witch’s reality‑warping powers to turn the modern world into a medieval kingdom under my rule.", "I have repeatedly clashed with the Avengers, even turning them into my personal guard called the Queen’s Vengeance.", "I am the ancient half‑faerie sorceress, half‑sister to King Arthur, and a perennial enemy of Camelot." ],
+  "fact" : "Ancient and immensely powerful sorceress Morgan Le Fay is the half-faerie daughter of Igraine and half-sister of King Arthur."
+}, {
+  "name" : "Blaine Colt",
+  "clues" : [ "I once rode into Mojave City and was appointed sheriff under an alias.", "I was wounded and my horse Steel carried me to the Quaker town of God's Acre.", "I learned to shoot from my brother Slim before his death.", "I took my father's guns and avenged his murder by killing the sheriff.", "I am best known as the legendary outlaw of the Old West." ],
+  "fact" : "Occupation: Gunslinger"
+}, {
+  "name" : "Brian Braddock",
+  "clues" : [ "I bear a tiny scar on my upper lip and chin, a subtle mark few notice.", "I was a founding member of the mutant team that combined British magic and X‑Man abilities.", "I am half Otherworlder and half human, chosen by a wizard and his lady to wield a mystical amulet.", "I serve as the United Kingdom’s greatest defender, known by the title that bears my nation’s name.", "I am most famous as the superhero who carries the shield and mantle of Captain Britain." ],
+  "fact" : "Bestowed the Amulet of Right to become Captain Britain of Earth-616 by Merlyn and Roma."
+}, {
+  "name" : "Daisy Johnson",
+  "clues" : [ "I was born in Hunan Province to a mother with extreme longevity due to Inhuman ancestry.", "I grew up in foster homes and later adopted the hacker name Skye while exposing superhuman secrets.", "I was once controlled by Hydra under the Hive’s influence before breaking free.", "I lead S.H.I.E.L.D.’s field operations from a lighthouse after becoming its acting director.", "I am known as Quake, the Inhuman who can generate powerful seismic vibrations." ],
+  "fact" : "Origin: Human orphan with Inhuman lineage who joined S.H.I.E.L.D exposed to Terrigenesis"
+}, {
+  "name" : "Douglas Powell",
+  "clues" : [ "I once served as a bodyguard for the Ku Klux Klan's Grand Wizard, a fact that haunted my later career.", "I tried to seduce Silver Sable with macho bravado, but my advances were always rebuffed.", "My sister Sam joined Silver Sable International as a PR specialist, and her crush on Battlestar drove me crazy.", "I was known for shouting, \"Roll out the welcome mat, kiddies! The Wild Pack is here!\" during missions.", "I am a Southern‑born mercenary who fought alongside Silver Sable’s elite Wild Pack." ],
+  "fact" : "Douglas Powell had a controversial past that made his later employment difficult."
+}, {
+  "name" : "Kaine Parker",
+  "clues" : [ "I was the first imperfect clone created by a notorious scientist, bearing severe deformities and scarred skin.", "I once served as the host for a spider‑totem known as the Other, granting me six red eyes and barbed flesh.", "I sacrificed my life to stop a ritual aiming to resurrect a famed hunter, only to be resurrected by that same spider‑totem.", "I later settled in Houston, mentoring a young telepath while adopting the Scarlet Spider mantle.", "I am the scarred, solitary clone who became the Scarlet Spider, known for his red eyes and redemption arc." ],
+  "fact" : "Kaine is the surly and solitary first clone of Spider-Man, who heeds the sense of responsibility he inherited from his genetic template to become the Scarlet Spider."
+}, {
+  "name" : "Michael Berengetti",
+  "clues" : [ "I hide a missing lower tooth with a false one, a detail few notice.", "I insist people call the city \"Las Vegas,\" correcting anyone who says \"Vegas.\"", "I hired the Hulk’s Mr. Fixit persona as my casino’s enforcer and gave him the name Joe.", "I was known as the biggest guy in town, a respected businessman admired by rivals.", "I owned the Coliseum Casino in Las Vegas, a landmark of style and power." ],
+  "fact" : "Michael Berengetti was the owner of the Coliseum Casino in Las Vegas and one of the most powerful men in the city, reputed for his integrity, courage and style."
+}, {
+  "name" : "Tick Tock",
+  "clues" : [ "I originally wanted to work in animation before becoming a criminal aide.", "I served as the assistant to a demented escape artist who hunted superhumans in San Francisco.", "I joined a group of California villains who pretended to protect the innocent under a vigilante’s direction.", "I was incinerated by the aspiring kingpin of Los Angeles after a failed mission involving an Ultron head.", "I am best known as a professional criminal timekeeper who can glimpse the next sixty seconds." ],
+  "fact" : "Ticktock was a mutant with the unique ability to foresee multiple possible futures within the next 60 seconds, making him a valuable asset in various criminal endeavors."
+}, {
+  "name" : "Attuma",
+  "clues" : [ "I kept a clot of my mother's blood from her heart after she died in battle.", "I led my fellow Skarka in an uprising that slaughtered Rorak's minions while he fled.", "I once fought alongside Namor and Lady Dorma on a mission to recover the Unforgotten Stone.", "I am a blue‑skinned, gilled Atlantean warlord who seeks to conquer Atlantis by force.", "I famously shouted, “Death to Sub‑Mariner!! Only I will wear the crown of Atlantis!!”" ],
+  "fact" : "The barbarian warlord known as Attuma was part of a sect of Homo mermanus, part of the Skarka Tribe that was exiled from the city of Atlantis some time ago, likely over their opposition of the royal ruling class."
+}, {
+  "name" : "Hope Summers",
+  "clues" : [ "I was once the living host of the Phoenix Force before it left me.", "I was rescued as an infant by my adoptive father after Purifiers massacred my hometown.", "I led the team known as The Five, using my power to resurrect fallen mutants.", "My birth caused Cerebra to explode with a telepathic shockwave.", "I reversed the effects of M-Day, allowing new mutants to be born again." ],
+  "fact" : "Hope was the first mutant born after M-Day."
+}, {
+  "name" : "Jeffrey Mace",
+  "clues" : [ "I was classified 4-F in the draft because I had flat and/or webbed feet.", "I secretly created the costumed identity of the Patriot while working as a reporter for the Daily Bugle.", "I married Betsy Ross, making Thaddeus Ross my nephew‑by‑marriage.", "I took up the mantle of Captain America after the original fell, carrying on his name.", "I am best known as the man who became Captain America." ],
+  "fact" : "CurrentAlias: Captain America"
+}, {
+  "name" : "Jessica Drew",
+  "clues" : [ "I was extensively educated by the High Evolutionary while in stasis before ever attending a regular school.", "I was coerced by Hydra to serve as one of their operatives before turning against them.", "After being killed, I briefly lost my spider‑based powers before seeking a way to regain them.", "A Skrull queen once stole my identity, infiltrating the Avengers under my face.", "I am the superhero known for venom blasts, pheromone clouds, and the codename Spider‑Woman." ],
+  "fact" : "Jessica Drew has acquired bizarre powers as a consequence of her enigmatic life story that led her to become the dark angel vigilante and private investigator known as Spider-Woman."
+}, {
+  "name" : "Odin Borson",
+  "clues" : [ "I once served as an advisor to the Agents of Wakanda.", "I sacrificed myself to grant Thor the full Odinforce, only to resurrect later.", "I was slain by the fire demon Surtur, ending my reign temporarily.", "I am missing one eye, a hallmark of my appearance among the gods.", "I am the All‑Father, king of Asgard and father of Thor." ],
+  "fact" : "I am Odin Borson, who built the world from corpse-meat."
+}, {
+  "name" : "Cain Marko",
+  "clues" : [ "I was once the host of the Enigma Force before losing that role.", "I once served as a member of the X-Men's Alaska Team.", "My stepbrother is the founder of the X-Men, whose telepathy once unintentionally reached me.", "I gained my unstoppable power after finding the Crimson Gem of Cyttorak in a temple.", "I am famously known as the unstoppable Juggernaut." ],
+  "fact" : "Cain Marko, better known as Juggernaut, is a long time enemy and sometimes ally of the X-Men."
+}, {
+  "name" : "Frank Castle",
+  "clues" : [ "I have a missing pinkie finger on my left hand.", "I once used the alias Ell Tee while operating in the shadows.", "I served as a U.S. Marine officer before becoming a vigilante.", "I was born in Brooklyn and my family was brutally murdered in a park.", "I am known for waging a one‑man war against crime as the Punisher." ],
+  "fact" : "CurrentAlias: Punisher"
+}, {
+  "name" : "Harlan Krueger",
+  "clues" : [ "I bear a two‑inch vertical scar across my left eye and a triangle scar on the right side of my mouth.", "I have a daughter named Christine Sante, though I keep my personal life hidden.", "I imprison women in my dungeon, claiming I protect them, yet five of them starved to death.", "I call myself the Hangman, a psychopathic vigilante who judges criminals beyond the law.", "I swing a noose over those I deem above society, delivering my twisted version of justice." ],
+  "fact" : "Occupation: Vigilante and assassin; former soldier"
+} ]

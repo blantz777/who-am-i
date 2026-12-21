@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who Am I?</title>
+  <!-- Spock's typefaces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+<div class="header">
+  <div class="header-icon">🕵️</div>
+  <div>
+    <div class="header-title">Who Am I?</div>
+    <div class="header-sub">Guess the character from the clues</div>
+  </div>
+</div>
+
+<div class="body">
+  <div id="error-box" class="error-box hidden"></div>
+
+  <!-- ── Choosing a round ── -->
+  <div id="panel-form">
+    <h1 class="question">Pick a world</h1>
+    <p class="lead">
+      Each character gives five clues, the hardest first. Guess after any clue: the fewer you
+      need, the more points you get.
+    </p>
+    <div class="choices" id="topics"></div>
+
+    <div class="field-label">How hard?</div>
+    <div class="choices" id="levels"></div>
+    <div class="hint" id="level-hint"></div>
+
+    <div class="btn-row">
+      <button type="button" class="btn" id="btn-make">Start the round</button>
+    </div>
+  </div>
+
+  <!-- ── A round ── -->
+  <div id="panel-round" class="hidden">
+    <h1 class="question" id="round-title"></h1>
+    <div class="hint" id="status"></div>
+    <div id="done" class="done hidden" role="status">
+      <span class="done-emoji" id="done-emoji"></span>
+      <div class="done-text">
+        <div class="done-title" id="done-title"></div>
+        <div class="done-sub" id="done-sub"></div>
+      </div>
+      <button type="button" class="btn" id="btn-again">Another round</button>
+    </div>
+    <ol class="items" id="items"></ol>
+    <div class="key" id="key"></div>
+    <div class="action-row">
+      <button type="button" class="btn" id="btn-new">New round</button>
+      <button type="button" class="btn-outline" id="btn-print">Print</button>
+      <button type="button" class="btn-outline" id="btn-answers">Show answers</button>
+      <button type="button" class="btn-outline" id="btn-change">Change topic</button>
+    </div>
+  </div>
+
+</div><!-- /.body -->
+
+<!-- Paper falling over the page after a very good round -->
+<div id="confetti" class="confetti" aria-hidden="true"></div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

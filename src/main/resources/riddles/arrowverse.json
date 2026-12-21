@@ -1,0 +1,397 @@
+[ {
+  "name" : "Oliver Queen",
+  "clues" : [ "I once served as the honorary member of the League and briefly led the Solntsevskaya Bratva under the alias Kapot.", "I was forced to claim responsibility for a murder to confront Ra's al Ghul and later refused to become his successor.", "I survived a lethal duel with Ra's al Ghul, saved my half‑sister Thea, and adopted the identity Al Sah‑him for a time.", "After retiring to Ivy Town, I returned to Star City, took up the name Green Arrow, and later became its mayor.", "I am the archer vigilante known for protecting Star City as the Green Arrow." ],
+  "fact" : "Oliver Jonas \"Ollie\" Queen (May 16, 1985 – December 10, 2019; December 10, 2019 – the dawn of time; briefly resurrected 2023 and 2049) was a billionaire and former playboy, turned archer superhero of Star City, and the leader of Team Arrow, who later died as savior of the multiverse."
+}, {
+  "name" : "Barry Allen",
+  "clues" : [ "I was resurrected on the same day I was born, March 14th.", "I once became the mythical armored speedster known as Savitar.", "I voluntarily entered the Speed Force and stayed there for years to protect reality.", "I lead a secret team of scientists and heroes while serving as director of the police forensic division.", "I am the scarlet speedster famously called the Fastest Man Alive." ],
+  "fact" : "Bartholomew Henry \"Barry\" Allen (March 14, 1989 - March 14, 2023; resurrected March 14, 2023) is a scientist in the Criminal and Forensic Science Division of the Central City Police Department."
+}, {
+  "name" : "Sara Lance",
+  "clues" : [ "I am a Human‑Kriblix hybrid clone, a unique biology among my peers.", "I was resurrected in a clone body after dying in 2014 and again in 2021.", "I served five years training with the League of Assassins before leaving to protect my sister.", "I captained the time‑traveling ship Waverider and led the team known as the Legends.", "Most fans know me as the White Canary, the former leader of the Legends." ],
+  "fact" : "Sara Lance (December 25, 1987 – October 8, 2014; October 21, 2015 - 2021; resurrected in a clone body 2021) is the daughter of Quentin and Dinah Lance, the younger sister of the late Earth-1 Laurel Lance, the wife of Ava Sharpe, and the future mother of her daughter."
+}, {
+  "name" : "Lena Luthor",
+  "clues" : [ "I was adopted when I was four, after my mother drowned, and I blamed myself for her death.", "I secretly experimented with the medicinal properties of Harun‑El, aided by Eve Teschmacher before her betrayal.", "I renamed my family's company to L‑Corp to atone for my half‑brother’s crimes.", "I am best friends with Kara Danvers, unaware she is Supergirl for a time.", "I am the half‑sister of Lex and a billionaire CEO who fights alongside the Superfriends." ],
+  "fact" : "Lena Kieran Luthor (born October 24, 1993) is a billionaire businesswoman, philanthropist, and the former owner of CatCo Worldwide Media."
+}, {
+  "name" : "Kara Danvers",
+  "clues" : [ "I spent twenty‑four years suspended in the Phantom Zone, never aging before escaping to Earth.", "I was revealed as the Paragon of Hope during the Anti‑Monitor Crisis, one of the few survivors of Earth‑38.", "I rose to become editor‑in‑chief of CatCo Worldwide Media after resigning my day job as a reporter.", "I am the cousin of the Man of Steel, sharing Kryptonian heritage and a lifelong bond with him.", "I am the Kryptonian heroine known as the Girl of Steel protecting National City." ],
+  "fact" : "Kara Danvers (born 1966 as Kara Zor-El) is the daughter of Zor-El and Alura."
+}, {
+  "name" : "Eobard Thawne",
+  "clues" : [ "My ancestor Eddie was a 20th‑century police officer.", "I taught physics in the twenty‑second century before becoming a time criminal.", "I gained meta‑human speed powers originating from the twenty‑second century.", "I am the Reverse‑Flash, the archenemy of Barry Allen.", "I wanted to be hailed as a hero, but the Flash beat me, fueling my lifelong vendetta." ],
+  "fact" : "Professor Eobard Thawne (c. 2151- 2022), also known as the Reverse-Flash, was a meta-human speedster from the twenty-second century, a time criminal, descendant of Eddie Thawne, and the archenemy of Barry Allen/The Flash."
+}, {
+  "name" : "Ray Palmer",
+  "clues" : [ "I was briefly known as Colonel Cold after my exosuit was destroyed in Feudal Japan.", "I was knighted by Queen Guinevere as Defender of Camelot in the year 507.", "I once shrank to miniature size after an exosuit test explosion, presumed dead for six months.", "I founded a tech firm that later became known for the A.T.O.M. exosuit.", "I am the superhero called The Atom who fights alongside the Legends." ],
+  "fact" : "Dr. Raymond \"Ray\" Palmer (born 1980), is a businessman and the former CEO of Palmer Technologies, previously known as Queen Consolidated."
+}, {
+  "name" : "Caitlin Snow",
+  "clues" : [ "I learned my latent meta‑human abilities stemmed from my father’s experimental ALS treatment when I was ten.", "I once lost control, letting my anger turn me into the ice‑wielding Killer Frost.", "I died from a seizure, was revived by my own regenerative powers, and emerged altered.", "I left Team Flash to find myself, then returned months later, still battling my Frost side.", "I work as a bio‑engineer at S.T.A.R. Labs and fight alongside Team Flash." ],
+  "fact" : "Dr. Caitlin \"Cait\" Snow M.D. (February 1989 - 2022; resurrected late 2023) is a bio-engineer at S.T.A.R. Labs, a former scientist at Mercury Labs, and a member of Team Flash."
+}, {
+  "name" : "Nate Heywood",
+  "clues" : [ "I once deduced an aberration reality where Nazis nuked New York in 1942.", "I was resurrected after sacrificing myself to destroy a demon and saved my teammate.", "I run the magic department at the Time Bureau after leaving the Waverider.", "I can transform my skin into steel thanks to a biomolecular enhancer created by Thawne.", "I am the superhero known as Steel, the Man of Steel on the Legends team." ],
+  "fact" : "Dr. Nathaniel \"Nate\" Heywood (died c. Summer 2019; resurrected) is a historian, specializing in deductive historical reconstruction (self-described, simply as \"a time detective\")."
+}, {
+  "name" : "Malcolm Merlyn",
+  "clues" : [ "I was originally born as Arthur King before adopting my later identity.", "I trained in Nanda Parbat under the League of Assassins and took the name Al Sa‑her, meaning \"The Magician\".", "I orchestrated \"the Undertaking\" by sabotaging the Queen's Gambit, causing Robert Queen's death.", "I later became the new Ra's al Ghul after Oliver gave me the Demon's Head ring.", "I am best known as the Dark Archer, Oliver Queen's arch‑rival." ],
+  "fact" : "Malcolm Merlyn (born Arthur King; October 13, unknown year - May 17, 2017) was the widower of the late Rebecca Merlyn and the father of Saracon, Tommy Merlyn, and Thea Queen."
+}, {
+  "name" : "Dinah Drake",
+  "clues" : [ "I worked undercover for the Central City Police Department until my partner Vincent Sobel was murdered.", "I gained a sonic scream after the S.T.A.R. Labs particle accelerator explosion turned me meta‑human.", "I was appointed captain of the Star City Police Department after my predecessor was arrested for colluding with Diaz.", "I retired to Metropolis, opened a bar, and lived a normal life until the year 2040 pulled me into a new future.", "I am the hero known as Black Canary, wielding a supersonic scream." ],
+  "fact" : "Dinah Drake, formerly known undercover as Tina Boland, is a meta-human superheroine."
+}, {
+  "name" : "Laurel Lance",
+  "clues" : [ "I was trained by a former champion boxer and later by a member of the League of Assassins.", "I served as an assistant district attorney before taking up vigilantism.", "I was the older sister who always let my sibling win our childhood tree‑climbing races.", "I was fatally stabbed by Damien Darhk during his prison escape.", "I am best known as the Black Canary." ],
+  "fact" : "Dinah Laurel Lance (November 15, 1985 – April 6, 2016), known simply as Laurel Lance, was a citizen of Star City and one of its most beloved public servants."
+}, {
+  "name" : "John Constantine",
+  "clues" : [ "I am a descendant of Konstentyn, an ancestor mentioned only in the deepest lore.", "I once led the Newcastle Crew before being recruited by the Legends.", "I briefly operated under the alias Lee Drygas while hunting a hunger demon.", "I sold my soul to a demon using my token, becoming damned again.", "I am an exorcist, demonologist, and warlock known as the master of the dark arts." ],
+  "fact" : "John Constantine (May 10, 1982 - 1925; resurrected 1925), nicknamed El Diablo by the gangsters of Mexico City, is an exorcist, demonologist, and warlock, self-styled as \"master of the dark arts\"."
+}, {
+  "name" : "Kate Kane",
+  "clues" : [ "I was revealed as the Paragon of Courage during the Anti-Monitor Crisis.", "I was brainwashed into believing I was Circe Sionis, Roman Sionis's daughter.", "I survived a plane crash that left me with severe burns and a damaged larynx.", "I am a wealthy former acting owner of Wayne Enterprises and founder of Gotham Pride Real Estate.", "I fight crime in Gotham under a bat‑themed vigilante mantle." ],
+  "fact" : "Katherine \"Kate\" Kane (born January 26, 1990) is a wealthy individual and former aspiring-businesswoman, having become the acting owner of Wayne Enterprises, the founder and CEO of Gotham Pride Real Estate firm, and the owner and proprietor of the bar known as The Hold Up, before handing all of the aforementioned titles over to her successor, Ryan Wilder."
+}, {
+  "name" : "John Diggle",
+  "clues" : [ "My step‑father is Roy Stewart, a former Star City police chief.", "I once operated under the code‑name Freelancer within the Suicide Squad.", "I was given the armored suit and title Spartan by Felicity Smoak.", "I briefly took up the Green Arrow mantle when Oliver stepped back.", "I am best known as Oliver Queen’s loyal partner and the backbone of Team Arrow." ],
+  "fact" : "John Thomas \"Dig\" Diggle, Sr. (born c. 1977) is a former high-ranking agent of A.R.G.U.S., a former bodyguard, a master sergeant in the United States Army and a founding member of Team Arrow."
+}, {
+  "name" : "Harry Wells",
+  "clues" : [ "I solved Albert Einstein's riddle when I was ten.", "I overused the Thinking Cap so much my intelligence dropped to barely speaking.", "I was forced to act as a mole for the speedster Zoom before turning against him.", "I founded S.T.A.R. Labs on Earth-2, establishing its scientific prominence.", "I joined Team Flash and became Barry Allen’s close friend and mentor." ],
+  "fact" : "Dr. Harrison \"Harry\" Wells (died October 15, 2019), was the founder of S.T.A.R. Labs on Earth-2, the widower of a late unnamed woman, the father of the late Jesse Wells, a former member of the Team Flash and a close friend of Barry Allen, Caitlin Snow and Cisco Ramon."
+}, {
+  "name" : "Cisco Ramon",
+  "clues" : [ "I was once the prison guard for our makeshift prison at S.T.A.R. Labs.", "I invented a meta‑human cure to try to live a normal life with Kamilla.", "I traveled Earth‑Prime, gathering information and left Team Flash temporarily.", "I built a suit that replicated my former powers and later earned the nickname Mecha‑Vibe.", "I am the best friend of the fastest man alive and the comic relief of Team Flash." ],
+  "fact" : "Francisco Baracus \"Cisco\" Ramon (born c. 1991), nicknamed Vibe by Barry Allen, and Mecha Vibe by Philippe (Earth-1), is a former meta-human and former mechanical engineering genius at S.T.A.R. Labs, also formerly serving as the prison guard to their makeshift prison."
+}, {
+  "name" : "Hunter Zolomon",
+  "clues" : [ "I witnessed my father murder my mother when I was a child, a trauma that shaped my darkness.", "I was a convicted serial killer before gaining superhuman speed from a dark‑matter‑filled electroshock therapy.", "I stole the identity of Jay Garrick, posing as the Crimson Comet to give false hope to the world.", "I was eventually reduced to a decayed spectre‑like form known as the Black Flash, bound to the Speed Force.", "I am best known as the supervillain Zoom, the speed‑demon who tried to become the sole speedster in the multiverse." ],
+  "fact" : "Hunter Zolomon (died May 23, 2017) was a meta-human speedster from Earth-2."
+}, {
+  "name" : "Lex Luthor",
+  "clues" : [ "I once adopted the pseudonym of a Victorian author to conceal my activities.", "I taught my half‑sister chess, slipping secret notes inside the pieces during our games.", "I served as United States Secretary of Alien Affairs before becoming a prisoner of the Phantom Zone.", "I used the Book of Destiny to rewrite reality and replace another hero as the Paragon of Truth.", "I am the arch‑enemy of the Man of Steel, constantly trying to prove humanity can stand without him." ],
+  "fact" : "Alexander Joseph \"Lex\" Luthor (after 1983– June 2019; resurrected June 2019) is a billionaire industrialist, inventor and scientist, as well as one of the most intelligent people in the world."
+}, {
+  "name" : "Damien Darhk",
+  "clues" : [ "I once served as a temporary vessel for the time demon Mallus.", "I founded and led a radical version of the League called H.I.V.E., using a Lazarus Pit.", "I stole the Khushu Idol, granting me near‑unstoppable powers.", "I orchestrated a nuclear attack that destroyed Havenrock and threatened Star City.", "I am best known as the archenemy of the White Canary." ],
+  "fact" : "Damien Darhk (c. 1759– May 25, 2016; 1895–1992; 1874–2020), also known as Kenneth Bender, was the father of Nora Darhk, a former member of the League of Assassins, the ex-best friend/nemesis of the late \"Ra's al Ghul\", as well as a former \"Heir to the Demon\" and the archenemy of Sara Lance/White Canary."
+}, {
+  "name" : "Clark Kent",
+  "clues" : [ "I discovered my maternal half‑brother was masquerading as Morgan Edge, using the Eradicator to transfer Kryptonian consciousness to Smallville citizens.", "I served as the assistant coach at Smallville High School while raising my children after moving back to my hometown.", "I worked as a reporter for the Daily Planet in Metropolis before being fired when the paper was bought by Morgan Edge.", "I am a Kryptonian, the last child of Krypton, sent to Earth as an infant before its destruction.", "I am the world‑famous superhero known as Superman, the Man of Steel." ],
+  "fact" : "Clark Joseph Kent (born Kal-El) (February 29, 1986 - June 22, 2024; resurrected June 30, 2024 - July 12th 2056) is the son of the late Jor-El and the late Lara Lor-Van, the husband of Lois Lane, the father of Jordan Kent and Jonathan Kent, and the last child on Krypton before its destruction."
+}, {
+  "name" : "Frost",
+  "clues" : [ "I was born from my father's cryogenic experiments that split my mind.", "I once bore a nickname referencing my icy powers, reflecting my anger and insecurity.", "DeVoe's mental block suppressed me until I shattered it and returned.", "After gaining my own body, I accepted a life sentence in prison before being released on bail.", "I now fight alongside Team Flash, wielding cryokinetic abilities to shield the city." ],
+  "fact" : "Frost (c. 1999 - May 4, 2022) formerly known as Killer Frost and originally labeled Khione after the Greek goddess of snow, was Caitlin Snow's alternate personality, until she obtained a body of her own."
+}, {
+  "name" : "Ricardo Diaz",
+  "clues" : [ "I named my alter ego after the burns on my forearms from a childhood tormentor.", "I once led the Quadrant after eliminating two of its members.", "I injected a serum at the CDC that granted me enhanced strength.", "I was imprisoned in Slabside as Inmate 0713, the cell once occupied by Oliver Queen.", "I am the ruthless drug kingpin known as the Dragon who tried to take over Star City." ],
+  "fact" : "Ricardo Diaz (before 1986 – March 4, 2019), also known as the Dragon, was a ruthless drug kingpin and criminal mastermind."
+}, {
+  "name" : "Ryan Wilder",
+  "clues" : [ "I discovered the Batsuit amid a crashed plane wreckage after Kate Kane vanished.", "I once served time in Blackgate Penitentiary before becoming a vigilante.", "I was appointed acting CEO of Wayne Enterprises following Kate's departure.", "I am the second person to take up the Batwoman mantle, often called Batwoman 2.0.", "I am widely recognized as the Gotham hero known as Batwoman." ],
+  "fact" : "Ryan Wilder is known as Batwoman."
+}, {
+  "name" : "Thea Queen",
+  "clues" : [ "I was drugged by my father to assassinate Sara Lance, a plot that revealed my brother’s secret vigilante life.", "I spent five months on the run with my father, training in combat before returning to Star City.", "I once took over Verdant, the nightclub my brother owned, after the Undertaking.", "I served as chief of staff to the mayor of Star City, who happened to be my brother.", "I fight alongside Team Arrow under the codename Speedy." ],
+  "fact" : "Thea Dearden Queen (born January 21, 1995), also known as Mia during her time in Corto Maltese, is the daughter of the late Malcolm Merlyn and Moira Queen, the legal daughter of the late Robert Queen (though treated unquestionably as his daughter throughout his life), the younger maternal half-sister of the late Oliver Queen, the younger paternal half-sister of Tommy Merlyn and Saracon, the legal"
+}, {
+  "name" : "Alex Danvers",
+  "clues" : [ "I once slipped a wish paper into a temple crack in Nagano after a village girl taught me a pinky‑swear rhyme.", "I was recruited by Hank Henshaw, not knowing he was actually J'onn J'onzz, to join the D.E.O. against alien threats.", "I erased my own memories of my sister's secret identity, only to regain them while battling Red Daughter.", "I became the new director of the D.E.O. after J'onn left, leading the agency against the Children of Liberty and the Elite.", "I am the steadfast guardian and adoptive sister of Supergirl, known for directing the D.E.O. and fighting extraterrestrial threats." ],
+  "fact" : "Alexandra \"Alex\" Danvers, M.D. (born 1989) is a bio-engineer and former director of the D.E.O.."
+}, {
+  "name" : "Martin Stein",
+  "clues" : [ "I was abducted as a newborn by time‑travelers Rip Hunter and Mick Rory to protect me from an assassin called the Pilgrim.", "I taught physics at the University of Chicago before the particle accelerator accident turned me into a meta‑human.", "I fused with Ronnie Raymond, and later with Jefferson Jackson, to become the superhero known as Firestorm.", "I was a founding member of the Legends, recruited by Rip Hunter for time‑travel missions.", "I am best known as the “Firestorm professor,” the half of the hero who provides the scientific mind." ],
+  "fact" : "Professor Martin \"Marty\" Stein (March 16, 1950 - November 28, 2017) was a Jewish physicist who was known for leading the F.I.R.E.S.T.O.R.M. project."
+}, {
+  "name" : "Wally West",
+  "clues" : [ "I was once a champion drag‑racer using the alias “Taillights”.", "I was trapped in the Speed Force after being tricked by Savitar’s hallucinations.", "I joined Rip Hunter’s Legends after training in a Chinese monastery.", "I took over as the Flash of Earth‑1 when Barry entered the Speed Force.", "I am the teenage speedster known as Kid Flash." ],
+  "fact" : "Wallace F. \"Wally\" West (born 1995) is the son of Joe West and the late Francine West, and the younger brother of Iris West-Allen."
+}, {
+  "name" : "J'onn J'onzz",
+  "clues" : [ "I discovered that my father survived three centuries of imprisonment before his death.", "I once posed as Director Hank Henshaw to reform the D.E.O. after being rescued.", "I operate a private detective agency under the anglicised name John Jones.", "I am a Green Martian who can shape‑shift and am vulnerable to fire.", "I am best known as the Martian Manhunter." ],
+  "fact" : "J'onn J'onzz (born between 1425 and 1640), commonly referred to as the Martian Manhunter, is one of the last Green Martians."
+}, {
+  "name" : "Slade Wilson",
+  "clues" : [ "I was the hidden force behind the Church of Blood, recruiting soldiers for my army.", "I taught Oliver Queen most of his combat skills on the island.", "I was injected with experimental Mirakuru serum after a near-fatal accident.", "I lost my right eye when Oliver pierced it with an arrow.", "I am the mercenary Deathstroke, Oliver's greatest enemy." ],
+  "fact" : "Slade Joseph Wilson (born c. 1968), also known as Deathstroke and the Terminator, is a former member of an elite division of the Australian Secret Intelligence Service, the secret mastermind behind the Church of Blood, which he used to recruit individuals for his army, and the mentor-turned-enemy and later again ally of Oliver Queen."
+}, {
+  "name" : "Nora West-Allen",
+  "clues" : [ "I once worked with Eobard Thawne while pretending to be a villainous speedster under the alias Jenni Ognats.", "I led the Young Rogues briefly before returning to my secret vigilante role.", "I traveled to 2049, fought Godspeed, and broke my family’s number one rule by chasing him through time.", "I am a meta‑human speedster who can time travel and sometimes operate as a reporter.", "I am known as the daughter of Barry and Iris who fights alongside Team Flash as XS." ],
+  "fact" : "Nora West-Allen (born late 2023), nicknamed XS by Iris West-Allen, is a meta-human speedster and a time traveler."
+}, {
+  "name" : "Mary Hamilton",
+  "clues" : [ "I was infected by a plant‑based villain’s vines, granting me meta‑human abilities.", "I secretly financed and operated an illegal clinic in Gotham’s poorest neighborhoods.", "I am the stepsister of the original Batwoman and later joined her vigilante team.", "After my mother’s death I inherited a downtown bar called The Hold Up.", "I eventually became the second Poison Ivy, known for my plant‑based powers." ],
+  "fact" : "Dr. Mary Hamilton (born May 17, 1995) is medical student graduate of Gotham University and influencer-in-the-making who secretly runs an illegal clinic to help Gotham's impoverished communities."
+}, {
+  "name" : "Samantha Arias",
+  "clues" : [ "I was the leader of the genetically engineered Kryptonian Worldkillers created by the Children of Juru.", "I served as acting CEO of L‑Corp before becoming its CFO while still partially acting as CEO.", "I raised my daughter Ruby alone after being expelled from my adoptive mother's farm.", "I was an alien Worldkiller known as Reign, the strongest adversary Supergirl faced.", "I am the single mother who now runs L‑Corp’s Metropolis division." ],
+  "fact" : "Samantha \"Sam\" Arias (born 1979) is a former Kryptonian Worldkiller known as Reign, who was sent to Earth prior to Krypton's destruction."
+}, {
+  "name" : "Jefferson Pierce",
+  "clues" : [ "I was once called the Neon Negro by the man who killed my father.", "I once served as an Olympic athlete before becoming a teacher.", "I lead a secret team while publicly serving as principal of Garfield High.", "I can absorb and redirect electricity without touching a source.", "I fight crime in Freeland as the vigilante known as Black Lightning." ],
+  "fact" : "Jefferson \"Jeff\" Pierce (born September 12, 1974) is the principal of Garfield High School and a very well-respected and influential figure in the community of Freeland, thus leading to him being nicknamed \"Black Jesus\"."
+}, {
+  "name" : "Zari Tarazi",
+  "clues" : [ "I once argued with my brother over who should wield the Air Totem, prompting Tomaz to forge a duplicate for me.", "I was temporarily possessed by an alternate version of myself after the creation of Loomworld, splitting my life thread.", "I rose to fame as 'Dragon Girl' after taming the dragon Wickstable at Heyworld, becoming a viral social media star.", "I joined the Legends after my brother used a time courier to teleport me aboard the Waverider.", "I am known as the socialite time traveler who wielded the Air Totem and fought with the Legends." ],
+  "fact" : "Zari Tarazi (born c. 2009/2010), is a socialite, time traveler, and former member of the Legends."
+}, {
+  "name" : "Quentin Lance",
+  "clues" : [ "I was once called \"Detective\" as a codename while working with Team Arrow.", "I reluctantly accepted the nickname Hoss from Rene during my time in law enforcement.", "I was forced to work for Damien Darhk under threat to my daughter Laurel’s life.", "I served as Deputy Mayor before eventually becoming the mayor of Star City.", "I am best known as the mayor of Star City and former police captain." ],
+  "fact" : "Quentin Larry Lance (born June 15, 1960) is the mayor of Star City."
+}, {
+  "name" : "Iris West-Allen",
+  "clues" : [ "I was the one who finally ended Savitar by killing him, erasing his existence.", "During a battle with Melting Point I briefly gained superspeed and acted as the Flash.", "I operated as mission control under the codename “Eye in the Sky” while reporting for the Central City Citizen.", "I co‑lead Team Flash and run The Central City Citizen as its founder and editor‑in‑chief.", "I am Barry’s wife and his constant partner in fighting crime." ],
+  "fact" : "Iris Ann West-Allen (née West; born June 24, 1989) is the co-leader of Team Flash, a former journalist of Central City Picture News, a former waitress at CC Jitters, and the owner/editor-in-chief of The Central City Citizen."
+}, {
+  "name" : "Beth Kane",
+  "clues" : [ "I was rescued from drowning after a car accident and held captive by August Cartwright to be a companion for his son.", "I fell in love with my trainer Ocean on Coryana before our memories were altered by Enigma.", "I was nicknamed the Skin Pirate after stealing faces from corpses during my Gotham crusade.", "I became the arch‑enemy of my twin sister, taking over Arkham as its self‑proclaimed queen.", "I am best known as the criminal alias Alice, former leader of the Wonderland gang." ],
+  "fact" : "Elizabeth Marie \"Beth\" Kane (born January 26, 1990), known under the criminal alias Alice of Wonderland or simply Alice, is one of Gotham's most infamous criminals and the former leader of the Wonderland gang."
+}, {
+  "name" : "Ralph Dibny",
+  "clues" : [ "I was once labeled Subject Three by a meta‑human villain.", "I framed a murder suspect by planting fake evidence while I was a lead detective.", "I survived the particle accelerator explosion only after the Flashpoint altered reality.", "I work as a private investigator and secretly aid Team Flash.", "I am the hero who can stretch my body to extreme lengths, called the Elongated Man." ],
+  "fact" : "Ralph Dibny is a superhero vigilante known as Elongated Man, nicknamed by the news and designated Subject Three by Clifford DeVoe and Marlize DeVoe."
+}, {
+  "name" : "Roy Harper",
+  "clues" : [ "I was injected with Mirakuru, becoming a human weapon with superhuman strength, durability, and accelerated healing.", "I once masqueraded as the Arrow and staged my own death to protect my friends.", "I abandoned Team Arrow and adopted the alias Jason to start a new life away from Star City.", "I proposed to Thea after Oliver's funeral, promising never to leave her again.", "I fight alongside Oliver as the vigilante known as Arsenal." ],
+  "fact" : "Roy William Harper, Jr. (born July 13, 1991) is a street-savvy young man and reformed small-time criminal from the Glades."
+}, {
+  "name" : "Ava Sharpe",
+  "clues" : [ "I am the sole survivor among twelve genetically‑engineered Advanced Variant Automation clones.", "I once served as an assassin for the Sirens of Space‑Time under the codename Roundhouse.", "I became director of the Time Bureau after Grodd killed my predecessor, Wilbur Bennett.", "I married Sara Lance and later co‑captained the Legends aboard the Waverider.", "I am best known as a human clone who leads the Legends and is Sara Lance’s wife." ],
+  "fact" : "Ava Sharpe (manufactured 2213) is the twelfth genetically-engineered Advanced Variant Automation clone that Rip Hunter recruited to work for the Time Bureau."
+}, {
+  "name" : "Vandal Savage",
+  "clues" : [ "I was born Hath-Set and served as a priest under Ramesses II.", "I have killed the reincarnations of Khufu and Chay‑Ara 206 times to keep my powers.", "I assumed the alias Curtis Knox in 1958 and Sasha Mahnovski in 1975.", "I manipulated world leaders and conquered Earth by 2166, leaving billions dead.", "I am the immortal Egyptian who seeks to rule the world and endlessly hunts his enemies." ],
+  "fact" : "Vandal Savage (born Hath-Set; before 1700 B.C. – May, 2021), also known under the names Curtis Knox in 1958 and Sasha Mahnovski in 1975, was a former ancient Egyptian priest in the service of Ramesses II who became ambitious and desired power for himself."
+}, {
+  "name" : "Rene Ramirez",
+  "clues" : [ "I was dishonorably discharged from the Navy SEALs after taking violent measures against a prisoner.", "I once pulled the fire alarm at Star City High School as a prank.", "I was recruited into Team Arrow by Oliver Queen after he saw my vigilante efforts.", "I formed New Team Arrow with Dinah Drake and Curtis Holt after being kicked off the original team.", "I am better known by the nickname Wild Dog, a vigilante fighting crime in Star City." ],
+  "fact" : "Rene Ramirez, nicknamed Wild Dog by Felicity Smoak and Curtis Holt, is a vigilante operating in Star City and an alumnus of Star City High School."
+}, {
+  "name" : "Curtis Holt",
+  "clues" : [ "I lost my brother to pancreatic cancer, a loss that still haunts me.", "I earned a bronze medal as an Olympic decathlete before my tech career.", "I was nicknamed Mister Fair Play after my favorite wrestler, Terry Sloane.", "I retired from my vigilante persona, saying it no longer reflected who I am.", "I am best known for fighting crime under the name Mr. Terrific." ],
+  "fact" : "Curtis Holt is the husband of Nick Anastas, the ex-husband of Paul Holt, a bronze medal Olympic athlete and a former employee of Palmer Technologies who worked alongside then-CEO Felicity Smoak in the Design Innovations department."
+}, {
+  "name" : "Leonard Snart",
+  "clues" : [ "I was kidnapped from the hospital as a newborn by Sara Lance and Kendra Saunders to keep me safe from a future assassin.", "I joined the Legends after Rip Hunter recruited me and eventually grew to genuinely care about their mission.", "I sacrificed myself at the Vanishing Point to destroy the corrupt Time Masters and save my teammates.", "I earned my moniker from Cisco Ramon, though I prefer simply being called Cold.", "I am best known as the icy villain‑turned‑hero who wields a cold gun and goes by Captain Cold." ],
+  "fact" : "Leonard \"Lenny\" Snart (June 2, 1972 - the Vanishing Point), nicknamed Captain Cold by Cisco Ramon (or self-named as simply Cold), was a world-class thief from Central City."
+}, {
+  "name" : "Adrian Chase",
+  "clues" : [ "I studied the Hood’s skills for years after my father’s murder.", "I used shurikens made from Oliver’s discarded arrows to kill victims whose names formed anagrams of people on The List.", "I was labeled by the media as the Throwing Star Killer.", "I assumed the vigilante identity of Prometheus to torment Green Arrow.", "I was the former district attorney of Star City who turned out to be a serial killer." ],
+  "fact" : "Simon Morrison (April 21, 1986– May 17, 2017), known under the alias Adrian Chase, was the former district attorney of Star City on Earth-1 and a former close collaborator/friend of Oliver Queen as mayor, helping him in cleaning up the streets through the legal system."
+}, {
+  "name" : "Mar Novu",
+  "clues" : [ "I recruited Oliver Queen and other heroes to prepare for the looming multiversal apocalypse.", "I sent my herald, Harbinger, to gather forces on Earth‑38 against the shadow demons.", "I tested countless worlds, ultimately selecting Earth‑1 as the champion to face the crisis.", "I lost my wife Xneen and my entire universe before gaining cosmic powers.", "I am the cosmic being known throughout the multiverse as the Monitor." ],
+  "fact" : "Mar Novu (born before 7980 B.C. - December 10, 2019), better known as the Monitor, was the husband/widower of the late Xneen and a Maltusian time traveler who had acquired cosmic powers after losing his whole family and universe."
+}, {
+  "name" : "Rip Hunter",
+  "clues" : [ "I was raised in an orphanage where Mary Xavier became the mother I never had.", "I lost my wife Miranda and son Jonas to Vandal Savage, which drove me to hunt him across time.", "I gathered a ragtag group of 21st‑century heroes and villains, calling ourselves the Legends.", "I blew up a Waverider time drive, sacrificing myself to stall Mallus and give my team a chance.", "I am the famed time‑traveler who leads the Legends and battles threats to the timeline." ],
+  "fact" : "Michael (died 1992), known under the alias Rip Hunter, was a former Time Master from the 22nd century, the former leader of the Legends, a foster son of Mary Xavier, the widower of the late \"Miranda Coburn\", and the father of the late Jonas."
+}, {
+  "name" : "Jefferson Jackson",
+  "clues" : [ "I was drugged by Martin Stein so I would travel with Rip Hunter against my will.", "I served as the mechanic of the Waverider while acting as second‑in‑command of the Legends.", "After Martin’s death I left the team, married Alanna, and named my daughter Martina after him.", "I later took up the mantle of Captain Cold to help rescue Mick Rory’s children.", "I am best known as the former half of Firestorm, partnering with Martin Stein." ],
+  "fact" : "Jefferson \"Jax\" Jackson (born September 12, 1995) is a mechanic and a former member of the Legends."
+}, {
+  "name" : "Amaya Jiwe",
+  "clues" : [ "I was once called the Dread Pirate during a Caribbean mission.", "I wielded the Anansi Totem, letting me channel any animal’s abilities.", "I fell in love with Rex Tyler, whose death drove me to join the Legends.", "I am the grandmother of the present‑day Vixen, Mari.", "I am a former member of the Justice Society of America known as Vixen." ],
+  "fact" : "Amaya Jiwe is a former member of the Legends and the Justice Society of America known as Vixen."
+}, {
+  "name" : "Jonathan Kent",
+  "clues" : [ "I was the first freshman ever slated to start quarterback at my high school's varsity team.", "I once sold X‑Kryptonite to a classmate, pretending my powers were already appearing.", "I served as an intern for the Smallville Fire Department before becoming a vigilante.", "I am a human‑Kryptonian hybrid known to the media as Superboy.", "I am the biological son of the Man of Steel and a famous reporter." ],
+  "fact" : "Jonathan \"Jon\" Kent (born 2006) is the son of Clark Kent and Lois Lane, the twin brother of Jordan Kent, a student of Smallville High School and a former intern of the Smallville Fire Department."
+}, {
+  "name" : "Luke Fox",
+  "clues" : [ "I was shot by corrupt officer Russell Tavaroff and nearly died in the hospital.", "I discovered my father's hidden suit during a citywide blackout and decided to become a vigilante.", "I once handcuffed Kate Kane in Bruce's office, demanding personal details about Batman.", "I provide technical support and security for Batwoman and the Bat Team, often from behind the scenes.", "I fight crime in Gotham under the codename Batwing." ],
+  "fact" : "Lucas \"Luke\" Fox is a former employee of Wayne Enterprises, the son of the late Lucius Fox and an unnamed woman, and a former associate of Bruce Wayne."
+}, {
+  "name" : "Gary Green",
+  "clues" : [ "My severed nipple was cursed in Hell and later reattached, granting me dark magical abilities.", "I was manipulated by Neron into serving him, using my cursed nipple as leverage.", "I betrayed Neron and was officially welcomed into the Legends by Sara Lance.", "I became the apprentice of John Constantine after the Time Bureau shut down.", "I am best known as a former Time Bureau agent and a member of the Legends." ],
+  "fact" : "Gary Green (formerly designated Agent 1066) is a Necrian who is a former agent of the Time Bureau, a member of the Legends, the former assistant and the ex-lover/good friend of John Constantine, the ex-fiancé of Kayla, and the boyfriend of Gideon."
+}, {
+  "name" : "Mon-El",
+  "clues" : [ "I once oversaw a battle on Warworld where the gladiator Draaga was wounded by a sword to his right leg.", "I was imprisoned in stasis inside a Kryptonian escape pod that drifted through the Well of Stars for decades.", "I assumed the alias Michael 'Mike' Matthews after Kara gave me that false identity.", "I was cured of my lead allergy by L‑Corp in the 31st century, allowing me to return to the present.", "I am best known as the Daxamite hero who fights alongside Supergirl as a member of the Superfriends." ],
+  "fact" : "Mon-El is the former prince of Daxam, who crash-landed on Earth after escaping the ravaging of his home planet which was destroyed."
+}, {
+  "name" : "Savitar",
+  "clues" : [ "I was created as a discarded echo of myself, shunned for not being the original.", "I forged a mechanical suit and called myself after a Hindu deity of motion.", "I led a cult that worshipped my speed and called myself the Dark Lord.", "I trapped another speedster in the Speed Force to free myself.", "I am the self‑proclaimed God of Speed, the Future Flash." ],
+  "fact" : "Bartholomew Henry \"Barry\" Allen (March 14, 1989 - May 23, 2017) was a time remnant of the original Barry Allen from an erased potential future who became a powerful armored speedster known as Savitar."
+}, {
+  "name" : "Zari Tomaz",
+  "clues" : [ "I was the sibling who called my brother “Khaahar.”", "I fought against A.R.G.U.S. in 2042 alongside my brother before his death.", "I tricked the Legends into retrieving my brother’s totem from an A.R.G.U.S. black site.", "I later became a full‑time member of the Legends, using my hacking skills to breach the Waverider.", "I am the wielder of the Air Totem who eventually returned to the World between Worlds." ],
+  "fact" : "Zari Adrianna Tomaz (born c. 2009/2010 as Zari Adrianna Tarazi) also known as Z to her friends, Khaahar to her brother, and Zari 1.0 in the current timeline, is a computer hacker, time traveler, and former member of the Legends."
+}, {
+  "name" : "Nia Nal",
+  "clues" : [ "Only my father knew I would inherit the original Dreamer suit that once belonged to my mother.", "I am the Arrowverse’s first openly transgender superhero, breaking ground for representation.", "My lineage extends centuries forward, eventually giving rise to the Legion hero Nura.", "As a CatCo reporter, I earned Kara’s trust by sharing a latte after a bus mishap.", "I fight alongside Supergirl as Dreamer, battling the Children of Liberty." ],
+  "fact" : "Nia Nal (born c. 1997) is a Human-Naltorian hybrid, a reporter of CatCo Worldwide Media, and former political speechwriter."
+}, {
+  "name" : "Jacob Kane",
+  "clues" : [ "I taught my daughter Beth to play Bach’s “Cello Suite No. 1, Prelude,” calling it our song.", "I disbanded the Crows Security organization after discovering its deep corruption.", "I served as a colonel in the U.S. Army’s Special Forces, rising through USSOCOM.", "I lost my wife Gabi and my daughter Beth in a car crash caused by Batman and the Joker.", "I am the maternal uncle of Bruce Wayne." ],
+  "fact" : "Jacob Kane is Bruce Wayne's uncle."
+}, {
+  "name" : "Orlin Dwyer",
+  "clues" : [ "I was once employed part‑time at Szrek Chemicals before becoming a vigilante.", "I lost my powers after taking Team Flash’s meta‑human cure, which made me abandon my crusade.", "I was the uncle of Grace Gibbons, whose future self eventually killed me.", "I became the villain known as Cicada, targeting meta‑humans out of vengeance for my family’s loss.", "I am best known for shouting “Save my Grace” as my last words to the Flash." ],
+  "fact" : "Orlin Dwyer (died March 19, 2019; pre Crisis timeline), also known as Cicada, was a vigilante and mass murderer whose goal was to kill all meta-humans after various conflicts involving these beings tore apart his family."
+}, {
+  "name" : "Sophie Moore",
+  "clues" : [ "I once shattered the obstacle‑course record that Shawn Izadi had held for years.", "I served as the second‑in‑command at Crows Security, overseeing high‑stakes interrogations.", "I secretly dated my roommate Kate Kane while attending Point Rock Academy under a \"don't ask, don't tell\" policy.", "I joined the Bat Team after helping erase Ryan Wilder’s criminal record and learning his true identity.", "I am best known as a key member of the Bat Team, providing tech support and field assistance." ],
+  "fact" : "Sophie Moore (born c. 1991/1992) is the former second-in-command of Crows Security and a member of the Bat Team."
+}, {
+  "name" : "Clifford DeVoe",
+  "clues" : [ "I transferred my consciousness into multiple bus metas to siphon their powers.", "I used Ralph Dibny’s body to avoid the physical toll of my expanding intellect.", "I created a hoverchair that plugged into my brain to slow my degeneration.", "I orchestrated a bus of twelve meta‑humans to further my plan for the “Enlightenment.”", "I am known as The Thinker, the mastermind behind the Enlightenment plot against the Flash." ],
+  "fact" : "Professor Clifford DeVoe (May 8, 1975–May 22, 2018), nicknamed The Thinker by Cisco Ramon, was a former history professor at Central City University, and a criminal mastermind who was also an extremely knowledgeable enemy of Barry Allen/The Flash."
+}, {
+  "name" : "Eddie Thawne",
+  "clues" : [ "I learned I was the ancestor of the Reverse‑Flash and chose to sacrifice myself to erase his existence.", "I was once secretly a member of Team Flash while serving as a detective.", "I was nicknamed “Detective Pretty Boy” by my colleagues.", "I later returned in 2049 as Dr. Malcolm Gilmore, a Mercury Labs scientist with no memories.", "I became the avatar of the Negative Speed Force, taking on the mantle of Cobalt Blue." ],
+  "fact" : "Edward \"Eddie\" Thawne (January 6, 1983 - May 19, 2015; resurrected 2049) is a former police detective of the Keystone City Police Department and the Central City Police Department."
+}, {
+  "name" : "Eve Teschmacher",
+  "clues" : [ "I once won Junior Miss North Carolina as a teenager.", "I was recruited by Leviathan after my parents died, when I was only sixteen.", "I infiltrated CatCo Worldwide Media as an assistant to spy on James Olsen for Lex.", "I sabotaged Obsidian Platinum from within and killed Jeremiah Danvers under Lex’s orders.", "I am best known as Lex Luthor’s devoted henchwoman, madly in love with him." ],
+  "fact" : "Eve Teschmacher is a former assassin and spy of the shadow organization Leviathan, an employee of Obsidian North, and the loyal henchwoman of Lex Luthor, with whom she was madly in love."
+}, {
+  "name" : "Querl Dox",
+  "clues" : [ "I developed a phobia of anything snake‑like after encountering serpentine creatures on a mission.", "I was interrogated for eighteen consecutive days by the ten‑eyed blood‑eating beast Ik'Lofrai'iork on Venegar.", "I once organized a pro‑alien rally using the screen name \"American Alien\".", "I was compelled to end my relationship with Nia to ally with Lex Luthor and defeat Leviathan.", "I am most famously known as Brainiac 5, the genius member of the Legion nicknamed \"Brainy\"." ],
+  "fact" : "Querl Dox, also known as Brainiac 5, is a Coluan and a former member of the Legion."
+}, {
+  "name" : "Harrison Nash Wells",
+  "clues" : [ "My mind became the repository for all of my multiversal doppelgängers after the original multiverse collapsed.", "I was cursed to become Pariah, forced to witness the Crisis after unintentionally freeing the Anti‑Monitor.", "I sacrificed myself to power an artificial Speed Force that restored the Flash's abilities.", "My adoptive daughter, an assistant geologist, died while we were retrieving a memory cell on Earth‑13.", "I secretly worked with Team Flash, developing technology and eventually joining the team after Cisco's departure." ],
+  "fact" : "Dr. Harrison Nash Wells (died May 2020) was a geologist and a myth-buster, a member of the Team Flash and a version of Harrison Wells from an unidentified Earth."
+}, {
+  "name" : "Cat Grant",
+  "clues" : [ "I once served as press secretary for Vice President Plastino after the president resigned.", "I was the personal assistant to Perry White before founding my own media empire.", "I named the heroine who arrived in National City \"Supergirl\" and helped launch her career.", "I founded CatCo Worldwide Media and earned the nickname \"Queen of all Media\".", "I am the former gossip columnist turned media mogul who appears throughout the series." ],
+  "fact" : "Catherine J. \"Cat\" Grant is the founder and CEO of CatCo Worldwide Media."
+}, {
+  "name" : "Joe West",
+  "clues" : [ "I was given a watch by my father, a fellow officer, before I ever wore a badge.", "I once worked undercover as a secret member of a speedster’s team.", "I rose from beat cop to detective before becoming captain of Central City’s police.", "I raised a boy who later became the fastest hero in Central City.", "I am known as the police captain who mentors the Flash’s allies." ],
+  "fact" : "Joseph \"Joe\" West (born September 9, 1968) is the former police captain of the Central City Police Department, badge number 5936."
+}, {
+  "name" : "Zed Martin",
+  "clues" : [ "I was born to the leader of a cult called the Resurrection Crusade.", "I abandoned my birth name and began calling myself by a single letter.", "My psychic powers give me recurring visions of a certain trench‑coat‑wearing exorcist.", "I once pulled him from a mud‑filled car during a mine rescue.", "I am an artist who now works alongside that exorcist’s team." ],
+  "fact" : "Mary \"Zed\" Martin is an artist who had visions of John Constantine."
+}, {
+  "name" : "Bruce Wayne",
+  "clues" : [ "I am the nephew of Jacob Kane, linking me to the Kane family of Batwoman.", "I once mentored a young vigilante called Robin, who was later murdered by the Joker.", "I killed the Joker in 2015, causing the Bat‑Signal to be turned off three years later.", "I serve as CEO of a multi‑billion‑dollar corporation while secretly fighting crime.", "I am Gotham City's protector known as the Dark Knight." ],
+  "fact" : "Bruce Wayne (born February 19) is a well-known billionaire playboy, philanthropist, and the former owner of Wayne Enterprises."
+}, {
+  "name" : "Nora Darhk",
+  "clues" : [ "I once used the aliases \"Madame Eleanor\" and \"Valkyrie\" while serving a demonic entity.", "I was arrested by the Time Bureau before escaping with a time stone from my husband.", "I became a vessel for Mallus and later swapped places with my father to survive.", "I took on the mantle of Fairy Godmother, bonding with Gary Green as his host.", "I am best known as Ray Palmer's wife and a member of the Legends." ],
+  "fact" : "Nora Palmer (née Darhk; born December 2, 2003) is the daughter of the late Damien Darhk and the late Ruvé Adams, and the wife of Ray Palmer."
+}, {
+  "name" : "Nyssa al Ghul",
+  "clues" : [ "I was the only female ever to hold the title of the Demon's Head.", "I destroyed the Lazarus Pit after my lover's resurrection to ensure it would never be used again.", "I briefly assumed my father's mantle, adopting his codename before disbanding the organization.", "I trained as a swordswoman in Nanda Parbat, becoming proficient by age eight.", "I am best known as the daughter of the League's founder and former leader of the assassins." ],
+  "fact" : "Nyssa al Ghul (Arabic: نسا ألغول), is a former member of the League of Assassins and an ally of Team Arrow."
+}, {
+  "name" : "Ra's al Ghul",
+  "clues" : [ "I earned my title after unleashing cholera on Alexandria in 1609, cementing my rule over the assassins.", "I once trained a certain caped crusader in multiple martial arts, shaping his feared combat style.", "I was the former mentor of a green-arrow vigilante, who later used my own signature move to end my life.", "I led the League of Assassins for over a century, guiding its deadly agenda across generations.", "I am best known as the immortal mastermind called the Demon’s Head, seeking the world’s purification." ],
+  "fact" : "\"Ra's al Ghul\" (Arabic: رأس الغول Raʾs al-Ġūl; for Demon's Head) (before 1854 — May 13, 2015) was the title of an otherwise unnamed man who was the leader of the League of Assassins."
+}, {
+  "name" : "Cecile Horton",
+  "clues" : [ "I once briefly assumed the identity of the Psycho Pirate.", "I was possessed by the Medusa Mask, confronting repressed issues about my mother’s death.", "I projected my consciousness into the year 2049 and adopted a new hero name.", "I left my role as district attorney to become a meta‑human attorney for Team Flash.", "I am best known as Virtue, the empathic hero who helped defeat Godspeed." ],
+  "fact" : "Cecile Horton, also known as Virtue, is the former district attorney of Central City and a member of Team Flash."
+}, {
+  "name" : "Astra Logue",
+  "clues" : [ "I stole eighteen evils souls during Neron's chaotic takeover and released them onto the new Earth‑Prime.", "I made the AI Gideon human and treated her like my own daughter.", "I was coerced by Lachesis after drinking the Chalice of Dionysus, forcing me to steal the Waverider.", "I joined the Legends on the Waverider after escaping Hell and later helped capture scattered aliens in time.", "I once ruled Hell, commanding minions and nearly controlling the entire realm." ],
+  "fact" : "Astra Logue (born c. 2005) is the daughter of Alex Logue and the late Natalie Logue, and the girlfriend of Behrad Tarazi."
+}, {
+  "name" : "Behrad Tarazi",
+  "clues" : [ "I was originally called by a different surname before the timeline was erased.", "I keep the timeship running, fixing its systems so the team can jump through history.", "I wield a family heirloom that lets me bend air, even stopping bullets.", "I am the younger sibling of Zari and the boyfriend of Astra.", "I am best known as the Legends’ Air‑Totem wielder and Waverider technician." ],
+  "fact" : "Behrad Tarazi (born January 14, 2020), previously named Behrad Tomaz in an erased timeline and known as B to his family and friends, is the technician of the Waverider, a member of the Legends, and the wielder of the Air Totem."
+}, {
+  "name" : "Kelly Olsen",
+  "clues" : [ "I once nearly died at four from suffocating on blueberries, which revealed a severe allergy.", "I operate in secret as the Guardian, joining the Superfriends to protect my city.", "I used my trauma‑psychology training and army experience to develop a VR system for coping with PTSD at Obsidian North.", "I am married to Alex Danvers and together we foster a child named Esme.", "I am best known as the new Guardian who fights crime in National City." ],
+  "fact" : "Dr. Kelly Olsen (born 1983) is a brilliant psychologist specializing in trauma and a former soldier of the U.S. Army."
+}, {
+  "name" : "Jennifer Pierce",
+  "clues" : [ "I once adopted the Blackbird alias for a solo mission at the abandoned Seahorse Motel.", "I was nicknamed \"Baby Lightning\" by my great‑granduncle because my powers mirror my father's.", "I briefly lost my identity to an entity that stole my name before merging back together.", "I am a meta‑human who generates orange‑colored electricity, unlike my father's blue bolts.", "I fight crime in Freeland under the name Lightning, the daughter of the city's hero." ],
+  "fact" : "Jennifer Leona \"Jen\" Pierce (born October 7, 2001) is a student at Garfield High School."
+}, {
+  "name" : "Kendra Saunders",
+  "clues" : [ "I was once called priestess Chay‑Ara by a centuries‑old adversary.", "I once served coffee at CC Jitters before returning to heroics.", "I was engaged to Ray Palmer but later married Scythian Torvil.", "I fought alongside the Legends before leaving the team.", "I am best known as the winged warrior Hawkgirl." ],
+  "fact" : "Kendra Shiera Saunders, nicknamed Hawkgirl by Cisco Ramon, is a reincarnation of the Egyptian High Priestess Chay-Ara, the wife of Scythian Torvil, the mother of Alda Hall-Saunders, the ex-fiancée/close friend of Ray Palmer, and the ex-girlfriend of Cisco Ramon."
+}, {
+  "name" : "Allegra Garcia",
+  "clues" : [ "I was framed by my cousin, and we were the only ones with matching tattoos that proved my innocence.", "I spent my teens in juvenile detention, getting arrested by Detective Joe West for robbing liquor stores at thirteen.", "I once served in Ultraviolet's gang before reforming and joining Team Flash in secret.", "I became the supervising editor of the newly evolved Central City Citizen Media after my cousin's death.", "I use my self‑styled code name Wavelength to manipulate the electromagnetic spectrum." ],
+  "fact" : "Allegra Garcia (born February 23, 1999), self-stylized as Wavelength, is a meta-human with the ability to manipulate electromagnetic energy."
+}, {
+  "name" : "Ramsey Rosso",
+  "clues" : [ "I was freed from an A.R.G.U.S. cell by Magog and sent to the year 2049.", "I injected dark matter into myself hoping to cure my HLH, which turned me into a meta‑human.", "I manipulate fear and feed on adrenaline‑rich blood to extend my life.", "I once turned Barry Allen’s birthday party guests into zombies.", "I am the villain known as Bloodwork who can spread infected blood and cause hallucinations." ],
+  "fact" : "Dr. Ramsey Rosso, self-nicknamed Bloodwork, is the son of the late Rachel Rosso and a former friend of Caitlin Snow."
+}, {
+  "name" : "Tommy Merlyn",
+  "clues" : [ "I was disinherited by my father, which forced me to mature and manage Oliver’s nightclub.", "I once filled my father’s pool entirely with beer and swam in it for my friends’ amusement.", "I was fatally wounded while saving my wife’s life during the Undertaking.", "I was resurrected on Earth‑Prime after Oliver sacrificed himself to recreate the universe.", "I am best known as Oliver Queen’s childhood best friend who later died, motivating Oliver to become a better hero." ],
+  "fact" : "Thomas \"Tommy\" Merlyn (born February 1985) is the son of the late Malcolm Merlyn and the late Rebecca Merlyn, the childhood best friend of the late Oliver Queen, the widower of the late Laurel Lance, the younger paternal half-brother of Saracon and the older paternal half-brother of Thea Queen."
+}, {
+  "name" : "Winn Schott",
+  "clues" : [ "I once used the alias \"Man in the Van\" while leading a tiny vigilante duo.", "I was declared legally dead in the present, forcing me to adopt the civilian name Marty and wear glasses.", "I joined the Legion in the 31st century, adopting the codename Computer Lad before becoming Toyman.", "I worked as an IT programmer at a major media company in National City, befriending the heroine who saved Flight 237.", "I am best known for taking on my father's notorious Toyman mantle and fighting alongside Supergirl." ],
+  "fact" : "Winslow \"Winn\" Schott Jr. (born 1987) is a former technician of the D.E.O., and a former programmer at CatCo Worldwide Media who later joined the Legion in the 31st century."
+}, {
+  "name" : "John Henry Irons",
+  "clues" : [ "I was mistakenly called Captain Luthor by my own A.I. device.", "I once used the alias Marcus Bridgewater as a freelance reporter.", "I built an exosuit from Luthor Corp technology after my wife’s death.", "I fought alongside Clark Kent against Tal‑Rho and Zeta‑Rho.", "I am known as the Man of Steel." ],
+  "fact" : "John Henry Irons is the brother of Darlene Irons, the father of Natalie Lane Irons, the widower of the late Lois Lane, and the husband of Lana Lang."
+}, {
+  "name" : "Moira Queen",
+  "clues" : [ "I was unwillingly affiliated with Tempest, the secret organization formed after my husband's accidental murder.", "I paid a woman two million dollars to conceal my son's child and lie about a miscarriage.", "I held a press conference and confessed my involvement in a conspiracy to destroy the Glades, leading to my arrest.", "I was murdered by Slade Wilson while campaigning for mayor of Starling City.", "I am the mother of the vigilante known as the Arrow." ],
+  "fact" : "Moira Queen (née Dearden; born c. 1964) is a philanthropist in Star City and the CEO of Queen Consolidated."
+}, {
+  "name" : "Anatoly Knyazev",
+  "clues" : [ "I served as a 13‑year‑old lookout for the Solntsevskaya Bratva under Yuri the Bear.", "I was captured by Anthony Ivo in 2007 and forced to dig a bullet out of my own torso on the Amazo.", "I rose to become the Pakhan, the godfather, of the Solntsevskaya Bratva.", "I later acted as an A.R.G.U.S. informant and obtained U.S. citizenship under the alias Jason Brown.", "I am most infamous for the codename KGBeast." ],
+  "fact" : "Anatoly Knyazev (born March 3, 1973), also known as \"KGBeast\" in USSR secret service, is the former Pakhan (godfather) of the Solntsevskaya Bratva (previously a captain) and a former KGB agent who, in 2007, was held captive by the late Anthony Ivo on the Amazo."
+}, {
+  "name" : "Chas Chandler",
+  "clues" : [ "I lost one of my bound souls during the Monkey King showdown, which also caused me to miss my daughter Geraldine’s birthday.", "I drive a Yellow Crown Cab, ferrying passengers across Earth‑1 while keeping an eye on supernatural threats.", "I survived a bar fire that killed 47 people because John’s protection spell attached their souls to me.", "I am bound with forty‑seven souls, granting me the ability to die and resurrect up to forty‑seven times.", "I am John Constantine’s longtime partner and oldest friend, fighting evil alongside him." ],
+  "fact" : "Francis \"Chas\" Chandler is John Constantine's partner and oldest friend."
+}, {
+  "name" : "Grodd",
+  "clues" : [ "I once led a cult in 1967 Vietnam after a time rupture caused by the Legends.", "I served as a follower of Mallus before being recruited by Damien Darhk.", "I attempted to steal King Shark's telepathic crown to amplify my mind‑control powers.", "I was a test subject at S.T.A.R. Labs who gained psychic abilities from a particle accelerator explosion.", "I am the telepathic, super‑intelligent gorilla who constantly battles the Flash." ],
+  "fact" : "Grodd, also known as Gorilla Grodd, is a silverback gorilla that was experimented on; by S.T.A.R. Labs."
+}, {
+  "name" : "Julian Albert",
+  "clues" : [ "I discovered the Philosopher's Stone in an Indus Valley cavern, only to awaken in a motel with my team dead.", "I was possessed by Savitar, becoming the meta‑human called Alchemy who restored powers from the Flashpoint timeline.", "I worked as a CSI for the Central City Police Department, analyzing meta‑human crime scenes alongside Barry Allen.", "I secretly joined Team Flash, using my scientific expertise to help protect Central City.", "I am most remembered as Dr. Alchemy, the former meta‑human expert who battled Savitar’s influence." ],
+  "fact" : "Dr. Julian Albert Desmond, known simply as Julian Albert, is a historian and a former crime scene investigator at the Central City Police Department, specializing in meta-humans."
+}, {
+  "name" : "Khalil Payne",
+  "clues" : [ "I was once a high‑school track star with Olympic ambitions before my life changed.", "I joined The 100 as an enforcer, only to be shot and left paralyzed during a gang shootout.", "After my paralysis, the A.S.A. resurrected me, turning my body into a super‑enhanced weapon.", "My alternate personality, created by the A.S.A., became a killing machine that served Tobias Whale.", "I am best known as the super‑enhanced assassin called Painkiller." ],
+  "fact" : "Khalil Payne (born March 25, 2001), also known as Painkiller, is a former student at Garfield High School who briefly joined The 100 as an enforcer before being killed and resurrected by the A.S.A. to be used as a living weapon."
+}, {
+  "name" : "Kal-El",
+  "clues" : [ "I was once forced to join Lex Luthor's team after being experimented on.", "I became a mindless beast called Doomsday after Lex's cruel experiments.", "I was trapped in the Shuster Mines, weakened by X‑Kryptonite, after stealing Ally Allston's pendant.", "I am the husband of Lois Lane and father of Jonathan and Jordan-El.", "I am the Kryptonian hero who ultimately sacrificed himself in the sun." ],
+  "fact" : "Kal-El (died 2021; resurrected from 2022-2024), also known as \"Bizarro\" on Earth-TUD25,, was the son of a late unnamed woman, the brother of the late Tal-Rho, the husband of Lois Lane, and the father of Jonathan and Jordan-El."
+}, {
+  "name" : "Anissa Pierce",
+  "clues" : [ "I have a great‑granduncle named Tyson Sykes.", "I can change my body's density by holding my breath, granting me super strength and invulnerability.", "I later took the vigilante name Blackbird, using a nano‑tech suit that envelops me with a snap of my fingers.", "I am married to Grace Choi, making me an openly lesbian superhero.", "I am best known as the daughter of Black Lightning who fights crime as Thunder." ],
+  "fact" : "Anissa Pierce (born June 28, 1994) is the oldest daughter of Jefferson Pierce and Lynn Stewart, the older sister of Jennifer Pierce and the wife of Grace Choi."
+}, {
+  "name" : "August Heart",
+  "clues" : [ "I fractured my timeline, spawning dozens of duplicate versions of myself to terrorize the team.", "I was recruited by Cobalt Blue to join a legion with Reverse‑Flash, Zoom, and Savitar.", "I traveled back to 2021, lost my memory, and only regained it thanks to Team Flash.", "I became the archenemy of Bart West‑Allen after murdering Jay Garrick.", "I am the speed‑obsessed villain known as Godspeed." ],
+  "fact" : "August Heart (August 16, 2021 - 2052), nicknamed Godspeed by Lia Nelson, is a criminal speedster from 2049."
+}, {
+  "name" : "Jay Garrick",
+  "clues" : [ "I was forced to wear an iron mask that dampened my powers while imprisoned on another Earth.", "I taught a younger speedster how to accept his mistakes instead of constantly trying to reverse them.", "I sacrificed myself to take a place in the Speed Force prison after a teammate was tricked into freeing a villain.", "I am a veteran speedster and physicist who serves as a vigilante known as the Crimson Comet.", "I am the Flash of Earth‑3, a hero who appears alongside other speedsters in the fight against Savitar." ],
+  "fact" : "Dr. Jason \"Jay\" Garrick is a veteran speedster from Earth-3 and a vigilante known as the Flash, stylized as the Crimson Comet."
+}, {
+  "name" : "Grace Choi",
+  "clues" : [ "I was abducted at sixteen and sold into a child prostitution ring before I vanished for years.", "I worked as a bartender at the Ruby Red Lipstick Bar, where I hosted Friday night cosplay parties.", "I assist Anissa Pierce in vigilante work, adopting the aliases Thunder and Blackbird.", "After a coma, I reclaimed my birth surname and now operate under the name Wylde with a shapeshifted disguise.", "I am best known as a shape‑shifting meta‑human with superhuman strength who fights alongside Black Lightning's team." ],
+  "fact" : "Grace Choi (born May 16, 1991 as Shay Li Wylde) is a woman with a troubled past who grew up in the foster system and was apparently born with a shape-shifting meta-human condition that caused her to live on the run since she was kidnapped by a child prostitution ring at the age of 16."
+}, {
+  "name" : "Chester P",
+  "clues" : [ "I still dread any flame because my father's death in a car fire left me terrified of fire.", "My consciousness is split, with half trapped inside a black hole I created during a failed experiment.", "I operate under the code name Chunk while streaming my scientific exploits online.", "I finished building my father's machine to help eliminate the Godspeed clones.", "I serve as the main tech support and specialist for Team Flash." ],
+  "fact" : "Chester Phineas \"Chuck\" Runk (born July 5, 1991 - 2021; resurrected 2021) is a former scientist turned online streamer and meta-human in Central City."
+}, {
+  "name" : "Eva McCulloch",
+  "clues" : [ "I tried to escape the Mirrorverse over a thousand times, failing each attempt.", "I created mirror duplicates of people, even basing one on Sam Scudder, to further my scheme.", "I burned my arms up to my elbows while testing a dimensional‑wall device with Mirror Iris.", "I killed Carver after rallying several Black Hole members to my side.", "I am the Mirror Monarch, a mirror duplicate obsessed with liberating a world." ],
+  "fact" : "Eva McCulloch (created December 11, 2013), self-stylised as Mirror Monarch, is the mirror duplicate of the real Eva McCulloch."
+}, {
+  "name" : "Jesse Wells",
+  "clues" : [ "I was abducted by Zoom in a plot to turn my father against Team Flash.", "I graduated high school at fifteen and pursued five majors at Central City College.", "I was struck by a dark matter wave from S.T.A.R. Labs' particle accelerator, unlocking my Speed Force connection.", "After returning to my home Earth, I led my own team of heroes.", "I am the speedster who briefly took over as the Flash of Earth‑3." ],
+  "fact" : "Jesse Chambers Wells, also known as Jesse Quick (died October 15, 2019), was the daughter of the late Harrison Wells and a late unnamed woman of Earth-2."
+}, {
+  "name" : "Jonathan Cartwright",
+  "clues" : [ "I once used a voice mimic to convince Jacob Kane that Beth was pranking him.", "I survived Arkham’s outbreak in 2018 after being imprisoned there for unknown reasons.", "I fashioned a skin‑graft mask to hide my scarred left side, allowing me to assume any face.", "I served as the second‑in‑command to Alice, ruling Arkham as its self‑styled king.", "Everyone knows me as the disfigured mimic called Mouse." ],
+  "fact" : "Jonathan \"Johnny\" Cartwright (died May 17, 2020), also known as Mouse, was a member of the Wonderland gang who was severely disfigured on the left side of his face after an accident involving fire, but possesses the innate ability to impersonate anyone by mimicking their voice and using skin grafts-made masks."
+}, {
+  "name" : "Lillian Luthor",
+  "clues" : [ "I injected liquid Kryptonite into John Corben's veins, turning him into Metallo.", "I cut Project Cadmus off from the government so I could use it for my own anti‑extraterrestrial vendetta.", "I was a brilliant physician who personally tutored my son in subjects like chess.", "I was the widow of a billionaire and the mother of a notorious genius.", "I died protecting my son from Nyxlygsptlnz." ],
+  "fact" : "Dr. Lillian Luthor (died 2021) was a known terrorist, a former physician, and the former leader of Project Cadmus."
+} ]
