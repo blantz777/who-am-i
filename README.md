@@ -6,7 +6,10 @@ hardest first; guess after any of them. A wrong guess, or "Next clue", shows the
 fewer clues a right guess needs, the more points it gets (5 down to 1; none for a wrong guess on
 the last clue). Print a round with every clue and its answers in a line at the foot, or ask for
 the answers. Java app (Spring Boot, port 8101). New 2026-12-21 (cluster-build#77): in Forgejo, CI
-and cluster-build's composite build, and a container on `mini1`, the same day.
+and cluster-build's composite build, and a container on `mini1`, the same day; public at
+`https://www.blantz.net/whoami/` since then too.
+
+**Try it: [www.blantz.net/whoami](https://www.blantz.net/whoami/)**
 
 Playing asks no model and no other service: the clues were written ahead of time and come with
 the app, one file per world (`src/main/resources/riddles/<topic>.json`).
