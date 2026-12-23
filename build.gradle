@@ -5,7 +5,7 @@ plugins {
     id 'lantz.frontend-conventions'  // frontend/ built with a pinned, downloaded Node (../build-logic)
 }
 
-group   = 'com.lantz'
+group   = 'net.blantz'
 version = '1.0.0'
 
 repositories {
@@ -24,8 +24,8 @@ configurations.all {
 
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
-    implementation 'com.lantz:app-commons:1.0.0-SNAPSHOT'    // Library (the articles in Qdrant), ArticleTitles, Words
-    implementation 'com.lantz:cloud-chat:1.0.1-SNAPSHOT'     // writing the riddles ahead of time: the chat client's types and HTTP
+    implementation 'net.blantz:app-commons:1.0.0-SNAPSHOT'    // Library (the articles in Qdrant), ArticleTitles, Words
+    implementation 'net.blantz:cloud-chat:1.0.1-SNAPSHOT'     // writing the riddles ahead of time: the chat client's types and HTTP
     // Boot 4 defaults to Jackson 3; our code and app-commons use the Jackson 2 ObjectMapper.
     // This module plus spring.http.converters.preferred-json-mapper=jackson2 keeps Spring MVC on
     // Jackson 2 (build-logic README, "Spring Boot 4 and Jackson").
@@ -33,7 +33,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testImplementation 'org.wiremock:wiremock-standalone:3.0.1'
-    testImplementation testFixtures('com.lantz:app-commons:1.0.0-SNAPSHOT')    // DirectExecutorService, TestNet
+    testImplementation testFixtures('net.blantz:app-commons:1.0.0-SNAPSHOT')    // DirectExecutorService, TestNet
 }
 
 appConventions {
