@@ -139,6 +139,8 @@ input.other { margin-top: 12px; }
 .done-title { font-family: 'Newsreader', serif; font-size: 24px; font-weight: 600; line-height: 1.2; }
 .done-sub   { font-size: 14px; margin-top: 2px; }
 .done .btn  { margin-left: 0; }
+/* The one at the foot sits between the last character and the buttons */
+#done-foot  { margin: 16px 0 0; }
 .confetti { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 10; }
 .confetti i {
   position: absolute; top: -16px; width: 9px; height: 15px; border-radius: 2px;
@@ -166,7 +168,7 @@ input.other { margin-top: 12px; }
 /* ── On paper: every clue, the names to choose from, and the answers in a line at the foot ── */
 @media print {
   body { background: #fff; }
-  .header, .action-row, .error-box, #status, #done, .confetti, .because, .more, .item-worth { display: none !important; }
+  .header, .action-row, .error-box, #status, .done, .confetti, .because, .more, .item-worth { display: none !important; }
   .item { border: none; box-shadow: none; padding: 0 0 6px; }
   .clue.unseen { display: list-item; }
   .answers { grid-template-columns: repeat(3, 1fr); gap: 0 12px; }

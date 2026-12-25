@@ -104,15 +104,20 @@ export function verdict(got, all) {
   return { emoji: '📚', title: 'Good try!' }
 }
 
-/** Every character is settled: says how it went, and drops paper over the page for the best. */
+/** Where a finished round is told: above the characters, and again below them, over the buttons. */
+const DONE = ['done', 'done-foot']
+
+/** Every character is settled: says how it went, twice, and drops paper over the page for the best. */
 function finished() {
   const got = score()
   const all = most()
   const said = verdict(got, all)
-  el('done-emoji').textContent = said.emoji
-  el('done-title').textContent = said.title
-  el('done-sub').textContent = `You got ${got} of ${all} points.`
-  el('done').classList.remove('hidden')
+  for (const id of DONE) {
+    el(`${id}-emoji`).textContent = said.emoji
+    el(`${id}-title`).textContent = said.title
+    el(`${id}-sub`).textContent = `You got ${got} of ${all} points.`
+    el(id).classList.remove('hidden')
+  }
   if (said.emoji !== '🏆') return
   // Spread by the piece's number, not by chance: across the page, a few at a time.
   el('confetti').innerHTML = Array.from({ length: PIECES }, (_, i) =>
@@ -121,7 +126,7 @@ function finished() {
 
 /** A new round, or none: nothing is finished. */
 function unfinished() {
-  el('done').classList.add('hidden')
+  for (const id of DONE) el(id).classList.add('hidden')
   el('confetti').innerHTML = ''
 }
 
